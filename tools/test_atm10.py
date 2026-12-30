@@ -1,10 +1,14 @@
+import email.utils
 import hashlib
 import io
 import json
 import tempfile
 import unittest
+import urllib.request
 import zipfile
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from unittest import mock
 
 import atm10
 
@@ -56,6 +60,49 @@ class TestFiles(unittest.TestCase):
         with self.assertRaises(ValueError):
             atm10.save_checked(io.BytesIO(broken), self.root / "bad.zip", len(broken))
         self.assertEqual(list(self.root.iterdir()), [])
+
+    def test_verify_checks_crc_even_when_sha1_matches(self):
+        broken = archive().replace(b"{}", b"xx")
+        path = self.root / "corrupt.jar"
+        path.write_bytes(broken)
+        sha1 = hashlib.sha1(broken).hexdigest()
+        with self.assertRaises(ValueError):
+            atm10.verify(path, len(broken), sha1)
+
+    def test_extract_enforces_actual_uncompressed_byte_limit(self):
+        class SpoofedZip:
+            def __init__(self, payload):
+                self._info = zipfile.ZipInfo("overrides/kubejs/assets/mod/big.json")
+                self._info.file_size = 1  # Declared smaller than actual stream.
+                self._payload = payload
+
+            def infolist(self):
+                return [self._info]
+
+            def open(self, entry):
+                return io.BytesIO(self._payload)
+
+        with mock.patch.object(atm10, "LIMIT", 32):
+            with self.assertRaises(ValueError):
+                atm10.extract(SpoofedZip(b"x" * 256), self.root)
+        self.assertFalse((self.root / "kubejs/assets/mod/big.json").exists())
+
+    def test_retry_delay_handles_integer_http_date_and_invalid(self):
+        self.assertEqual(atm10.retry_delay({"Retry-After": "7"}, 0), 7)
+        future = datetime.now(timezone.utc) + timedelta(seconds=15)
+        delay = atm10.retry_delay({"Retry-After": email.utils.format_datetime(future)}, 0)
+        self.assertTrue(1 <= delay <= 20)
+        self.assertEqual(atm10.retry_delay({"Retry-After": "not-a-number"}, 1), 4)
+        self.assertEqual(atm10.retry_delay({}, 2), 8)
+
+    def test_forge_redirect_allows_curseforge_and_rejects_untrusted(self):
+        handler = atm10.ForgeRedirect()
+        req = urllib.request.Request("https://www.curseforge.com/api/v1/mods/1/files/2/download")
+        ok = handler.redirect_request(req, None, 302, "Found", {}, "https://mediafilez.forgecdn.net/a.jar")
+        self.assertEqual(ok.full_url, "https://mediafilez.forgecdn.net/a.jar")
+        for bad in ("http://mediafilez.forgecdn.net/a.jar", "https://evil.example.com/a.jar"):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                handler.redirect_request(req, None, 302, "Found", {}, bad)
 
     def test_clean_cache_reusable_and_detect_corrupt(self):
         path = self.root / "good.jar"
@@ -124,3 +171,16 @@ class TestInstance(unittest.TestCase):
         (self.root / "minecraft/mods/extra.jar").write_bytes(archive())
         with self.assertRaises(ValueError):
             atm10.sync(self.root, "8.8", 1, 1, False)
+
+    def test_offline_sync_rejects_extra_files_in_audited_overrides(self):
+        atm10.sync(self.root, "8.8", 1, 1, False)
+        for rel in (
+            "minecraft/kubejs/assets/mod/lang/en_us.json",
+            "minecraft/config/ftbquests/quests/lang/en_us/extra.snbt",
+        ):
+            extra = self.root / rel
+            extra.parent.mkdir(parents=True, exist_ok=True)
+            extra.write_text("{}\n", encoding="utf-8")
+            with self.subTest(rel=rel), self.assertRaises(ValueError):
+                atm10.sync(self.root, "8.8", 1, 1, True)
+            extra.unlink()

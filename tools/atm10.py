@@ -1,9 +1,9 @@
 """Download an isolated ATM10 reference tree for translation audits. No game code runs."""
 import argparse
+import email.utils
 import hashlib
 import json
 import re
-import shutil
 import stat
 import tempfile
 import time
@@ -12,11 +12,13 @@ import urllib.parse
 import urllib.request
 import zipfile
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parents[1] / "dist" / "atm10"
 PROJECT = 925200
 LIMIT = 512 * 1024**2
+AUDITED_OVERRIDES = ("kubejs", "config/ftbquests")
 
 
 def target(root, name):
@@ -31,16 +33,24 @@ def target(root, name):
 
 def extract(z, root):
     size = 0
+    max_total = 4 * LIMIT
     for entry in z.infolist():
         if not entry.filename.startswith("overrides/") or entry.is_dir():
             continue
         path = target(root, entry.filename.removeprefix("overrides/"))
-        size += entry.file_size
-        if stat.S_ISLNK(entry.external_attr >> 16) or size > 4 * LIMIT:
+        if stat.S_ISLNK(entry.external_attr >> 16) or size + entry.file_size > max_total:
             raise ValueError(f"Invalid override {entry.filename}")
         path.parent.mkdir(parents=True, exist_ok=True)
-        with z.open(entry) as src, path.open("wb") as dst:
-            shutil.copyfileobj(src, dst)
+        try:
+            with z.open(entry) as src, path.open("wb") as dst:
+                while chunk := src.read(min(1024**2, max_total - size + 1)):
+                    size += len(chunk)
+                    if size > max_total:
+                        raise ValueError(f"Oversize override {entry.filename}")
+                    dst.write(chunk)
+        except Exception:
+            path.unlink(missing_ok=True)
+            raise
 
 
 def check_metadata(meta, project, file_id):
@@ -64,7 +74,7 @@ def verify(path, size, sha1=None):
         raise ValueError(f"SHA-1 mismatch for {path.name}")
     try:
         with zipfile.ZipFile(path) as z:
-            if not sha1 and (sum(i.file_size for i in z.infolist()) > 4 * LIMIT or z.testzip()):
+            if sum(i.file_size for i in z.infolist()) > 4 * LIMIT or z.testzip():
                 raise ValueError(f"Invalid ZIP size or CRC: {path.name}")
     except zipfile.BadZipFile as error:
         raise ValueError(f"Invalid ZIP: {path.name}") from error
@@ -111,6 +121,24 @@ class ForgeRedirect(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
+def retry_delay(headers, attempt):
+    fallback = 2**(attempt + 1)
+    value = headers.get("Retry-After") if headers else None
+    if value is None:
+        return fallback
+    text = str(value).strip()
+    if re.fullmatch(r"[0-9]+", text):
+        return min(int(text), 120)
+    try:
+        when = email.utils.parsedate_to_datetime(text)
+    except (TypeError, ValueError):
+        return fallback
+    if when.tzinfo is None:
+        when = when.replace(tzinfo=timezone.utc)
+    delta = int((when - datetime.now(timezone.utc)).total_seconds())
+    return min(max(delta, 0), 120)
+
+
 def request(project, file_id, *, binary=False):
     if not all(type(n) is int and n > 0 for n in (project, file_id)):
         raise ValueError("Invalid project/file ID")
@@ -124,7 +152,7 @@ def request(project, file_id, *, binary=False):
         except urllib.error.HTTPError as error:
             if attempt == 2 or error.code not in (429, 500, 502, 503, 504):
                 raise
-            time.sleep(int(error.headers.get("Retry-After", 2**(attempt + 1))))
+            time.sleep(retry_delay(error.headers, attempt))
         except OSError:
             if attempt == 2:
                 raise
@@ -186,16 +214,28 @@ def sync(root, version, file_id, workers, offline):
             target(root, "manifest.json").write_bytes(z.read("manifest.json"))
         elif target(root, "manifest.json").read_bytes() != z.read("manifest.json"):
             raise ValueError("Manifest differs from the archive")
+        override_names = set()
         for entry in z.infolist():
             if not entry.filename.startswith("overrides/") or entry.is_dir():
                 continue
             name = entry.filename.removeprefix("overrides/")
+            override_names.add(name)
             path = target(mc, name)
             if offline and (path.stat().st_size != entry.file_size or path.read_bytes() != z.read(entry)):
                 raise ValueError(f"Changed override: {name}")
             if name.startswith("mods/") and name.endswith(".jar"):
                 _, sha1 = destination(path.name, mods)
                 files[name] = {"source": "overrides", **verify(path, entry.file_size, sha1)}
+        if offline:
+            for subtree in AUDITED_OVERRIDES:
+                folder = mc / subtree
+                if not folder.is_dir():
+                    continue
+                for path in sorted(folder.rglob("*")):
+                    if path.is_file():
+                        rel = path.relative_to(mc).as_posix()
+                        if rel not in override_names:
+                            raise ValueError(f"Unexpected override file: {rel}")
 
     def install(entry):
         project, fid = entry["projectID"], entry["fileID"]
