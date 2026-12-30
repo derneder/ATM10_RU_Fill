@@ -72,7 +72,7 @@
   "gui.logisticsnetworks.computer.lnet_file_ops": "Записать файл .lnet",
   "gui.logisticsnetworks.computer.lnet_files": "ФАЙЛЫ",
   "gui.logisticsnetworks.computer.lnet_files_refreshed": "Найдено файлов .lnet: %s",
-  "gui.logisticsnetworks.computer.lnet_invalid_file": "Недопустимый файл .lnet",
+  "gui.logisticsnetworks.computer.lnet_invalid_file": "Недопустимый файл .lnet: %s",
   "gui.logisticsnetworks.computer.lnet_invalid_label": "Недопустимые данные метки",
   "gui.logisticsnetworks.computer.lnet_label_selected": "Выбрана метка %s",
   "gui.logisticsnetworks.computer.lnet_labels": "МЕТКИ",
