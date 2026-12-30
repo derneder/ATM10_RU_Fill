@@ -1,0 +1,16 @@
+{
+  "name": "Вожжи для саней",
+  "icon": "merrymaking:reins",
+  "category": "merrymaking:sleigh",
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "merrymaking:reins",
+      "text": "Возьмите вожжи, чтобы запрячь приручённую лошадь. Сначала нажмите на сани, а затем на лошадь. Чтобы распрячь лошадь и забрать вожжи, нажмите Shift + ПКМ."
+    },
+    {
+      "type": "crafting",
+      "recipe": "merrymaking:reins"
+    }
+  ]
+}

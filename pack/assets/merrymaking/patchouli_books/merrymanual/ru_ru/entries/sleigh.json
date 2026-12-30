@@ -1,0 +1,20 @@
+{
+  "name": "Конные сани",
+  "icon": "merrymaking:sleigh",
+  "category": "merrymaking:sleigh",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Нет ничего лучше, чем мчаться по снегу в праздничных санях! Возьмите вожжи, запрягите приручённую лошадь, садитесь и в путь! А если наденете на лошадь праздничную сбрую, то сможете даже взмыть в небо."
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Конные сани",
+      "entity": "merrymaking:sleigh"
+    },
+    {
+      "type": "crafting",
+      "recipe": "merrymaking:sleigh"
+    }
+  ]
+}

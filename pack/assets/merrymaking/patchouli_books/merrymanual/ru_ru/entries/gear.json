@@ -1,0 +1,16 @@
+{
+  "name": "Праздничная сбруя",
+  "icon": "merrymaking:sleigh_harness",
+  "category": "merrymaking:sleigh",
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "merrymaking:sleigh_harness",
+      "text": "Эта нарядная сбруя украшена бубенцами. Наденьте её на лошадь, запряжённую в сани, и сможете летать!"
+    },
+    {
+      "type": "crafting",
+      "recipe": "merrymaking:holiday_harness"
+    }
+  ]
+}
