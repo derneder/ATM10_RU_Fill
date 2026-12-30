@@ -203,3 +203,126 @@ class TestNonLanguageResources(unittest.TestCase):
             q_details = json.loads((out / "quests.json").read_text(encoding="utf-8"))
             self.assertEqual(q_details["type_mismatches"], ["quest.4.desc"])
             self.assertEqual(q_details["list_length_mismatches"], {"quest.3.desc": {"en": 2, "ru": 1}})
+
+
+def embed(artifacts):
+    files = {}
+    meta = []
+    for name, version, raw in artifacts:
+        path = f"META-INF/jarjar/{name}.jar"
+        files[path] = raw
+        meta.append({"identifier": {"group": "test", "artifact": name},
+                     "version": {"artifactVersion": version}, "path": path})
+    files["META-INF/jarjar/metadata.json"] = json.dumps({"jars": meta})
+    return make_zip(files)
+
+
+class TestNestedJars(unittest.TestCase):
+    def test_descendants_of_a_superseded_version_are_not_loaded(self):
+        old = embed([("stale", "1", make_zip({}))])
+        other = embed([("child", "2", make_zip({}))])
+        with tempfile.TemporaryDirectory() as t:
+            path = Path(t) / "x.jar"
+            path.write_bytes(embed([("child", "1", old), ("parent", "1", other)]))
+            jars = atm10_audit.resolve_jarjar([path])
+        self.assertEqual(len(jars), 2)
+        self.assertFalse(any("stale.jar" in label for label, _ in jars))
+
+    def test_declared_fabric_nested_jar_is_not_confused_with_unrelated_archives(self):
+        path = "META-INF/jars/helper.jar"
+        raw = make_zip({"fabric.mod.json": '{"id":"helper","version":"2.1"}'})
+        with tempfile.TemporaryDirectory() as t:
+            root = Path(t) / "example.jar"
+            root.write_bytes(make_zip({
+                path: raw, "META-INF/jars/unlisted.jar": make_zip({}),
+                "fabric.mod.json": json.dumps({"jars": [{"file": path}]}),
+            }))
+            self.assertEqual(atm10_audit.resolve_jarjar([root]), [(f"example.jar!{path}", raw)])
+
+
+class TestSourceChanges(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        root = Path(tmp.name)
+        self.root, self.mc, self.pack = root, root / "mc", root / "custom-pack"
+        self.en = self.mc / "config/ftbquests/quests/lang/en_us/ch.snbt"
+        self.ru = self.pack / "quests_ru/ru_ru.snbt"
+        self.en.parent.mkdir(parents=True)
+        self.ru.parent.mkdir(parents=True)
+        self.en.write_text('{\n t: "Name"\n a: ["Unchanged"]\n b: "Quest"\n c: ""\n}\n', encoding="utf-8")
+        self.ru.write_text('{\n t: "Name"\n a: ["Unchanged"]\n b: " "\n}\n', encoding="utf-8")
+        (self.mc / "mods").mkdir()
+        self.jar = self.mc / "mods/mod.jar"
+        self.files = {
+            "assets/mod/lang/en_us.json": '{"k":"Cost 20","old":"Removed"}',
+            "assets/mod/ae2guide/a.md": "Hello\r\n",
+            "assets/mod/ae2guide/_ru_ru/a.md": "Hello\n",
+            "assets/mod/patchouli_books/b/en_us/page.json": '{"text":"Hello","title":"X"}',
+            "assets/herbsandharvest/books/cover.json":
+                '{"pages":[{"title":"mod.book.title","summary":"English title",'
+                '"elements":[{"literal_text":"Read me"}]},{"summary":"mod.book.subtitle"}]}',
+        }
+        self.jar.write_bytes(make_zip(self.files))
+        lang = self.pack / "assets/mod/lang/ru_ru.json"
+        lang.parent.mkdir(parents=True)
+        lang.write_text('{"k":"Цена 20"}', encoding="utf-8")
+
+    def test_equal_quest_text_empty_values_book_literals_and_pack_provenance(self):
+        out = self.root / "current"
+        result = audit(self.mc, out, pack=self.pack)
+        with zipfile.ZipFile(out / "pack_en.zip") as z:
+            self.assertIn("k", json.loads(z.read("assets/mod/lang/en_us.json")))
+        detail = json.loads((out / "quests.json").read_bytes())
+        self.assertEqual(detail["same_as_en"], ["a", "t"])
+        self.assertEqual(detail["empty_ru"], ["b"])
+        self.assertEqual(result["quests"]["missing_nonempty"], 0)
+        self.assertEqual(result["guideme"]["same_as_en"], ["mod/a.md"])
+        self.assertEqual(result["inline_books"]["text_fields"], 2)
+        inline = json.loads((out / "inline_books.json").read_bytes())
+        self.assertEqual(inline["assets/herbsandharvest/books/cover.json"]["references"],
+                         {"pages[1].summary": "mod.book.subtitle"})
+
+    def test_old_english_scope_includes_previous_native_translations(self):
+        # A mod stopped supplying its own RU value. It was outside the original
+        # workload but its English key should still be used by the new plan.
+        old, new = self.root / "old", self.root / "new"
+        self.files["assets/mod/lang/ru_ru.json"] = '{"old":"Из мода"}'
+        self.jar.write_bytes(make_zip(self.files))
+        audit(self.mc, old, pack=self.pack)
+        self.files.pop("assets/mod/lang/ru_ru.json")
+        self.files["assets/mod/lang/en_us.json"] = '{"old":"Edited"}'
+        self.jar.write_bytes(make_zip(self.files))
+        audit(self.mc, new, pack=self.pack, baseline=old)
+        with zipfile.ZipFile(new / "baseline_pack_en.zip") as z:
+            self.assertEqual(json.loads(z.read("assets/mod/lang/en_us.json")), {"old":"Removed","k":"Cost 20"})
+
+    def test_compare_two_snapshots_with_distinct_values_and_json_whitespace(self):
+        old = self.root / "old"
+        audit(self.mc, old, pack=self.pack)
+        self.files.update({
+            "assets/mod/lang/en_us.json": '{"k":"Cost 30","new":"Added"}',
+            "assets/mod/ae2guide/a.md": "Revised",
+            "assets/mod/patchouli_books/b/en_us/page.json": '{ "title": "X", "text": "Hello" }',
+        })
+        self.jar.write_bytes(make_zip(self.files))
+        self.en.write_text('{\n t: "Different"\n}\n', encoding="utf-8")
+        new = self.root / "new"
+        audit(self.mc, new, pack=self.pack, baseline=old)
+        changes = json.loads((new / "changes.json").read_bytes())
+        self.assertEqual(changes["lang"]["changed_en"], {"mod": ["k"]})
+        self.assertEqual(changes["lang"]["added"], {"mod": ["new"]})
+        self.assertEqual(changes["lang"]["removed"], {"mod": ["old"]})
+        self.assertEqual(changes["quests"]["changed_en"], ["t"])
+        self.assertEqual(changes["guideme"]["changed_en"], ["mod/a.md"])
+        self.assertEqual(changes["patchouli"]["changed_en"], [])
+        before = (old / "summary.json").read_bytes()
+        with self.assertRaises(ValueError):
+            audit(self.mc, old, pack=self.pack, baseline=old)
+        self.assertEqual((old / "summary.json").read_bytes(), before)
+
+    def test_ftb_multiline_array_trailing_commas_and_bom(self):
+        self.en.write_text('{\n "k": [\n "one",\n "two"\n ],\n b: "last",\n}\n', encoding="utf-8-sig")
+        entries = atm10_audit.quest_entries([self.en])
+        self.assertEqual(entries["k"][1], ["one", "two"])
+        self.assertEqual(entries["b"][1], "last")

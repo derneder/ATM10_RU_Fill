@@ -1,5 +1,6 @@
 """Measure language key, book file and quest coverage on a verified ATM10 reference tree."""
 import argparse
+import hashlib
 import io
 import json
 import re
@@ -14,7 +15,7 @@ PACK = Path(__file__).resolve().parents[1] / "pack"
 BOOK_KINDS = ("patchouli", "guideme", "ie_manual", "oracle_index", "bestiary")
 BOOK_MARKERS = (
     "/patchouli_books/", "/ae2guide/", "/guides/",
-    "/manual/", "/oracle_index/books/", "/lang/bestiary/",
+    "/manual/", "/oracle_index/books/", "/lang/bestiary/", "/herbsandharvest/books/",
 )
 PRERELEASE = {
     "snapshot": -5, "alpha": -4, "a": -4, "beta": -3, "b": -3,
@@ -33,6 +34,21 @@ def group(entries):
     for (namespace, key), value in entries.items():
         groups[namespace][key] = value
     return groups
+
+
+def write_snapshot(path, entries, locale="en_us"):
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
+        for ns, mapping in sorted(group(entries).items()):
+            z.writestr(f"assets/{ns}/lang/{locale}.json", dump(mapping))
+
+
+def english_snapshot(path):
+    with zipfile.ZipFile(path) as archive:
+        for name in archive.namelist():
+            match = LANG.fullmatch(name)
+            if match and match[2] == "en_us":
+                for key, value in json.loads(archive.read(name)).items():
+                    yield (match[1], key), value
 
 
 def version_key(raw):
@@ -62,47 +78,58 @@ def version_key(raw):
     return (core_key, qual_key, build.casefold())
 
 
+def _nested(zf, parent):
+    """Only load dependencies declared by the containing archive."""
+    names = set(zf.namelist())
+    if "META-INF/jarjar/metadata.json" in names:
+        metadata = json.loads(zf.read("META-INF/jarjar/metadata.json"))
+        for entry in metadata["jars"]:
+            ident = entry["identifier"]
+            name = entry["path"]
+            if not name or name not in names:
+                raise ValueError(f"{parent}: missing Jar-in-Jar dependency {name!r}")
+            yield ((ident["group"], ident["artifact"]), entry["version"]["artifactVersion"],
+                   f"{parent}!{name}", zf.read(name))
+    elif "fabric.mod.json" in names and any(n.startswith("META-INF/jars/") for n in names):
+        for entry in json.loads(zf.read("fabric.mod.json")).get("jars", []):
+            name = entry["file"]
+            raw = zf.read(name)
+            with zipfile.ZipFile(io.BytesIO(raw)) as child:
+                meta = json.loads(child.read("fabric.mod.json"))
+            yield (("fabric", meta["id"]), meta["version"], f"{parent}!{name}", raw)
+
+
 def resolve_jarjar(mod_paths):
-    """Resolve NeoForge META-INF/jarjar/metadata.json recursively, keeping the highest version."""
-    candidates = {}
-    scanned = set()
+    """Select the highest declared version, pruning children of displaced dependencies."""
+    def add(candidates, entries):
+        for identity, version, label, raw in entries:
+            rank = version_key(version), label
+            if identity not in candidates or rank > candidates[identity][0]:
+                candidates[identity] = (rank, label, raw)
 
-    def collect(zf, label):
-        if "META-INF/jarjar/metadata.json" not in zf.namelist():
-            return
-        meta = json.loads(zf.read("META-INF/jarjar/metadata.json").decode("utf-8-sig"))
-        names = set(zf.namelist())
-        for entry in meta.get("jars", []):
-            ident = entry.get("identifier") or {}
-            ga = (ident.get("group", ""), ident.get("artifact", ""))
-            ver = (entry.get("version") or {}).get("artifactVersion", "")
-            inner_path = entry.get("path", "")
-            if not inner_path or inner_path not in names:
-                continue
-            inner_label = f"{label}!{inner_path}"
-            rank = (version_key(ver), inner_label)
-            current = candidates.get(ga)
-            if current is None or rank > current[0]:
-                candidates[ga] = (rank, inner_label, zf.read(inner_path))
-
+    direct = {}
     for path in mod_paths:
         with zipfile.ZipFile(path) as z:
-            collect(z, path.name)
+            add(direct, _nested(z, path.name))
 
+    # Rebuild from the roots each round, retaining cached reads of winning files.
+    selected = direct
+    children = {}
+    seen = set()
     while True:
-        pending = [
-            (ga, label, raw)
-            for ga, (_, label, raw) in sorted(candidates.items())
-            if (ga, label) not in scanned
-        ]
-        if not pending:
-            break
-        for ga, label, raw in pending:
-            scanned.add((ga, label))
-            with zipfile.ZipFile(io.BytesIO(raw)) as inner:
-                collect(inner, label)
-
-    return sorted(((label, raw) for _, label, raw in candidates.values()), key=lambda x: x[0])
+        state = frozenset(label for _, label, _ in selected.values())
+        if state in seen:
+            raise ValueError("Nested archive versions do not converge")
+        seen.add(state)
+        following = direct.copy()
+        for _, label, raw in selected.values():
+            if label not in children:
+                with zipfile.ZipFile(io.BytesIO(raw)) as inner:
+                    children[label] = list(_nested(inner, label))
+            add(following, children[label])
+        if following == selected:
+            return sorted((label, raw) for _, label, raw in selected.values())
+        selected = following
 
 
 class Catalog:
@@ -170,11 +197,9 @@ class Catalog:
         # translations so applying jobs never copies their entire merged tree.
         work = {k: v for k, v in self.en.items()
                 if k in uncovered or self.sources["ru_ru", k] == "pack"}
-        for stem, locale, entries in [("en_us", "en_us", self.en), ("ru_ru", "ru_ru", self.ru),
-                                      ("pack_en", "en_us", work)]:
-            with zipfile.ZipFile(out / f"{stem}.zip", "w", zipfile.ZIP_DEFLATED) as z:
-                for ns, mapping in sorted(group(entries).items()):
-                    z.writestr(f"assets/{ns}/lang/{locale}.json", dump(mapping))
+        write_snapshot(out / "en_us.zip", self.en)
+        write_snapshot(out / "ru_ru.zip", self.ru, "ru_ru")
+        write_snapshot(out / "pack_en.zip", work)
         return {
             "jar_keys": len(self.jar_en), "jar_missing": len(self.jar_en - self.ru.keys()),
             "jarjar_loaded": jarjar_loaded,
@@ -223,12 +248,11 @@ def _parse_snbt_value(text, filename):
         inner = text[1:-1].strip()
         if not inner:
             return []
-        items = SNBT_STR.findall(inner)
-        if SNBT_STR.sub("", inner).replace(",", "").strip():
+        if not re.fullmatch(rf"{SNBT_STR.pattern}(?:\s*,\s*{SNBT_STR.pattern})*\s*,?", inner):
             raise ValueError(f"Unexpected array syntax in {filename}: {text[:64]}")
-        return [item[1:-1] for item in items]
+        return [json.loads(item) for item in SNBT_STR.findall(inner)]
     if SNBT_STR.fullmatch(text):
-        return text[1:-1]
+        return json.loads(text)
     raise ValueError(f"Unexpected value in {filename}: {text[:64]}")
 
 
@@ -242,15 +266,15 @@ def quest_entries(paths):
             s = line.strip()
             if not s or s.startswith(("//", "#")):
                 continue
+            s = s.removesuffix(",").rstrip()
             if cur_key is not None:
                 if s == "]":
                     result[cur_key] = (path.name, cur_items)
                     cur_key = cur_items = None
                     continue
-                item = s.rstrip(",")
-                if not SNBT_STR.fullmatch(item):
+                if not SNBT_STR.fullmatch(s):
                     raise ValueError(f"Unexpected array entry in {path.name}: {line[:64]}")
-                cur_items.append(item[1:-1])
+                cur_items.append(json.loads(s))
                 continue
             if s in ("{", "}"):
                 continue
@@ -276,14 +300,16 @@ def quest_keys(paths):
 
 
 def _is_empty_quest_value(value):
-    return value == "" or (isinstance(value, list) and all(not item for item in value))
+    return not value.strip() if isinstance(value, str) else all(not item.strip() for item in value)
 
 
-def quests(mc, out, pack=PACK):
+def quests(mc, out, pack=PACK, *, sources=None):
     lang = mc / "config/ftbquests/quests/lang"
     en = quest_entries(sorted((lang / "en_us").rglob("*.snbt")))
     if not en:
         raise ValueError(f"Missing split English quests under {lang}")
+    if sources is not None:
+        sources["quests"] = {key: fingerprint(value) for key, (_, value) in en.items()}
     native = quest_entries(sorted((lang / "ru_ru").rglob("*.snbt")))
     ru = quest_entries([pack / "quests_ru/ru_ru.snbt"])
     missing = en.keys() - ru.keys()
@@ -299,6 +325,8 @@ def quests(mc, out, pack=PACK):
     details = {
         "missing": {key: en[key][0] for key in missing},
         "empty_en_missing": sorted(missing & empty_en),
+        "empty_ru": [key for key in shared if key not in empty_en and _is_empty_quest_value(ru[key][1])],
+        "same_as_en": [key for key in shared if key not in empty_en and en[key][1] == ru[key][1]],
         "pack_only": sorted(ru.keys() - en.keys()),
         "type_mismatches": type_mismatches,
         "list_length_mismatches": list_length_mismatches,
@@ -307,6 +335,8 @@ def quests(mc, out, pack=PACK):
     return {
         "en": len(en), "pack": len(ru), "missing": len(missing),
         "empty_en": len(empty_en), "empty_en_missing": len(missing & empty_en),
+        "empty_ru": len(details["empty_ru"]), "same_as_en": len(details["same_as_en"]),
+        "missing_nonempty": len(missing - empty_en),
         "missing_after_native": len(missing - native.keys()), "pack_only": len(details["pack_only"]),
         "type_mismatches": len(type_mismatches), "list_length_mismatches": len(list_length_mismatches),
         "types": Counter(k.split(".")[0] for k in missing),
@@ -314,19 +344,95 @@ def quests(mc, out, pack=PACK):
     }
 
 
-def audit(mc, out, pack=PACK):
-    out.mkdir(exist_ok=True)
+def fingerprint(value):
+    return hashlib.sha256(dump(value).encode("utf-8")).hexdigest()
+
+
+def book_fingerprint(raw, name):
+    text = raw.decode("utf-8-sig").replace("\r\n", "\n").strip()
+    if name.endswith(".json"):
+        try:
+            return fingerprint(json.loads(text))
+        except ValueError:
+            pass  # Some books allow comments. Compare those files as text.
+    return fingerprint(text)
+
+
+def inline_fields(value, path=""):
+    """Herbs & Harvest combines language keys and visible text in one unlocalized tree."""
+    if isinstance(value, dict):
+        for key, child in value.items():
+            field = f"{path}.{key}" if path else key
+            if key in {"literal_text", "summary"} and isinstance(child, str) and child.strip():
+                yield field, child
+            else:
+                yield from inline_fields(child, field)
+    if isinstance(value, list):
+        for index, child in enumerate(value):
+            yield from inline_fields(child, f"{path}[{index}]")
+
+
+def inline_book(raw):
+    text = raw.decode("utf-8-sig").strip()
+    try:
+        value, end = json.JSONDecoder().raw_decode(text)
+    except ValueError as exc:
+        return {"fields": {}, "error": str(exc)}
+    result = {"fields": {}, "references": {}}
+    for field, content in inline_fields(value):
+        is_key = re.fullmatch(r"[a-z0-9_-]+(?:\.[a-z0-9_-]+){2,}", content)
+        result["references" if is_key else "fields"][field] = content
+    if text[end:].strip():
+        result["error"] = "Extra data after the first JSON object"
+    return result
+
+
+def compare_entries(old, new):
+    return {
+        "added": sorted(new.keys() - old.keys()),
+        "removed": sorted(old.keys() - new.keys()),
+        "changed_en": sorted(k for k in old.keys() & new.keys() if old[k] != new[k]),
+    }
+
+
+def changes_since(baseline, previous, sources, current, out):
+    """Compare English inputs, independent of the installed Russian overlays."""
+    report = {kind: compare_entries(previous[kind], entries) for kind, entries in sources.items()}
+    old = dict(english_snapshot(baseline / "en_us.zip"))
+    # A formerly native translation can disappear between releases. Use the
+    # full baseline for today's workload, plus genuinely removed pack entries.
+    scope = {k for k, _ in english_snapshot(out / "pack_en.zip")}
+    scope.update(k for k, _ in english_snapshot(baseline / "pack_en.zip") if k not in current)
+    write_snapshot(out / "baseline_pack_en.zip", {k: old[k] for k in scope & old.keys()})
+    report["lang"] = {}
+    for change, entries in compare_entries(old, current).items():
+        by_namespace = defaultdict(list)
+        for ns, key in entries:
+            by_namespace[ns].append(key)
+        report["lang"][change] = dict(by_namespace)
+    return report
+
+
+def audit(mc, out, pack=PACK, *, baseline=None):
+    if baseline is not None:
+        if baseline.resolve() == out.resolve():
+            raise ValueError("The baseline and output directories must differ")
+        previous = json.loads((baseline / "sources.json").read_bytes())
+    out.mkdir(parents=True, exist_ok=True)
     lang = Catalog()
-    books = defaultdict(set)
+    books = defaultdict(dict)
+    inline = {}
 
     def visit(source, name, read):
         if LANG.fullmatch(name):
             lang.add(source, name, read())
+        elif name.startswith("assets/herbsandharvest/books/") and name.endswith(".json"):
+            inline[name] = inline_book(read())
         elif any(marker in name for marker in BOOK_MARKERS):
             item = book(name)
             if item:
                 kind, path, locale = item
-                books[kind, locale].add(path)
+                books[kind, locale][path] = book_fingerprint(read(), name)
 
     def scan_zip(source, zf):
         for info in zf.infolist():
@@ -343,19 +449,39 @@ def audit(mc, out, pack=PACK):
         with zipfile.ZipFile(io.BytesIO(raw)) as inner:
             scan_zip(label, inner)
 
-    for root in (mc / "kubejs", pack):
+    for source, root in (("kubejs", mc / "kubejs"), ("pack", pack)):
         for sub in ("assets", "data"):
             folder = root / sub
             if not folder.is_dir():
                 continue
             for path in sorted(folder.rglob("*")):
                 if path.is_file():
-                    visit(root.name, path.relative_to(root).as_posix(), path.read_bytes)
+                    visit(source, path.relative_to(root).as_posix(), path.read_bytes)
 
-    result = {"lang": lang.write(out, jarjar_loaded=len(nested)), "quests": quests(mc, out, pack=pack)}
+    sources = {}
+    result = {"lang": lang.write(out, jarjar_loaded=len(nested)),
+              "quests": quests(mc, out, pack=pack, sources=sources)}
     for kind in BOOK_KINDS:
         en, ru = books[kind, "en_us"], books[kind, "ru_ru"]
-        result[kind] = {"english": len(en), "missing_files": sorted(en - ru), "ru_only": sorted(ru - en)}
+        sources[kind] = en
+        result[kind] = {
+            "english": len(en), "missing_files": sorted(en.keys() - ru.keys()),
+            "ru_only": sorted(ru.keys() - en.keys()),
+            "same_as_en": sorted(k for k in en.keys() & ru.keys() if en[k] == ru[k]),
+        }
+    sources["inline_books"] = {name: fingerprint(item) for name, item in inline.items()}
+    result["inline_books"] = {"files": len(inline), "text_fields": sum(len(i["fields"]) for i in inline.values()),
+                              "invalid_json": sorted(name for name, item in inline.items() if "error" in item)}
+    (out / "inline_books.json").write_text(dump(inline), encoding="utf-8")
+    (out / "sources.json").write_text(dump(sources), encoding="utf-8")
+    if baseline is not None:
+        changes = changes_since(baseline, previous, sources, lang.en, out)
+        (out / "changes.json").write_text(dump(changes), encoding="utf-8")
+        result["changes"] = {
+            kind: {name: sum(map(len, keys.values())) if kind == "lang" else len(keys)
+                   for name, keys in groups.items()}
+            for kind, groups in changes.items()
+        }
     (out / "summary.json").write_text(dump(result), encoding="utf-8")
     return result
 
@@ -363,10 +489,14 @@ def audit(mc, out, pack=PACK):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--version", type=version_number, default="8.8")
+    parser.add_argument("--pack", type=Path, default=PACK, help="Russian pack directory")
+    parser.add_argument("--out", type=Path, help="Report directory (default: audit under the reference tree)")
+    parser.add_argument("--baseline", type=Path, help="Prior audit directory with sources.json and en_us.zip")
     args = parser.parse_args()
     root = target(BASE, args.version)
     installed = json.loads((root / "instance.json").read_bytes())
     sync(root, args.version, installed["fileID"], workers=5, offline=True)
-    report = audit(root / "minecraft", root / "audit")
+    out = args.out or root / "audit"
+    report = audit(root / "minecraft", out, args.pack, baseline=args.baseline)
     print(f"ATM10 {args.version}: {report['lang']['missing']} language keys and "
-          f"{report['quests']['missing']} quest language keys missing. See {root / 'audit/summary.json'}")
+          f"{report['quests']['missing']} quest language keys missing. See {out / 'summary.json'}")
