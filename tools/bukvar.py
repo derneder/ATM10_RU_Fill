@@ -32,7 +32,8 @@ TOKENS = {
         r"|\{\s*\d+\s*,\s*(?:number|date|time)\s*(?:,[^{}\n]*)?\}"
     ),
     "resource_id": re.compile(r"(?<![\w:/%])(?:[a-z0-9_.-]+):[a-z0-9_./-]*[a-z0-9_/](?![\w/])"),
-    "url": re.compile(r"""https?://[^\s<>"']+"""),
+    # Patchouli puts the translated caption immediately after $(l:URL).
+    "url": re.compile(r"""(?<=\$\(l:)https?://[^\s<>"')]+|https?://[^\s<>"']+"""),
 }
 ORDERED_TOKENS = {
     "patchouli": re.compile(r"\$\([^()\n]*\)"),

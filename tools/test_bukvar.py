@@ -10,6 +10,13 @@ import bukvar
 
 
 class TestTokenChecks(unittest.TestCase):
+    def test_patchouli_external_link_has_a_translatable_caption(self):
+        source = "$(l:https://example.org/wiki/altar)Click here.$()"
+        target = "$(l:https://example.org/wiki/altar)Подробное руководство.$()"
+        self.assertEqual(bukvar.token_checks(source, target, "mysticalagriculture"), [])
+        self.assertIn("url", bukvar.token_checks(source, target.replace("/altar", "/other"), "test"))
+        self.assertIn("url", bukvar.token_checks("https://a.org/a(b)c", "https://a.org/a(b)d", "test"))
+
     def test_literal_labels_are_translatable_but_tags_must_survive(self):
         for en, ru in [
             ("<Press Shift>", "<Нажмите Shift>"), ("<None>", "<Нет>"),
