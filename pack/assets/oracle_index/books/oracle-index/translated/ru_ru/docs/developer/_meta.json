@@ -1,0 +1,14 @@
+{
+  "setup.mdx": {
+    "name": "Как подключить вики мода"
+  },
+  "markdown.mdx": {
+    "name": "Справочник по Markdown и MDX"
+  },
+  "gradle_task.mdx": {
+    "name": "Синхронизация вики через Gradle (необязательно)"
+  },
+  "content_unlocks.mdx": {
+    "name": "Постепенное открытие страниц"
+  }
+}
