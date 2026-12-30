@@ -1,0 +1,13 @@
+{
+  "getting_started": {
+    "name": "📕 Первые шаги",
+    "icon": null
+  },
+  "multiblocks.mdx": "Мультиблоки",
+  "addons.mdx": "Модули",
+  "particle_accelerator.mdx": "Ускоритель частиц",
+  "reactor": {
+    "name": "☢ Ядерные реакторы",
+    "icon": null
+  }
+}

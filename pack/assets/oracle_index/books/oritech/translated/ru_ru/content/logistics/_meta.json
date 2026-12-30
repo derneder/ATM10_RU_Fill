@@ -1,0 +1,14 @@
+{
+  "creative_storage_block.mdx": "Творческий накопитель энергии",
+  "creative_tank_block.mdx": "Творческий резервуар",
+  "energy_pipe.mdx": "Энергетические трубы",
+  "fluid_pipe.mdx": "Труба для жидкостей",
+  "item_pipe.mdx": "Труба для предметов",
+  "item_filter_block.mdx": "Фильтр предметов",
+  "large_storage_block.mdx": "Большой накопитель энергии",
+  "power_pole_block.mdx": "Опора ЛЭП",
+  "small_storage_block.mdx": "Переносной накопитель энергии",
+  "small_tank_block.mdx": "Переносной резервуар",
+  "superconductor.mdx": "Сверхпроводник",
+  "unstable_container.mdx": "Сейф Шрёдингера"
+}

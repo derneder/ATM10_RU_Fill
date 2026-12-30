@@ -1,0 +1,12 @@
+{
+  "assembler_block.mdx": "Сборщик",
+  "atomic_forge_block.mdx": "Атомная кузня",
+  "centrifuge_block.mdx": "Центрифуга",
+  "cooler_block.mdx": "Промышленный охладитель",
+  "foundry_block.mdx": "Литейная установка",
+  "fragment_forge_block.mdx": "Фрагментарная кузня",
+  "powered_furnace_block.mdx": "Электрическая печь",
+  "pulverizer_block.mdx": "Измельчитель",
+  "refinery_block.mdx": "Нефтеперерабатывающая установка",
+  "refinery_module_block.mdx": "Модуль камеры переработки"
+}

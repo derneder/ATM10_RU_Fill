@@ -1,0 +1,7 @@
+{
+  "accelerator_controller.mdx": "Контроллер ускорителя частиц",
+  "accelerator_motor.mdx": "Линейный двигатель ускорителя частиц",
+  "accelerator_ring.mdx": "Направляющее кольцо ускорителя частиц",
+  "accelerator_sensor.mdx": "Датчик скорости частиц",
+  "particle_collector_block.mdx": "Поглотитель тахионов"
+}

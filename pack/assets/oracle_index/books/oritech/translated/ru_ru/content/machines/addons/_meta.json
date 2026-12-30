@@ -1,0 +1,21 @@
+{
+  "capacitor_addon_extender.mdx": "Расширитель модулей с накопителем энергии",
+  "machine_extender.mdx": "Расширитель модулей",
+  "machine_capacitor_addon.mdx": "Модуль-конденсатор",
+  "machine_acceptor_addon.mdx": "Модуль приёма энергии",
+  "machine_speed_addon.mdx": "Модуль скорости",
+  "machine_efficiency_addon.mdx": "Модуль эффективности",
+  "machine_ultimate_addon.mdx": "Модуль матрицы синергии",
+  "machine_burst_addon.mdx": "Модуль форсажа",
+  "machine_processing_addon.mdx": "Модуль дополнительной камеры обработки",
+  "machine_fluid_addon.mdx": "Модуль для жидкостей",
+  "machine_inventory_proxy_addon.mdx": "Модуль доступа к инвентарю",
+  "machine_redstone_addon.mdx": "Модуль управления",
+  "steam_boiler_addon.mdx": "Модуль парового котла",
+  "machine_hunter_addon.mdx": "Модуль охотника",
+  "quarry_addon.mdx": "Карьерный модуль",
+  "crop_filter_addon.mdx": "Модуль фильтра культур",
+  "machine_yield_addon.mdx": "Модуль добычи",
+  "machine_silk_touch_addon.mdx": "Модуль шёлкового касания",
+  "machine_combi_addon.mdx": "Сердце машины"
+}

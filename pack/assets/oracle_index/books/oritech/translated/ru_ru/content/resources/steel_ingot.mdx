@@ -1,0 +1,28 @@
+---
+id: oritech:steel_ingot
+title: "Сталь"
+type: item
+related_items: ["oritech:steel_dust", "oritech:steel_block"]
+---
+
+Сталь — сплав среднего уровня. Она нужна для изготовления [каркасов машин](@oritech:machine_frame_block), [труб для предметов](@oritech:item_pipe) и других компонентов.
+
+Сталь можно сделать в сетке крафта из железа и угля:
+
+<CraftingRecipe
+    slots={[
+        'minecraft:iron_ingot',
+        'minecraft:iron_ingot',
+        '',
+        'minecraft:coal',
+        'minecraft:coal',
+        '',
+        '',
+        '',
+        ''
+    ]}
+    result="oritech:steel_ingot"
+    count={1}
+/>
+
+В [литейной установке](@oritech:foundry_block) можно получить больше стали из меньшего количества железа и угля.
