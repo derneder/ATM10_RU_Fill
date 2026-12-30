@@ -41,16 +41,20 @@ def extract(z, root):
         if stat.S_ISLNK(entry.external_attr >> 16) or size + entry.file_size > max_total:
             raise ValueError(f"Invalid override {entry.filename}")
         path.parent.mkdir(parents=True, exist_ok=True)
+        dst = tempfile.NamedTemporaryFile(dir=path.parent, delete=False)
+        tmp = Path(dst.name)
         try:
-            with z.open(entry) as src, path.open("wb") as dst:
+            with dst, z.open(entry) as src:
                 while chunk := src.read(min(1024**2, max_total - size + 1)):
                     size += len(chunk)
                     if size > max_total:
                         raise ValueError(f"Oversize override {entry.filename}")
                     dst.write(chunk)
-        except Exception:
-            path.unlink(missing_ok=True)
-            raise
+                if dst.tell() != entry.file_size:
+                    raise ValueError(f"Override length mismatch: {entry.filename}")
+            tmp.replace(path)
+        finally:
+            tmp.unlink(missing_ok=True)
 
 
 def check_metadata(meta, project, file_id):
@@ -183,7 +187,19 @@ def download(meta, path, sha1, offline):
             if offline:
                 raise
     path.parent.mkdir(parents=True, exist_ok=True)
-    with request(meta["projectId"], meta["id"], binary=True) as src:
+    try:
+        response = request(meta["projectId"], meta["id"], binary=True)
+    except urllib.error.HTTPError as error:
+        # Some old file endpoints return 404 even though the same pinned JAR
+        # still exists on the publisher's CDN (e.g. ATM10 8.6 NoChatReports).
+        if error.code != 404 or not sha1 or not path.name.lower().endswith(".jar"):
+            raise
+        error.close()
+        group, item = divmod(meta["id"], 1000)
+        name = urllib.parse.quote(meta["fileName"], safe="")
+        url = f"https://mediafilez.forgecdn.net/files/{group}/{item}/{name}"
+        response = urllib.request.build_opener(ForgeRedirect).open(url, timeout=60)
+    with response as src:
         return save_checked(src, path, size, sha1)
 
 

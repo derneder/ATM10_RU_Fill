@@ -31,6 +31,16 @@ class TestFiles(unittest.TestCase):
             atm10.extract(z, self.root)
         self.assertEqual((self.root / "kubejs/assets/mod/test.json").read_bytes(), b"{}")
 
+    def test_extract_failure_preserves_previous_file(self):
+        target = self.root / "old.json"
+        target.write_bytes(b"previous")
+        broken = archive("overrides/old.json").replace(b"{}", b"xx")
+        with zipfile.ZipFile(io.BytesIO(broken)) as z:
+            with self.assertRaises(zipfile.BadZipFile):
+                atm10.extract(z, self.root)
+        self.assertEqual(target.read_bytes(), b"previous")
+        self.assertEqual(list(self.root.iterdir()), [target])
+
     def test_unsafe_archive_paths(self):
         for path in ["../test", "foo/../../test", "/test", r"..\test", "C:/bad"]:
             with self.subTest(path=path), self.assertRaises(ValueError):
@@ -132,6 +142,20 @@ class TestFiles(unittest.TestCase):
         with self.assertRaises(ValueError):
             atm10.download(meta, path, "f" * 40, offline=True)
         self.assertEqual(path.read_bytes(), raw)
+
+    def test_missing_download_link_retries_only_pinned_jars_at_official_cdn(self):
+        raw = archive()
+        path = self.root / "mod 1.jar"
+        meta = {"projectId": 10, "id": 5885735, "fileName": path.name, "fileLength": len(raw)}
+        error = urllib.error.HTTPError("url", 404, "Not Found", {}, None)
+        sha1 = hashlib.sha1(raw).hexdigest()
+        with mock.patch.object(atm10, "request", side_effect=error), \
+                mock.patch.object(urllib.request.OpenerDirector, "open", return_value=io.BytesIO(raw)) as cdn:
+            with self.assertRaises(urllib.error.HTTPError):
+                atm10.download(meta, path, None, False)
+            cdn.assert_not_called()
+            self.assertEqual(atm10.download(meta, path, sha1, False)["sha1"], sha1)
+            cdn.assert_called_once_with("https://mediafilez.forgecdn.net/files/5885/735/mod%201.jar", timeout=60)
 
 
 class TestInstance(unittest.TestCase):
