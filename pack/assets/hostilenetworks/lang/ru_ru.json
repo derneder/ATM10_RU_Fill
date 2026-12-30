@@ -23,5 +23,10 @@
   "hostilenetworks.trivia.eternal_starlight.tangled": "Страж проклятого сада.\nЕго череп может атаковать врагов\nдаже после его смерти.",
   "hostilenetworks.trivia.eternal_starlight.tangled_hatred": "Длинный.\nОчень длинный.\nОчень-очень дли-и-и-инный.",
   "hostilenetworks.trivia.eternal_starlight.thirst_walker": "Существо, похожее на эндермена.\nХочет съесть всё\nна свете.\nВключая вас.",
-  "hostilenetworks.trivia.eternal_starlight.yeti": "С него можно состричь\nбелый мех йети, как шерсть.\nНо покрасить его нельзя."
+  "hostilenetworks.trivia.eternal_starlight.yeti": "С него можно состричь\nбелый мех йети, как шерсть.\nНо покрасить его нельзя.",
+  "block.hostilenetworks.data_center_io_port.desc3": "Shift + ПКМ — заблокировать смену режима",
+  "hostilenetworks.io_port.locked": "Заблокирован",
+  "hostilenetworks.io_port.mode_locked": "Режим: %s (заблокирован)",
+  "hostilenetworks.io_port.unlocked": "Разблокирован",
+  "hostilenetworks.jei.io_port.lock": "Нажмите Shift + ПКМ пустой рукой, чтобы заблокировать или разблокировать порт. Режим заблокированного порта изменить нельзя."
 }

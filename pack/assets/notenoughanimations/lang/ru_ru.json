@@ -13,5 +13,7 @@
   "text.nea.maxBlockingAngle.tooltip": "Задаёт угол блокировки поворота при блокировании. Работает только в режиме «Нет».",
   "text.nea.maxNormalAngle": "Обычный угол",
   "text.nea.maxNormalAngle.tooltip": "Задаёт обычный угол блокировки поворота. Работает только в режиме «Нет».",
-  "text.nea.tab.lantern": "Фонари"
+  "text.nea.tab.lantern": "Фонари",
+  "text.nea.enable.holdupLockToFP": "Осмотр только от первого лица",
+  "text.nea.enable.holdupLockToFP.tooltip": "Показывать анимацию осмотра предметов только при виде от первого лица."
 }

@@ -165,5 +165,6 @@
   "tooltip.auroral.snow_angel.fades": "Исчезает через 5 минут; сохраните замёрзшими лепестками",
   "tooltip.auroral.snow_angel.imprint": "Отпечатывается на снегу нажатием ПКМ с приседанием",
   "trim_material.auroral.shimmersteel": "Из мерцающей стали",
-  "upgrade.auroral.shimmersteel_upgrade": "Улучшение до мерцающей стали"
+  "upgrade.auroral.shimmersteel_upgrade": "Улучшение до мерцающей стали",
+  "auroral.jei.basin_infusion.aura_cost": "Затраты ауры: %s"
 }

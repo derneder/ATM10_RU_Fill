@@ -1,3 +1,25 @@
 {
-  "commands.sophisticatedbackpacks.template.unsupported_host": "Для шаблонов нужна группа связанных хранилищ, в которой главным является рюкзак"
+  "commands.sophisticatedbackpacks.template.unsupported_host": "Для шаблонов нужна группа связанных хранилищ, в которой главным является рюкзак",
+  "block.sophisticatedbackpacks.sleeping_bag": "Спальный мешок",
+  "gui.sophisticatedbackpacks.status.sleeping_bag_look_at_ground": "Посмотрите на поверхность рядом с собой, чтобы разместить рюкзак и разложить спальный мешок.",
+  "gui.sophisticatedbackpacks.status.sleeping_bag_no_space": "Не удалось найти безопасное место для рюкзака и спального мешка.",
+  "gui.sophisticatedbackpacks.status.sleeping_bag_occupied": "Этот спальный мешок уже занят.",
+  "gui.sophisticatedbackpacks.status.sleeping_bag_physical_backpack_required": "Чтобы разложить или свернуть спальный мешок, воспользуйтесь самим рюкзаком.",
+  "gui.sophisticatedbackpacks.status.sleeping_bag_primary_backpack_required": "Чтобы разложить или свернуть спальный мешок, воспользуйтесь основным связанным рюкзаком.",
+  "gui.sophisticatedbackpacks.status.sleeping_bag_protected": "Здесь нельзя свернуть спальный мешок.",
+  "gui.sophisticatedbackpacks.status.sleeping_bag_unsafe_dimension": "В этом измерении нельзя пользоваться спальными мешками.",
+  "gui.sophisticatedbackpacks.status.sleeping_bag_unsafe_space": "Здесь нет безопасного места для сна или пробуждения.",
+  "gui.sophisticatedbackpacks.upgrades.sleeping.tooltip": "Настройки улучшения «Сон»",
+  "item.sophisticatedbackpacks.sleeping_bag_preview": "Предпросмотр спального мешка",
+  "item.sophisticatedbackpacks.sleeping_upgrade": "Улучшение «Сон»",
+  "item.sophisticatedbackpacks.sleeping_upgrade.tooltip": "Добавляет к рюкзаку спальный мешок\nЕго можно разложить на земле и лечь спать",
+  "jei.sophisticatedbackpacks.sleeping_upgrade.matching_wool": "Три блока шерсти одного цвета придадут мешку этот цвет.",
+  "jei.sophisticatedbackpacks.sleeping_upgrade.mixed_wool": "Если взять шерсть разных цветов, мешок получит цвет по умолчанию.",
+  "sleeping.sophisticatedbackpacks.deploy": "Разложить спальный мешок",
+  "sleeping.sophisticatedbackpacks.key_detail": "Клавиша %s",
+  "sleeping.sophisticatedbackpacks.key_disabled": "Не раскладывать спальный мешок по нажатию клавиши",
+  "sleeping.sophisticatedbackpacks.key_enabled": "Раскладывать спальный мешок по нажатию клавиши",
+  "sleeping.sophisticatedbackpacks.pick_up": "Свернуть спальный мешок",
+  "sleeping.sophisticatedbackpacks.remove_deployed": "Сверните спальный мешок, прежде чем извлекать улучшение.",
+  "upgrade_group.sophisticatedbackpacks.sleeping": "Сон"
 }

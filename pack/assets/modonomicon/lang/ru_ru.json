@@ -39,5 +39,7 @@
   "book.modonomicon.demo.features.file_pages.replacement.text": "Этот текст взят из файловой страницы `40_override_by_id.json`, \\\nкоторая заменила исходную страницу с идентификатором `replaced`.\n",
   "book.modonomicon.demo.features.file_pages.replacement.title": "Заменяющая страница",
   "book.modonomicon.demo.features.file_pages.staying.text": "Эта страница не является целью ни одной файловой страницы, поэтому она остаётся.\nУ неё выполняется `load_condition` (мод загружен: modonomicon).\n",
-  "book.modonomicon.demo.features.file_pages.staying.title": "Остающаяся страница"
+  "book.modonomicon.demo.features.file_pages.staying.title": "Остающаяся страница",
+  "modonomicon.gui.book_build_failed": "Не удалось собрать книгу, поэтому её нельзя открыть. Сообщите об этом автору мода, который добавляет книгу.",
+  "modonomicon.gui.book_not_found": "Книга «%s» не найдена или не загрузилась. Поищите сообщения об ошибках в журнале."
 }

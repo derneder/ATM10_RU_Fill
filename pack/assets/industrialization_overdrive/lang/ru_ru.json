@@ -110,5 +110,6 @@
   "text.industrialization_overdrive.me_hatch_storage_mode_needs_cell": "Нужна ячейка хранения: без неё шлюз не принимает выходы.",
   "text.industrialization_overdrive.me_hatch_storage_mode_state": "Режим хранения: %s",
   "text.industrialization_overdrive.mixed_input_hatch": "Смешанный шлюз ввода",
-  "text.industrialization_overdrive.mixed_output_hatch": "Смешанный шлюз вывода"
+  "text.industrialization_overdrive.mixed_output_hatch": "Смешанный шлюз вывода",
+  "text.industrialization_overdrive.multiblock_builder_outside_build_height": "Блок в точке %s нельзя установить за пределами допустимой высоты строительства."
 }

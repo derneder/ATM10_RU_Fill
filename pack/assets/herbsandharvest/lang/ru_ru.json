@@ -877,5 +877,7 @@
   "tooltip.item.spice_jar.amount": "Количество: %s",
   "tooltip.item.spice_jar.contents": "Содержит: ",
   "herbsandharvest.guide_book.chapters.pantry_caption": "",
-  "tooltip.item.herbsandharvest.lasagna_pan.meal_info2": ""
+  "tooltip.item.herbsandharvest.lasagna_pan.meal_info2": "",
+  "block.herbsandharvest.mug": "Глиняная кружка",
+  "herbsandharvest.configuration.show_nutrition_tooltips": "Показывать пищевую ценность в подсказках"
 }

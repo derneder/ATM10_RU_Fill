@@ -788,5 +788,13 @@
   "tooltip.logisticsnetworks.recipe_card.side_node": "как у узла",
   "tooltip.logisticsnetworks.recipe_card.slots": "Слоты: %s",
   "tooltip.logisticsnetworks.recipe_card.slots_any": "Слоты: любые",
-  "tooltip.logisticsnetworks.recipe_card.slots_split": "Слоты: %s, равномерно"
+  "tooltip.logisticsnetworks.recipe_card.slots_split": "Слоты: %s, равномерно",
+  "gui.logisticsnetworks.config.client.sidesFromClickedFace": "Определять сторону по выбранной грани",
+  "gui.logisticsnetworks.create_network.name_required": "Сначала введите название в поле",
+  "gui.logisticsnetworks.graph.channel_filter": "Канал: %s",
+  "gui.logisticsnetworks.graph.channel_filter.all": "Все",
+  "gui.logisticsnetworks.graph.role.both": "О/П",
+  "gui.logisticsnetworks.graph.role.receiver": "П",
+  "gui.logisticsnetworks.graph.role.sender": "О",
+  "gui.logisticsnetworks.node.network_group": "%s (%s)"
 }

@@ -32,5 +32,11 @@
   "key.hypertube.tube_escape": "Выход из гипертрубы",
   "subtitles.create_hypertube.chose_direction": "Выбор направления",
   "subtitles.create_hypertube.entrance_close": "Вход в гипертрубу закрывается",
-  "subtitles.create_hypertube.entrance_open": "Вход в гипертрубу открывается"
+  "subtitles.create_hypertube.entrance_open": "Вход в гипертрубу открывается",
+  "hypertube.hud.splitter.forced": "Заданный маршрут",
+  "hypertube.hud.splitter.front": "Прямо",
+  "hypertube.hud.splitter.left": "Налево",
+  "hypertube.hud.splitter.right": "Направо",
+  "item.create_hypertube.hypertube_funnel.tooltip.placement": "Нельзя разместить в мире.",
+  "item.create_hypertube.hypertube_funnel.tooltip.recipe": "Используется только для крафта."
 }

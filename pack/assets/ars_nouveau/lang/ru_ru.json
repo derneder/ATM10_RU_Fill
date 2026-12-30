@@ -1020,5 +1020,14 @@
   "tooltip.drygmy_shard2": "Дань тому, что когда-то было.",
   "tooltip.starbuncle_shard2": "Сделано с любовью.",
   "tooltip.whirlisprig_shard2": "Природный портрет.",
-  "tooltip.wixie_shard2": "Знания в обмен на свободу."
+  "tooltip.wixie_shard2": "Знания в обмен на свободу.",
+  "ars_nouveau.book_offset": "Смещение книги заклинаний по оси Y: ",
+  "ars_nouveau.click_to_add": "Нажмите, чтобы добавить цвет в избранное",
+  "ars_nouveau.gradient_color_2": "Необязательный цвет. Нажмите ПКМ, чтобы удалить.",
+  "ars_nouveau.gradient_mode": "Градиент",
+  "ars_nouveau.particle.property.transparency": "Прозрачность",
+  "ars_nouveau.right_click_to_remove": "Нажмите ПКМ, чтобы удалить",
+  "ars_nouveau.rotating_turret_aims": "Теперь турель нацелена на %s",
+  "ars_nouveau.solid_mode": "Сплошной цвет",
+  "ars_nouveau.transparency": "Прозрачность"
 }

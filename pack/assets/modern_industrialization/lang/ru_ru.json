@@ -75,5 +75,21 @@
   "text.modern_industrialization.MachineMultipleRecipes1": "Входные ресурсы подходят более чем под один рецепт.",
   "text.modern_industrialization.MachineMultipleRecipes2": "Заблокируйте все выходные слоты, причём хотя бы один — на нужный результат.",
   "text.modern_industrialization.MeWire": "Передаёт %s ME-каналов, как ME-кабели из флюиса, но не может подключаться к подчастям. Делит блок с трубами и кабелями Modern Industrialization (не более 3).",
-  "item_tooltip.modern_industrialization.cable.line_0": " "
+  "item_tooltip.modern_industrialization.cable.line_0": " ",
+  "block.modern_industrialization.atomic_energy_input_hatch": "Энергетический шлюз ввода атомного напряжения",
+  "block.modern_industrialization.atomic_energy_output_hatch": "Энергетический шлюз вывода атомного напряжения",
+  "block.modern_industrialization.atomic_fluid_input_hatch": "Атомный жидкостный шлюз ввода",
+  "block.modern_industrialization.atomic_fluid_output_hatch": "Атомный жидкостный шлюз вывода",
+  "block.modern_industrialization.atomic_item_input_hatch": "Атомный предметный шлюз ввода",
+  "block.modern_industrialization.atomic_item_output_hatch": "Атомный предметный шлюз вывода",
+  "block.modern_industrialization.auto_empowerer": "Автоматический наполнитель",
+  "block.modern_industrialization.auto_enchanting_apparatus": "Автоматический чарующий аппарат",
+  "block.modern_industrialization.auto_fermenting_press": "Автоматический ферментационный пресс",
+  "block.modern_industrialization.auto_reconstructor": "Автоматический реконструктор",
+  "block.modern_industrialization.runic_enchantment_printer": "Рунический принтер чар",
+  "rei_categories.modern_industrialization.auto_empowerer": "Автоматический наполнитель",
+  "rei_categories.modern_industrialization.auto_enchanting_apparatus": "Автоматический чарующий аппарат",
+  "rei_categories.modern_industrialization.auto_fermenting_press": "Автоматический ферментационный пресс",
+  "rei_categories.modern_industrialization.auto_reconstructor": "Автоматический реконструктор",
+  "rei_categories.modern_industrialization.runic_enchantment_printer": "Рунический принтер чар"
 }

@@ -12,5 +12,6 @@
   "moogs_structures.config.reload_notice": "Изменения вступят в силу после перезагрузки мира (выйдите в главное меню и зайдите снова или выполните /reload) и затронут только новые чанки.",
   "moogs_structures.config.title": "Структуры Moog's",
   "moogs_structures.config.universal_frequency": "Общая частота",
-  "moogs_structures.config.universal_frequency.tooltip": "Насколько часто встречается каждая структура Moog's. 2x — примерно вдвое больше, 0.5x — примерно вдвое меньше."
+  "moogs_structures.config.universal_frequency.tooltip": "Насколько часто встречается каждая структура Moog's. 2x — примерно вдвое больше, 0.5x — примерно вдвое меньше.",
+  "moogs_structures.config.turned_off_by": "%s: отключено (%s)"
 }

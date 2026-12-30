@@ -152,5 +152,17 @@
   "key.jei.shareToChat": "Поделиться предметом в чате",
   "key.jei.toggleCheatMode.description": "Включить или выключить режим жульничества.",
   "key.jei.toggleCheatModeConfigButton.description": "Включить или выключить режим жульничества.",
-  "key.jei.toggleEditMode.description": "Включить или выключить режим скрытия ингредиентов."
+  "key.jei.toggleEditMode.description": "Включить или выключить режим скрытия ингредиентов.",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode": "Предпросмотр рецептов в закладках",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.description": "Выберите, когда показывать рецепт и дополнительные сведения в закладках. Режим «При нажатии Shift» использует назначенную клавишу просмотра подробностей закладки.",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.ALWAYS": "Всегда",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.ALWAYS.description": "Показывать рецепт и дополнительные сведения без нажатия клавиш.",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.DISABLED": "Отключено",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.DISABLED.description": "Скрывать предпросмотр рецептов в закладках.",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.SHIFT": "При нажатии Shift",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.SHIFT.description": "Показывать рецепт и дополнительные сведения, пока нажата клавиша просмотра подробностей закладки (по умолчанию Shift).",
+  "jei.config.client.quickMenu": "Быстрое меню JEI",
+  "jei.tooltip.config.open.full": "Нажмите ещё раз, чтобы открыть экран настроек.",
+  "jei.tooltip.config.open.full.direct": "Нажмите, чтобы открыть экран настроек.",
+  "jei.tooltip.config.open.quick": "Нажмите, чтобы открыть меню быстрых настроек JEI."
 }

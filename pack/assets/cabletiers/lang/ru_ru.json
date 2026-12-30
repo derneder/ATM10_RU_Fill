@@ -188,5 +188,11 @@
   "text.autoconfig.cabletiers.option.tieredInterfaces.ultraEnergyUsage.tooltip": "Энергия, потребляемая ультра интерфейсом.",
   "text.autoconfig.cabletiers.option.tieredInterfaces.ultraTransferQuotaMultiplier": "Множитель квоты передачи (ультра уровень)",
   "text.autoconfig.cabletiers.option.tieredInterfaces.ultraTransferQuotaMultiplier.tooltip": "Множитель квоты передачи ультра интерфейса.",
-  "text.autoconfig.cabletiers.title": "Настройки Cable Tiers"
+  "text.autoconfig.cabletiers.title": "Настройки Cable Tiers",
+  "text.autoconfig.cabletiers.option.tieredAutocrafters.creativePatternSlotCount": "Слоты для шаблонов (творческий уровень)",
+  "text.autoconfig.cabletiers.option.tieredAutocrafters.creativePatternSlotCount.tooltip": "Количество слотов для шаблонов в творческом автокрафтере.",
+  "text.autoconfig.cabletiers.option.tieredAutocrafters.megaPatternSlotCount": "Слоты для шаблонов (уровень МЕГА)",
+  "text.autoconfig.cabletiers.option.tieredAutocrafters.megaPatternSlotCount.tooltip": "Количество слотов для шаблонов в автокрафтере уровня МЕГА.",
+  "text.autoconfig.cabletiers.option.tieredAutocrafters.ultraPatternSlotCount": "Слоты для шаблонов (уровень «Ультра»)",
+  "text.autoconfig.cabletiers.option.tieredAutocrafters.ultraPatternSlotCount.tooltip": "Количество слотов для шаблонов в автокрафтере уровня «Ультра»."
 }

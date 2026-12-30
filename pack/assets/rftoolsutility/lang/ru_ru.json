@@ -240,5 +240,6 @@
   "message.rftoolsutility.weakness_module.header": "Этот модуль накладывает слабость при использовании в контроллере среды",
   "message.rftoolsutility.weakness_module.power": "Расход: ",
   "message.rftoolsutility.weakness_module.warning": "Этот модуль действует только на мобов (см. конфигурацию)",
-  "message.rftoolsutility.wire.header": "Провод — очень простой редстоуновый провод без лагов. Проводит сигнал только по прямой"
+  "message.rftoolsutility.wire.header": "Провод — очень простой редстоуновый провод без лагов. Проводит сигнал только по прямой",
+  "gui.rftoolsutility.spawner.no_recipe": "Нет рецепта"
 }

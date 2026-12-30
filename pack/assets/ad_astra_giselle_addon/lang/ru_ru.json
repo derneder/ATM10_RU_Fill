@@ -49,5 +49,13 @@
   "rocket_sensing_type.ad_astra_giselle_addon.lander_found.desc": "Выдаёт %2$s, если найден посадочный модуль",
   "rocket_sensing_type.ad_astra_giselle_addon.launch_countdown": "Обратный отсчёт до запуска",
   "rocket_sensing_type.ad_astra_giselle_addon.launch_countdown.desc1": "Выдаёт аналоговый сигнал по обратному отсчёту до запуска",
-  "rocket_sensing_type.ad_astra_giselle_addon.launch_countdown.desc2": "Сначала выдаёт 0, сигнал растёт по мере уменьшения отсчёта"
+  "rocket_sensing_type.ad_astra_giselle_addon.launch_countdown.desc2": "Сначала выдаёт 0, сигнал растёт по мере уменьшения отсчёта",
+  "item.ad_astra_giselle_addon.spbackbacks_netherite_oxygen_can_upgrade": "Улучшение «Незеритовый кислородный баллон»",
+  "item.ad_astra_giselle_addon.spbackbacks_netherite_oxygen_can_upgrade.tooltip": "Для «Космического дыхания» используется кислород из улучшения рюкзака «Резервуар». Работает даже на жарких планетах.",
+  "item.ad_astra_giselle_addon.spbackbacks_oxygen_can_upgrade": "Улучшение «Кислородный баллон»",
+  "item.ad_astra_giselle_addon.spbackbacks_oxygen_can_upgrade.tooltip": "Для «Космического дыхания» используется кислород из улучшения рюкзака «Резервуар».",
+  "item.ad_astra_giselle_addon.trbackpack_netherite_oxygen_can_upgrade": "Улучшение «Незеритовый кислородный баллон»",
+  "item.ad_astra_giselle_addon.trbackpack_netherite_oxygen_can_upgrade.tooltip": "Установите в слот улучшений вместе с улучшением «Резервуары», чтобы подавать кислород из резервуаров для «Космического дыхания» даже на жарких планетах.",
+  "item.ad_astra_giselle_addon.trbackpack_oxygen_can_upgrade": "Улучшение «Кислородный баллон»",
+  "item.ad_astra_giselle_addon.trbackpack_oxygen_can_upgrade.tooltip": "Установите в слот улучшений вместе с улучшением «Резервуары», чтобы подавать кислород из резервуаров для «Космического дыхания»."
 }

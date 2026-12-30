@@ -45,5 +45,6 @@
   "utilitarian.drit.description": "Больно. На нём может расти трава.",
   "utilitarian.grrass.description": "Тоже больно. Не дайте молнии в неё ударить!",
   "utilitarian.no_raider.description": "Поставьте на аванпосте, чтобы разбойники перестали возвращаться",
-  "utilitarian.sound_muffler.tooltip": "Заглушает звуки в радиусе %s бл."
+  "utilitarian.sound_muffler.tooltip": "Заглушает звуки в радиусе %s бл.",
+  "utilitarian.configuration.magnetRange": "Радиус действия магнита"
 }

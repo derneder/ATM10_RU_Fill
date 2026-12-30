@@ -1,0 +1,5 @@
+{
+  "ftbfiltersystem.message.gave_or_filter": "Создан фильтр «Любой из». Уникальных предметов: %s",
+  "ftbfiltersystem.message.hold_shift": "Удерживайте Shift, чтобы узнать подробности",
+  "ftbfiltersystem.message.or_filter": "Любой предмет из списка (%s)"
+}

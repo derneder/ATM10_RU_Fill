@@ -90,5 +90,19 @@
   "tips.railcraft.tag_filter.change_tag": "Используйте для смены тега",
   "tips.railcraft.tag_filter.prototype": "Предмет:",
   "tips.railcraft.tag_filter.tag": "Тег:",
-  "tips.railcraft.wire": "Передаёт заряд между блоками"
+  "tips.railcraft.wire": "Передаёт заряд между блоками",
+  "entity.railcraft.diesel_locomotive": "Тепловоз",
+  "item.railcraft.diesel_locomotive": "Тепловоз",
+  "item.railcraft.iceman_backpack": "Рюкзак заготовителя льда",
+  "item.railcraft.signalman_backpack": "Рюкзак сигналиста",
+  "item.railcraft.trackman_backpack": "Рюкзак путейца",
+  "item.railcraft.woven_iceman_backpack": "Плетёный рюкзак заготовителя льда",
+  "item.railcraft.woven_signalman_backpack": "Плетёный рюкзак сигналиста",
+  "item.railcraft.woven_trackman_backpack": "Плетёный рюкзак путейца",
+  "railcraft.configuration.smoothCartMovement": "Плавное движение вагонеток",
+  "railcraft.configuration.turbineEnergyOutputRateMultiplier": "Множитель скорости отдачи энергии паровой турбины",
+  "railcraft.configuration.turbinePowerMultiplier": "Множитель мощности паровой турбины",
+  "screen.railcraft.locomotive.diesel.mode.description.idle": "Двигатель работает на холостом ходу, расходует меньше топлива и остаётся прогретым.",
+  "screen.railcraft.locomotive.diesel.mode.description.running": "Приводит тепловоз в движение.",
+  "screen.railcraft.locomotive.diesel.mode.description.shutdown": "Глушит двигатель. Тепловоз останавливается, а двигатель остывает."
 }

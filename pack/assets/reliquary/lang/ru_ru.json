@@ -242,5 +242,8 @@
   "waila.reliquary.pedestal.state": "Состояние: %s",
   "waila.reliquary.pedestal.state.off": "ВЫКЛ",
   "waila.reliquary.pedestal.state.on": "ВКЛ",
-  "waila.reliquary.pedestal.switched_on": "Переключён"
+  "waila.reliquary.pedestal.switched_on": "Переключён",
+  "reliquary.configuration.huntableEntitiesBlockList": "Сущности, которые нельзя отслеживать",
+  "reliquary.configuration.pushableEntitiesBlockList": "Сущности, которые нельзя отталкивать",
+  "reliquary.configuration.pushableProjectilesBlockList": "Снаряды, которые нельзя отталкивать"
 }

@@ -75,5 +75,15 @@
   "transmog.irons_lib.standard_wizard_robes": "Мантия волшебника",
   "transmog.irons_lib.traveler": "Путешественник",
   "transmog.irons_lib.witchhunter": "Охотник на ведьм",
-  "tooltip.irons_lib.shift_tooltip": "[%s] +"
+  "tooltip.irons_lib.shift_tooltip": "[%s] +",
+  "block.irons_lib.player_statue.pose.dafoe_i": "Дефо I",
+  "block.irons_lib.player_statue.pose.dafoe_ii": "Дефо II",
+  "block.irons_lib.player_statue.pose.dinnerbone": "Dinnerbone",
+  "block.irons_lib.player_statue.pose.him": "Он",
+  "block.irons_lib.player_statue.pose.mantis": "Богомол",
+  "block.irons_lib.player_statue.pose.perched": "На насесте",
+  "block.irons_lib.player_statue.pose.salute": "Воинское приветствие",
+  "block.irons_lib.player_statue.pose.scout_salute": "Скаутское приветствие",
+  "transmog.irons_lib.merrymancer": "Праздничный чародей",
+  "transmog.irons_lib.merrymancer_hat": "Шляпа праздничного чародея"
 }

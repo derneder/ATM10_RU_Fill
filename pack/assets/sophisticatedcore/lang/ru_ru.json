@@ -31,5 +31,7 @@
   "tooltip.sophisticatedcore.linked_storage.secondary_named": "%s (%s)",
   "item.sophisticatedcore.storage.tooltip.fluid_with_capacity": "%s / %s mB %s",
   "item.sophisticatedcore.storage.tooltip.fluid_xp": "%s ур. опыта %s",
-  "item.sophisticatedcore.storage.tooltip.fluid_xp_with_capacity": "%s / %s ур. опыта %s"
+  "item.sophisticatedcore.storage.tooltip.fluid_xp_with_capacity": "%s / %s ур. опыта %s",
+  "sophisticatedcore.configuration.disabledItems": "Отключённые предметы мода",
+  "sophisticatedcore.configuration.disabledItems.tooltip": "Укажите реестровые ID предметов, которые нужно отключить в рецептах и скрыть на вкладках творческого режима. Остальные предметы останутся доступны.\nПример: sophisticatedbackpacks:smelting_upgrade"
 }

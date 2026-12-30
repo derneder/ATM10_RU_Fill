@@ -165,5 +165,6 @@
   "potion.potency.6": "VI",
   "potion.potency.7": "VII",
   "potion.potency.8": "XIII",
-  "potion.potency.9": "IX"
+  "potion.potency.9": "IX",
+  "death.attack.blood_magic.else": "%1$s пал жертвой магии крови"
 }

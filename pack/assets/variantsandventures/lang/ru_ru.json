@@ -4,5 +4,20 @@
   "yacl3.config.variantsandventures:variantsandventures.murkSpawnMinGroupSize": "Минимальный размер группы омутов",
   "yacl3.config.variantsandventures:variantsandventures.murkSpawnMinGroupSize.desc": "Минимальное количество омутов, появляющихся одновременно в биомах тёплого океана.",
   "yacl3.config.variantsandventures:variantsandventures.murkSpawnWeight": "Вес появления омута",
-  "yacl3.config.variantsandventures:variantsandventures.murkSpawnWeight.desc": "Вес появления омута: чем выше значение, тем чаще омут появляется по сравнению с другими мобами в биомах тёплого океана."
+  "yacl3.config.variantsandventures:variantsandventures.murkSpawnWeight.desc": "Вес появления омута: чем выше значение, тем чаще омут появляется по сравнению с другими мобами в биомах тёплого океана.",
+  "yacl3.config.variantsandventures:variantsandventures.category.vanilla_mobs.group.frostbite": "Обмороженный",
+  "yacl3.config.variantsandventures:variantsandventures.enableBetterFrostbiteSpawns": "Включить улучшенное появление обмороженных",
+  "yacl3.config.variantsandventures:variantsandventures.enableBetterFrostbiteSpawns.desc": "Если включено, в холодных биомах вместо зомби может появиться обмороженный.",
+  "yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawners": "Включить рассадники обмороженных в подземельях",
+  "yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawners.desc": "Если включено, в подземельях холодных биомов вместо рассадников зомби могут появляться рассадники обмороженных.",
+  "yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawnersInTrialChambers": "Включить рассадники обмороженных в камерах испытаний",
+  "yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawnersInTrialChambers.desc": "Если включено, в камерах испытаний также могут появляться рассадники обмороженных.",
+  "yacl3.config.variantsandventures:variantsandventures.enableParchedSpawnersInTrialChambers": "Включить рассадники пустынников в камерах испытаний",
+  "yacl3.config.variantsandventures:variantsandventures.enableParchedSpawnersInTrialChambers.desc": "Если включено, в камерах испытаний также могут появляться рассадники пустынников.",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteMinimumYLevel": "Минимальный уровень Y для появления обмороженного",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteMinimumYLevel.desc": "Минимальная высота появления обмороженных. Например, при значении 62 они будут появляться только выше уровня океана.",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnChance": "Шанс появления обмороженного",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnChance.desc": "Вероятность появления обмороженного вместо зомби. Например, при значении 80% в холодных биомах обмороженные заменят 80% зомби.",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnerChance": "Шанс появления рассадников обмороженных в подземельях",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnerChance.desc": "Вероятность появления рассадника обмороженных в подземелье. Например, при значении 80% в холодных биомах такие рассадники заменят 80% рассадников зомби."
 }

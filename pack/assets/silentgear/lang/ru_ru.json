@@ -572,5 +572,12 @@
   "property.silentgear.displayFormat": "%1$s §r§8:§r %2$s",
   "property.silentgear.durabilityFormat": "%1$s / %2$s",
   "property.silentgear.harvest_tier.withLevelHint": "%s (%s)",
-  "property.silentgear.traits.displayWithDescription": "%1$s§r§7: %2$s"
+  "property.silentgear.traits.displayWithDescription": "%1$s§r§7: %2$s",
+  "jei.silentgear.mace.desc": "Тяжёлое оружие. При ударе сверху во время падения наносит дополнительный урон.",
+  "jei.silentgear.trident.desc": "Метательное оружие, подходящее и для ближнего боя. Поддерживает чары для трезубца, в том числе «Тягун», «Верность» и «Громовержец».",
+  "property.silentgear.enchantment_damage": "Урон от чар",
+  "trait.silentgear.dulling": "Затупление",
+  "trait.silentgear.dulling.desc": "По мере износа снаряжения снижаются урон от атаки и скорость добычи",
+  "trait.silentgear.flutter": "Лёгкость пера",
+  "trait.silentgear.flutter.desc": "Броня увеличивает высоту, с которой можно упасть без урона"
 }

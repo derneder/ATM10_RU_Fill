@@ -53,5 +53,8 @@
   "message.rftoolsbase.tablet.header": "Планшет для доступа к удалённым интерфейсам и информации",
   "message.rftoolsbase.tablet_filled.gold": "Планшет с информацией: ПКМ — интерфейс информации, присесть + ПКМ — интерфейс планшета",
   "message.rftoolsbase.tablet_filled.header": "Планшет для доступа к удалённым интерфейсам и информации",
-  "_comment": "Сообщения"
+  "_comment": "Сообщения",
+  "command.rftoolsbase.infuse.creative_required": "Эта команда доступна только в творческом режиме.",
+  "command.rftoolsbase.infuse.no_target": "Посмотрите на машину в пределах досягаемости, которую можно наполнить.",
+  "command.rftoolsbase.infuse.success": "Машина «%s» полностью наполнена."
 }

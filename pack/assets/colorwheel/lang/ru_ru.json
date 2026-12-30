@@ -20,5 +20,6 @@
   "command.colorwheel.fallback_mode.get.off": "Резервный режим отключён",
   "command.colorwheel.fallback_mode.get.on": "Резервный режим включён",
   "command.colorwheel.fallback_mode.set.off": "Резервный режим теперь отключён",
-  "command.colorwheel.fallback_mode.set.on": "Резервный режим теперь включён. Дальше — драконы!"
+  "command.colorwheel.fallback_mode.set.on": "Резервный режим теперь включён. Дальше — драконы!",
+  "colorwheel.alert.incompatible_pack.warning": "Этот набор шейдеров не поддерживает мод. Возможны графические артефакты и другие проблемы с изображением.\nЕсли возникнут проблемы, обратитесь к автору набора шейдеров."
 }
