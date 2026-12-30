@@ -1,0 +1,10 @@
+{
+  "anti_friendly_module.mdx": "Модуль против дружелюбных мобов",
+  "anti_hostile_module.mdx": "Модуль против враждебных мобов",
+  "anti_personnel_module.mdx": "Модуль против игроков",
+  "anti_spawn_module.mdx": "Модуль запрета появления мобов",
+  "block_access_module.mdx": "Модуль блокировки доступа к блокам",
+  "block_alter_module.mdx": "Модуль запрета установки и разрушения блоков",
+  "confiscation_module.mdx": "Модуль конфискации",
+  "warn_module.mdx": "Модуль предупреждения"
+}

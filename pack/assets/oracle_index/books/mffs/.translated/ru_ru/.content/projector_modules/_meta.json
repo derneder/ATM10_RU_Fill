@@ -1,0 +1,13 @@
+{
+  "interaction": "Взаимодействие",
+  "camouflage_module.mdx": "Модуль маскировки",
+  "dome_module.mdx": "Модуль купола",
+  "fusion_module.mdx": "Модуль слияния полей",
+  "glow_module.mdx": "Модуль свечения",
+  "inverter_module.mdx": "Модуль инверсии",
+  "rotation_module.mdx": "Модуль вращения",
+  "shock_module.mdx": "Модуль разряда",
+  "silence_module.mdx": "Модуль тишины",
+  "sponge_module.mdx": "Модуль губки",
+  "translation_module.mdx": "Модуль смещения"
+}
