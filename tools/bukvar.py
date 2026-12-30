@@ -6,6 +6,7 @@ import argparse
 from collections import Counter, defaultdict
 from contextlib import contextmanager
 from hashlib import sha256
+from io import BytesIO
 import json
 import os
 from pathlib import Path
@@ -26,19 +27,29 @@ PRINTF = re.compile(
     r"([tT][A-Za-z]|[bBhHsScCdoxXeEfgGaAn%])"
 )
 TOKENS = {
-    "variable": re.compile(r"\$\{[^{}\n]+\}|\{\{[^{}\n]+\}\}|(?<!\{)\{[\w.:-]+\}(?!\})"),
-    "resource_id": re.compile(r"(?<![\w:/])(?:[a-z0-9_.-]+):[a-z0-9_./-]*[a-z0-9_/](?![\w/])"),
+    "variable": re.compile(
+        r"\$\{[^{}\n]+\}|\{\{[^{}\n]+\}\}|(?<!\{)\{[\w.:-]+\}(?!\})"
+        r"|\{\s*\d+\s*,\s*(?:number|date|time)\s*(?:,[^{}\n]*)?\}"
+    ),
+    "resource_id": re.compile(r"(?<![\w:/%])(?:[a-z0-9_.-]+):[a-z0-9_./-]*[a-z0-9_/](?![\w/])"),
     "url": re.compile(r"""https?://[^\s<>"']+"""),
 }
 ORDERED_TOKENS = {
     "patchouli": re.compile(r"\$\([^()\n]*\)"),
-    "tag": re.compile(r"</?[A-Za-z][A-Za-z0-9_-]*(?:(?::|\s)[^<>\n]*?)?\s*/?>"),
+    # Capitalized UI prompts and ordinary phrases in angle brackets are labels.
+    "tag": re.compile(
+        r"<(?:/?[a-z][\w-]*|/[A-Za-z][\w-]*|[A-Za-z][\w-]*(?::[^<>\n]+|\s+[^<>\n]*=[^<>\n]*))\s*/?>"
+        r"|<[A-Za-z][\w-]*\s*/>"
+    ),
     "style_sequence": re.compile(r"§[0-9a-fk-orx]", re.I),
 }
+BRACKET_SLOT = re.compile(r"\[%(\d+)(?:(:|->)([^\[\]\n]*))?\]")
+CHOICE = re.compile(r"\{\s*(\d+)\s*,\s*choice\s*,((?:[^{}\n]|\{[^{}\n]*\})*)\}")
+BOOK_COLOR = re.compile(r"\[#\]\((#?[0-9a-f]{6}(?:[0-9a-f]{2})?)?\)", re.I)
 AMP_STYLE = re.compile(r"&#[0-9a-f]{6}|&[0-9a-fk-orx]", re.I)
 AMP_NAMESPACES = {
     "evilcraft", "evilcraftcompat", "integratedcrafting", "integrateddynamics",
-    "integratedscripting", "integratedterminals", "integratedtunnels",
+    "integratedscripting", "integratedterminals", "integratedtunnels", "advancedperipherals",
 }
 LABEL_KEY = re.compile(r"(?:item|block|entity|effect|enchantment|fluid)\.[a-z0-9_-]+\.[a-z0-9_/-]+")
 LATIN = re.compile(r"[A-Za-z]")
@@ -86,7 +97,7 @@ def language_object(raw, label):
 
 @contextmanager
 def archive_tree(path):
-    if path.is_dir():
+    if isinstance(path, Path) and path.is_dir():
         assets = path / "assets"
         names = sorted(
             item.relative_to(path).as_posix()
@@ -117,7 +128,7 @@ def archive_tree(path):
 
 
 def language_tree(path, locale, selected=None):
-    if path.is_dir() and not (path / "assets").is_dir():
+    if isinstance(path, Path) and path.is_dir() and not (path / "assets").is_dir():
         raise InputError(f"{path}: expected an assets/ directory at the root")
     records = {}
     with archive_tree(path) as (names, read):
@@ -206,23 +217,33 @@ def inventory(args):
 
 
 def snapshot(args):
+    # In isolated mode import only from the tools directory beside this script.
+    if sys.flags.isolated:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from atm10_audit import resolve_jarjar
+
     merged = defaultdict(dict)
     provenance = {}
     jar_paths = sorted(path for path in args.jar_dir.glob("*") if path.suffix.lower() == ".jar")
     if not args.jar_dir.is_dir() or not jar_paths:
         raise InputError(f"{args.jar_dir}: no JARs found in the selected mods directory")
-    for jar_path in jar_paths:
-        for namespace, (strings, _) in language_tree(jar_path, "en_us").items():
+    def collect(source, jar):
+        for namespace, (strings, _) in language_tree(jar, "en_us").items():
             namespace_entries = merged[namespace]
             for key, value in strings.items():
                 entry = (namespace, key)
                 if key in namespace_entries and json_bytes(namespace_entries[key]) != json_bytes(value):
                     raise InputError(
                         f"{namespace}/{key}: conflicting en_us values in "
-                        f"{provenance[entry]} and {jar_path}"
+                        f"{provenance[entry]} and {source}"
                     )
                 namespace_entries[key] = value
-                provenance[entry] = jar_path.name
+                provenance[entry] = source
+
+    for path in jar_paths:
+        collect(path.name, path)
+    for label, raw in resolve_jarjar(jar_paths):
+        collect(label, BytesIO(raw))
     for overlay in args.overlay:
         overlay_tree = language_tree(overlay, "en_us")
         if not overlay_tree:
@@ -264,28 +285,58 @@ def printf_tokens(text):
     return tokens
 
 
+def bracket_slots(text):
+    """Keep the argument, mode and number of alternatives, allowing translated labels."""
+    return Counter((slot, mode, variants.count("|") + 1 if mode else 0)
+                   for slot, mode, variants in BRACKET_SLOT.findall(text))
+
+
+def choices(text):
+    """ChoiceFormat translates the text after each limit. Preserve the branches."""
+    return Counter((slot, tuple(re.split(r"(?<=[#<≤])", part, maxsplit=1)[0].strip()
+                                for part in options.split("|")))
+                   for slot, options in CHOICE.findall(text))
+
+
+def amp_spans(text):
+    """Closed styled phrases may move as units. Retain the order within each span."""
+    spans = Counter()
+    current = []
+    for code in AMP_STYLE.findall(TOKENS["url"].sub("", text)):
+        current.append(code.lower())
+        if current[-1] in ("&0", "&r"):
+            spans[tuple(current)] += 1
+            current = []
+    return spans, current
+
+
 def token_checks(source, translation, namespace):
     issues = []
     if source.strip() and not translation.strip():
         issues.append("empty_translation")
     if printf_tokens(source) != printf_tokens(translation):
         issues.append("printf_arguments")
+    if bracket_slots(source) != bracket_slots(translation):
+        issues.append("bracket_slot")
+    if BOOK_COLOR.findall(source.lower()) != BOOK_COLOR.findall(translation.lower()):
+        issues.append("book_color")
     for name, pattern in TOKENS.items():
         left = pattern.findall(source)
         right = pattern.findall(translation)
         if name == "url":
             left = [url.rstrip(".,;:!?)]}") for url in left]
             right = [url.rstrip(".,;:!?)]}") for url in right]
-        if Counter(left) != Counter(right):
+        if name == "resource_id" and namespace == "redstonepen":
+            # "sneak:allow center-connectors" is a key binding, not a registry entry.
+            left = [v for v in left if v != "sneak:allow"]
+            right = [v for v in right if v != "sneak:allow"]
+        if Counter(left) != Counter(right) or (name == "variable" and choices(source) != choices(translation)):
             issues.append(name)
     for name, pattern in ORDERED_TOKENS.items():
         if pattern.findall(source) != pattern.findall(translation):
             issues.append(name)
-    if namespace in AMP_NAMESPACES:
-        left = TOKENS["url"].sub("", source)
-        right = TOKENS["url"].sub("", translation)
-        if AMP_STYLE.findall(left) != AMP_STYLE.findall(right):
-            issues.append("amp_style_sequence")
+    if namespace in AMP_NAMESPACES and amp_spans(source) != amp_spans(translation):
+        issues.append("amp_style_sequence")
     for token, name in (("\n", "line_breaks"), ("\\n", "literal_backslash_n"),
                         ("\t", "tabs"), ("\\t", "literal_backslash_t")):
         if source.count(token) != translation.count(token):
@@ -293,16 +344,44 @@ def token_checks(source, translation, namespace):
     return issues
 
 
+def component_checks(source, translation, namespace):
+    """Validate a chat tree. Only literal content may be translated."""
+    issues = set()
+
+    def compare(en, ru, literal):
+        if type(en) is not type(ru):
+            issues.add("component_type")
+        elif isinstance(en, list):
+            if len(en) != len(ru):
+                issues.add("component_length")
+            for left, right in zip(en, ru):
+                compare(left, right, literal)
+        elif isinstance(en, dict):
+            if en.keys() != ru.keys():
+                issues.add("component_fields")
+            for key in en.keys() & ru.keys():
+                compare(en[key], ru[key], key in {"text", "extra", "with", "fallback"})
+        elif literal and isinstance(en, str):
+            issues.update(token_checks(en, ru, namespace))
+        elif en != ru:
+            issues.add("component_value")
+
+    compare(source, translation, True)
+    return sorted(issues)
+
+
 def plan(args):
     selected = set(args.namespace)
-    old = language_tree(args.old_en, "en_us", selected)
+    if args.old_en and args.old_en.samefile(args.new_en):
+        raise InputError("old and new snapshots are the same file; use --missing-only for coverage")
+    old = {} if args.missing_only else language_tree(args.old_en, "en_us", selected)
     new = language_tree(args.new_en, "en_us", selected)
     ru = language_tree(args.ru, "ru_ru", selected)
     if not new:
         raise InputError("new English snapshot contains no selected language files")
     if selected - new.keys():
         raise InputError(f"namespaces missing from new English snapshot: {sorted(selected - new.keys())}")
-    if not old and not args.allow_missing_old:
+    if not old and not (args.allow_missing_old or args.missing_only):
         raise InputError("old English snapshot contains no selected files; see --allow-missing-old")
     jobs = {}
     tracked = {}
@@ -329,7 +408,12 @@ def plan(args):
                 attention["non_string"].setdefault(namespace, []).append(key)
                 counts["non_string"] += 1
                 continue
-            if key not in russian:
+            if args.missing_only and key in russian:
+                counts["present_ru"] += 1
+                continue
+            if args.missing_only:
+                reason = "missing_ru"
+            elif key not in russian:
                 reason = "added" if key not in previous else "missing_ru"
             elif key not in previous:
                 attention["baseline_unknown"].setdefault(namespace, []).append(key)
@@ -367,7 +451,8 @@ def plan(args):
         write_new_file(args.run / "jobs" / name, data)
     write_new_file(args.run / "attention.json", json_bytes(attention))
     # Written last. An interrupted or incomplete plan cannot be applied.
-    manifest = {"schema": SCHEMA, "files": tracked, "jobs": {k: v[0] for k, v in jobs.items()},
+    manifest = {"schema": SCHEMA, "mode": "missing_only" if args.missing_only else "diff",
+                "files": tracked, "jobs": {k: v[0] for k, v in jobs.items()},
                 "counts": dict(counts)}
     data = json_bytes(manifest)
     write_new_file(args.run / "plan.json", data)
@@ -718,8 +803,11 @@ def qa(args):
                 codes = ["orphan_ru"]
                 severity = "warning"
             elif not isinstance(english[key], str) or not isinstance(russian[key], str):
-                codes = ["non_string"]
-                severity = "warning" if type(english[key]) is type(russian[key]) else "error"
+                counts["structured_compared"] += 1
+                codes = component_checks(english[key], russian[key], namespace)
+                severity = "error"
+                if not codes and not isinstance(english[key], (list, dict)):
+                    codes, severity = ["non_string"], "warning"
             else:
                 counts["compared"] += 1
                 codes = token_checks(english[key], russian[key], namespace)
@@ -800,7 +888,10 @@ def main():
     collect.add_argument("--overlay", type=Path, action="append", default=[])
 
     prepare = command(plan, "classify changes and write independent translation jobs",
-                      ["old-en", "new-en", "ru", "run"])
+                      ["new-en", "ru", "run"])
+    baseline = prepare.add_mutually_exclusive_group(required=True)
+    baseline.add_argument("--old-en", type=Path)
+    baseline.add_argument("--missing-only", action="store_true", help="plan gaps without comparing releases")
     prepare.add_argument("--namespace", type=namespace_arg, action="append", default=[])
     prepare.add_argument("--batch-size", type=positive, default=80)
     prepare.add_argument("--allow-missing-old", action="store_true")
