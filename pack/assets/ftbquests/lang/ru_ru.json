@@ -373,5 +373,6 @@
   "ftbquests.resource.text_color.tooltip": "Цвет текста ресурса при вставке как отдельным блоком, так и в строку.",
   "ftbquests.task.ftbquests.custom.recipe_focus": "Предмет для просмотра рецептов",
   "ftbquests.task.ftbquests.custom.recipe_focus.tooltip": "Если указать предмет, при нажатии на задачу откроются его рецепты в используемом моде просмотра рецептов.\nЭто удобно, если с пользовательской задачей связан определённый предмет.",
-  "key.ftbquests.gui_quest_panel.add_item": "Вставить предмет"
+  "key.ftbquests.gui_quest_panel.add_item": "Вставить предмет",
+  "ftbquests.quest.appearance.min_width": "Мин. ширина открытого окна квеста"
 }

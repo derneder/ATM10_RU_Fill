@@ -579,5 +579,7 @@
   "trait.silentgear.dulling": "Затупление",
   "trait.silentgear.dulling.desc": "По мере износа снаряжения снижаются урон от атаки и скорость добычи",
   "trait.silentgear.flutter": "Лёгкость пера",
-  "trait.silentgear.flutter.desc": "Броня увеличивает высоту, с которой можно упасть без урона"
+  "trait.silentgear.flutter.desc": "Броня увеличивает высоту, с которой можно упасть без урона",
+  "advancements.silentgear.repair_kit.description": "Создайте ремонтный комплект любого вида, чтобы починить сломанное снаряжение",
+  "advancements.silentgear.template_board.description": "Изготовьте шаблонные доски из бревна с помощью ножа или кинжала"
 }

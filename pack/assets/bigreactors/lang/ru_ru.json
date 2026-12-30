@@ -43,5 +43,6 @@
   "gui.bigreactors.energizer.controller.capacity.tooltip.value": "  %1$s",
   "gui.bigreactors.energizer.controller.input.tooltip.value": "  @0",
   "gui.bigreactors.energizer.controller.io.tooltip.value": "  @0",
-  "gui.bigreactors.energizer.controller.output.tooltip.value": "  @0"
+  "gui.bigreactors.energizer.controller.output.tooltip.value": "  @0",
+  "gui.bigreactors.reactor.controller.energyratio.tooltip.title": "Выход энергии"
 }

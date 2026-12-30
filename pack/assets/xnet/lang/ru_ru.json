@@ -148,7 +148,7 @@
   "xnet.item.count.tooltip.formatted": "Отключать (%s), если запас|предметов в цели слишком %s",
   "xnet.item.ext.count.tooltip": "Количество извлекаемых предметов|за операцию",
   "xnet.item.filter.index.tooltip": "Индекс фильтра",
-  "xnet.item.filter.off": "<Off>",
+  "xnet.item.filter.off": "<Выкл>",
   "xnet.item.meta.label": "Мета",
   "xnet.item.meta.tooltip": "Сравнение метаданных",
   "xnet.item.nbt.label": "NBT",

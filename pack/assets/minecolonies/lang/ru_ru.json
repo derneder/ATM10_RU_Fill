@@ -1,0 +1,6 @@
+{
+  "com.minecolonies.command.resetstats.success": "Вся статистика колонии %s (%s) сброшена. Зданий со сброшенной статистикой — %s.",
+  "minecolonies.quests.tutorial.welcome.obj0.answer0.reply.answer0": "Хорошо, я берусь за дело!",
+  "minecolonies.quests.tutorial.welcome.obj2.answer0.reply.answer0": "Хорошо, я берусь за дело!",
+  "minecolonies.quests.tutorial.welcome.obj3.answer0.reply.answer0": "Хорошо, я берусь за дело!"
+}

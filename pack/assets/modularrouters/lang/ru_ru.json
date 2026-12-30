@@ -130,5 +130,9 @@
   "modularrouters.itemText.usage.item.energy_output_module": "Выталкивает энергию FE из энергобуфера маршрутизатора или предмета с энергией в буфере предметов",
   "modularrouters.itemText.usage.item.energy_upgrade": "Увеличивает ёмкость энергобуфера маршрутизатора на %d FE и скорость передачи на %d FE/тик маршрутизатора",
   "modularrouters.itemText.usage.item.tag_filter": "Фильтрует предметы по тегам, к которым они относятся.",
-  "modularrouters.guiText.label.inspectionSubject.none": ""
+  "modularrouters.guiText.label.inspectionSubject.none": "",
+  "modularrouters.guiText.popup.activator.look": "§a§nНаправление взгляда§r\n\nПри нажатии ПКМ маршрутизатор может смотреть в одном из трёх направлений. \n- Прямо — на блок по направлению модуля на расстоянии до 4 блоков. \n- Вверх — на блок прямо над блоком перед модулем. \n- Вниз — на блок прямо под блоком перед модулем.",
+  "modularrouters.guiText.tooltip.fluidForceEmpty.false": "§bПринудительный слив выключен \nЖидкость выливается в мир, только если целевой блок полностью пуст.",
+  "modularrouters.guiText.tooltip.fluidForceEmpty.true": "§bПринудительный слив включён \nМаршрутизатор выливает жидкость в мир при любой возможности. При этом жидкость может пропасть, например при сливе лавы в блок с лавой. Используйте с осторожностью.",
+  "modularrouters.guiText.tooltip.fluidTransferTooltip": "§bМаксимальный объём передачи жидкости\nОпределяет, сколько жидкости (в мВ) можно передать за одну операцию.\nТакже действует ограничение общей скорости маршрутизатора. На неё влияют улучшения «Передача жидкостей» и «Скорость»."
 }

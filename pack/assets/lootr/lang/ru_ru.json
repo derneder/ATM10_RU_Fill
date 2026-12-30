@@ -5,6 +5,7 @@
   "lootr.configuration.particles": "Настройки частиц",
   "lootr.configuration.refresh_particles": "Частицы обновления",
   "lootr.configuration.unopened_particles": "Частицы неоткрытых контейнеров",
+  "lootr.message.refresh_close": "Содержимое открытого вами контейнера обновилось!",
   "lootr.toast.decay.complete": "Контейнер разложился!",
   "lootr.toast.decay.message": "Осталось секунд: %s.",
   "lootr.toast.decay.ongoing": "Контейнер разлагается!",

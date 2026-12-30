@@ -63,6 +63,7 @@
   "fluid_type.ad_astra.flowing_hydrogen": "Текущий водород",
   "fluid_type.ad_astra.flowing_oil": "Текущая нефть",
   "fluid_type.ad_astra.flowing_oxygen": "Текущий кислород",
+  "info.ad_astra.oxygen_loader": "Производит кислород из воды. Заправляет скафандры и газовые баллоны.",
   "painting.ad_astra.alpha_centauri.author": "Facu",
   "painting.ad_astra.alpha_centauri.title": "Альфа Центавра",
   "painting.ad_astra.earth.author": "Facu",

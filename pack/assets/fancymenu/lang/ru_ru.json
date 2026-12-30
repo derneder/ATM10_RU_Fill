@@ -4,5 +4,6 @@
   "fancymenu.elements.browser.rinku_failed.line_2": "Подробности в журнале игры.",
   "fancymenu.elements.browser.rinku_initializing.line_1": "Браузер запускается...",
   "fancymenu.elements.browser.rinku_initializing.line_2": "Ожидание завершения инициализации Rinku.",
+  "fancymenu.elements.in_editor_display_name.desc": "Отображаемое имя помогает упорядочить элементы в редакторе.\nОно видно на панели слоёв и при выборе элемента\nчерез меню, которое открывается правой кнопкой мыши.",
   "fancymenu.overlay.debug.gpu": "§lВидеокарта:§r %1$s (OpenGL: %2$s)"
 }

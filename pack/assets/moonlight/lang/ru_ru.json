@@ -254,5 +254,6 @@
   "moonlight.config.common.x": "X",
   "moonlight.config.common.y": "Y",
   "moonlight.config.common.z": "Z",
-  "gui.moonlight.config.general": "Основное"
+  "gui.moonlight.config.general": "Основное",
+  "tag.item.moonlight.non_recolorable": "Не перекрашивается"
 }

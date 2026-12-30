@@ -1,4 +1,6 @@
 {
+  "info.mffs.field_permission.warp_sneak": "Проход (крадучись)",
+  "info.mffs.field_permission.warp_sneak.tooltip": "Позволяет проходить сквозь силовые поля, если двигаться крадучись.",
   "item.mffs.reinforcement_module": "Модуль укрепления",
   "item.mffs.reinforcement_module.description": "Делает блоки силового поля неуязвимыми для визера",
   "oracle_index.title.mffs": "MFFS"
