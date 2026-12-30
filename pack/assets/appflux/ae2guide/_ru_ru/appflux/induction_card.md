@@ -1,0 +1,18 @@
+---
+navigation:
+  parent: appflux/appflux-index.md
+  title: "Индукционная карта"
+  icon: appflux:induction_card
+categories:
+- flux accessor
+item_ids:
+- appflux:induction_card
+---
+# Индукционная карта
+
+<Row>
+<ItemImage id="appflux:induction_card" scale="4"></ItemImage>
+</Row>
+
+Установите индукционную карту в <ItemLink id="ae2:pattern_provider" /> или <ItemLink id="ae2:interface" />,
+чтобы устройство могло принимать и выдавать энергию, как <ItemLink id="appflux:flux_accessor" />.
