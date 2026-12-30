@@ -1,0 +1,94 @@
+{
+  "pages": [
+    {
+      "type": "standard",
+      "summary": "herbsandharvest.bukvar.items.1.summary",
+      "sub_sections": [
+        {
+          "title": "herbsandharvest.guide_book.items.rennet",
+          "target_page": 1
+        },
+        {
+          "title": "herbsandharvest.guide_book.items.salt",
+          "target_page": 2
+        },
+        {
+          "title": "herbsandharvest.guide_book.items.spices",
+          "target_page": 3
+        }
+      ],
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/items/rennet.png",
+          "caption": "herbsandharvest.guide_book.chapters.items.rennet_caption",
+          "image_width": 110,
+          "image_height": 62
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.items.rennet",
+      "summary": "herbsandharvest.bukvar.items.2.summary",
+      "elements": [
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:rennet",
+              "text": "guide.herbsandharvest.rennet_desc"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.items.2.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.items.salt",
+      "summary": "herbsandharvest.bukvar.items.3.summary",
+      "elements": [
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:salt",
+              "text": "guide.herbsandharvest.salt_desc"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.items.3.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.items.spices",
+      "summary": "herbsandharvest.bukvar.items.4.summary",
+      "elements": [
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:chopped_parsley",
+              "text": "guide.herbsandharvest.chopped_parsley_desc"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.items.4.text_2"
+        }
+      ]
+    }
+  ]
+}

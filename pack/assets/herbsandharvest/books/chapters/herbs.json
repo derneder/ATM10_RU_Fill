@@ -1,0 +1,197 @@
+{
+  "pages": [
+    {
+      "type": "standard",
+      "summary": "herbsandharvest.bukvar.herbs.1.summary",
+      "sub_sections": [
+        {
+          "title": "herbsandharvest.guide_book.herbs.info",
+          "target_page": 1
+        },
+        {
+          "title": "herbsandharvest.guide_book.herbs.list",
+          "target_page": 2
+        },
+        {
+          "title": "herbsandharvest.guide_book.herbs.spices",
+          "target_page": 3
+        },
+        {
+          "title": "herbsandharvest.guide_book.herbs.thistle",
+          "target_page": 4
+        },
+        {
+          "title": "herbsandharvest.guide_book.herbs.cinn",
+          "target_page": 5
+        }
+      ],
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/herbs/herbs.png",
+          "caption": "herbsandharvest.guide_book.chapters.herbs.herbs_caption",
+          "image_width": 110,
+          "image_height": 62
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.herbs.info",
+      "summary": "herbsandharvest.bukvar.herbs.2.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/herbs/potted.png",
+          "caption": "herbsandharvest.guide_book.chapters.herbs.potted_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.herbs.2.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.herbs.list",
+      "summary": "",
+      "elements": [
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:fresh_basil",
+              "text": "guide.herbsandharvest.fresh_basil_desc"
+            },
+            {
+              "item": "herbsandharvest:fresh_bay_leaf",
+              "text": "guide.herbsandharvest.fresh_bay_leaf_desc"
+            },
+            {
+              "item": "herbsandharvest:fresh_chive",
+              "text": "guide.herbsandharvest.fresh_chive_desc"
+            },
+            {
+              "item": "herbsandharvest:fresh_cilantro",
+              "text": "guide.herbsandharvest.fresh_cilantro_desc"
+            },
+            {
+              "item": "herbsandharvest:fresh_dill",
+              "text": "guide.herbsandharvest.fresh_dill_desc"
+            },
+            {
+              "item": "herbsandharvest:fresh_lemongrass",
+              "text": "guide.herbsandharvest.fresh_lemongrass_desc"
+            },
+            {
+              "item": "herbsandharvest:fresh_mint",
+              "text": "guide.herbsandharvest.fresh_mint_desc"
+            },
+            {
+              "item": "herbsandharvest:fresh_mustard",
+              "text": "guide.herbsandharvest.fresh_mustard_desc"
+            },
+            {
+              "item": "herbsandharvest:fresh_oregano",
+              "text": "guide.herbsandharvest.fresh_oregano_desc"
+            },
+            {
+              "item": "herbsandharvest:fresh_parsley",
+              "text": "guide.herbsandharvest.fresh_parsley_desc"
+            },
+            {
+              "item": "herbsandharvest:fresh_rosemary",
+              "text": "guide.herbsandharvest.fresh_rosemary_desc"
+            },
+            {
+              "item": "herbsandharvest:fresh_sage",
+              "text": "guide.herbsandharvest.fresh_sage_desc"
+            },
+            {
+              "item": "herbsandharvest:fresh_thyme",
+              "text": "guide.herbsandharvest.fresh_thyme_desc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.herbs.spices",
+      "summary": "herbsandharvest.bukvar.herbs.4.summary",
+      "elements": [
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.herbs.4.text_1"
+        },
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:cinnamon",
+              "text": "guide.herbsandharvest.cinnamon_desc"
+            },
+            {
+              "item": "herbsandharvest:ginger_root",
+              "text": "guide.herbsandharvest.ginger_desc"
+            },
+            {
+              "item": "herbsandharvest:fresh_peppercorn",
+              "text": "guide.herbsandharvest.fresh_peppercorn_desc"
+            },
+            {
+              "item": "herbsandharvest:thistle",
+              "text": "guide.herbsandharvest.thistle_desc"
+            },
+            {
+              "item": "herbsandharvest:turmeric_root",
+              "text": "guide.herbsandharvest.turmeric_desc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.herbs.thistle",
+      "summary": "herbsandharvest.bukvar.herbs.5.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/plant/thistle.png",
+          "caption": "herbsandharvest.guide_book.chapters.blocks.thistle_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.herbs.5.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.herbs.cinn",
+      "summary": "herbsandharvest.bukvar.herbs.6.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/plant/cinn_tree.png",
+          "caption": "herbsandharvest.guide_book.chapters.blocks.cinn_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.herbs.6.text_2"
+        }
+      ]
+    }
+  ]
+}

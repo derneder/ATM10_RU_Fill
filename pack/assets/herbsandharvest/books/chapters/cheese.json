@@ -1,0 +1,277 @@
+{
+  "pages": [
+    {
+      "type": "standard",
+      "summary": "herbsandharvest.bukvar.cheese.1.summary",
+      "sub_sections": [
+        {
+          "title": "herbsandharvest.guide_book.cheese.wheels",
+          "target_page": 1
+        },
+        {
+          "title": "herbsandharvest.guide_book.cheese.wheelsc",
+          "target_page": 2
+        },
+        {
+          "title": "herbsandharvest.guide_book.cheese.supp",
+          "target_page": 3
+        },
+        {
+          "title": "herbsandharvest.guide_book.cheese.mix",
+          "target_page": 4
+        },
+        {
+          "title": "herbsandharvest.guide_book.cheese.milk",
+          "target_page": 5
+        },
+        {
+          "title": "herbsandharvest.guide_book.cheese.rennet",
+          "target_page": 6
+        },
+        {
+          "title": "herbsandharvest.guide_book.cheese.curds",
+          "target_page": 7
+        },
+        {
+          "title": "herbsandharvest.guide_book.cheese.salt",
+          "target_page": 8
+        },
+        {
+          "title": "herbsandharvest.guide_book.cheese.raw",
+          "target_page": 9
+        },
+        {
+          "title": "herbsandharvest.guide_book.cheese.age",
+          "target_page": 10
+        },
+        {
+          "title": "herbsandharvest.guide_book.cheese.place",
+          "target_page": 11
+        },
+        {
+          "title": "herbsandharvest.guide_book.cheese.auto",
+          "target_page": 12
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.cheese.wheels",
+      "summary": "herbsandharvest.bukvar.cheese.2.summary",
+      "elements": [
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:caravane",
+              "text": "guide.herbsandharvest.caravane_desc"
+            },
+            {
+              "item": "herbsandharvest:chevre",
+              "text": "guide.herbsandharvest.chevre_desc"
+            },
+            {
+              "item": "herbsandharvest:feta",
+              "text": "guide.herbsandharvest.feta_desc"
+            },
+            {
+              "item": "herbsandharvest:ricotta",
+              "text": "guide.herbsandharvest.ricotta_desc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.cheese.wheelsc",
+      "summary": "herbsandharvest.bukvar.cheese.3.summary",
+      "elements": [
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:aged_cheddar",
+              "text": "guide.herbsandharvest.aged_cheddar_desc"
+            },
+            {
+              "item": "herbsandharvest:aged_gouda",
+              "text": "guide.herbsandharvest.aged_gouda_desc"
+            },
+            {
+              "item": "herbsandharvest:aged_parmesan",
+              "text": "guide.herbsandharvest.aged_parmesan_desc"
+            },
+            {
+              "item": "herbsandharvest:aged_swiss",
+              "text": "guide.herbsandharvest.aged_swiss_desc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.cheese.supp",
+      "summary": "herbsandharvest.bukvar.cheese.4.summary",
+      "elements": [
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.cheese.4.text_1"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.cheese.mix",
+      "summary": "herbsandharvest.bukvar.cheese.5.summary",
+      "elements": [
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.cheese.5.text_1"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.cheese.milk",
+      "summary": "herbsandharvest.bukvar.cheese.6.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/cheese/add_milk.png",
+          "caption": "herbsandharvest.guide_book.chapters.cheese.add_milk_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.cheese.6.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.cheese.rennet",
+      "summary": "herbsandharvest.bukvar.cheese.7.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/cheese/add_rennet.png",
+          "caption": "herbsandharvest.guide_book.chapters.cheese.add_rennet_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.cheese.7.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.cheese.curds",
+      "summary": "herbsandharvest.bukvar.cheese.8.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/cheese/curds.png",
+          "caption": "herbsandharvest.guide_book.chapters.cheese.curds_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.cheese.8.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.cheese.salt",
+      "summary": "herbsandharvest.bukvar.cheese.9.summary",
+      "elements": [
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.cheese.9.text_1"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.cheese.raw",
+      "summary": "herbsandharvest.bukvar.cheese.10.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/cheese/wheel.png",
+          "caption": "herbsandharvest.guide_book.chapters.cheese.wheel_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.cheese.10.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.cheese.age",
+      "summary": "herbsandharvest.bukvar.cheese.11.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/cheese/shelf.png",
+          "caption": "herbsandharvest.guide_book.chapters.cheese.shelf_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.cheese.11.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.cheese.place",
+      "summary": "herbsandharvest.bukvar.cheese.12.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/cheese/wheel1.png",
+          "caption": "herbsandharvest.guide_book.chapters.cheese.wheel1_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.cheese.12.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.cheese.auto",
+      "summary": "herbsandharvest.bukvar.cheese.13.summary",
+      "elements": [
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.cheese.13.text_1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "pages": [
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.book_title",
+      "summary": "herbsandharvest.bukvar.title.1.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/pantry.png",
+          "caption": "herbsandharvest.guide_book.chapters.pantry_caption",
+          "image_width": 116,
+          "image_height": 54
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.title.1.text_2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,653 @@
+{
+  "pages": [
+    {
+      "type": "standard",
+      "summary": "herbsandharvest.bukvar.blocks.1.summary",
+      "sub_sections": [
+        {
+          "title": "herbsandharvest.guide_book.blocks.basin",
+          "target_page": 1
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.p_jars",
+          "target_page": 2
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.s_jars",
+          "target_page": 3
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.plates",
+          "target_page": 4
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.shelf",
+          "target_page": 5
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.churn",
+          "target_page": 8
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.stands",
+          "target_page": 9
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.pot",
+          "target_page": 12
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.pan",
+          "target_page": 17
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.serve",
+          "target_page": 22
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.drink",
+          "target_page": 23
+        }
+      ],
+      "elements": []
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.basin",
+      "summary": "herbsandharvest.bukvar.blocks.2.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/blocks/basin.png",
+          "caption": "herbsandharvest.guide_book.chapters.blocks.basin_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.blocks.2.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.p_jars",
+      "summary": "herbsandharvest.bukvar.blocks.3.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/blocks/jars.png",
+          "caption": "herbsandharvest.guide_book.chapters.blocks.jars_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.blocks.3.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.s_jars",
+      "summary": "herbsandharvest.bukvar.blocks.4.summary",
+      "elements": [
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:chopped_sage",
+              "text": "guide.herbsandharvest.chopped_herb_desc"
+            },
+            {
+              "item": "herbsandharvest:minced_garlic",
+              "text": "guide.herbsandharvest.minced_garlic_desc"
+            },
+            {
+              "item": "herbsandharvest:minced_onion",
+              "text": "guide.herbsandharvest.minced_onion_desc"
+            },
+            {
+              "item": "herbsandharvest:ground_turmeric",
+              "text": "guide.herbsandharvest.ground_turmeric_desc"
+            },
+            {
+              "item": "herbsandharvest:ground_cinnamon",
+              "text": "guide.herbsandharvest.ground_cinn_desc"
+            },
+            {
+              "item": "herbsandharvest:ground_ginger",
+              "text": "guide.herbsandharvest.ground_ginger_desc"
+            },
+            {
+              "item": "herbsandharvest:salt",
+              "text": "guide.herbsandharvest.s_salt_desc"
+            },
+            {
+              "item": "minecraft:sugar",
+              "text": "guide.herbsandharvest.s_sugar_desc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.plates",
+      "summary": "herbsandharvest.bukvar.blocks.5.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/blocks/plates.png",
+          "caption": "herbsandharvest.guide_book.chapters.blocks.plates_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.blocks.5.text_2"
+        },
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:dinner_plate",
+              "text": "guide.herbsandharvest.plate_desc"
+            },
+            {
+              "item": "herbsandharvest:delftware_dinner_plate",
+              "text": "guide.herbsandharvest.delf_plate_desc"
+            },
+            {
+              "item": "herbsandharvest:holiday_dinner_plate",
+              "text": "guide.herbsandharvest.hol_plate_desc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.shelf",
+      "summary": "herbsandharvest.bukvar.blocks.6.summary",
+      "sub_sections": [
+        {
+          "title": "herbsandharvest.guide_book.blocks.shelf.info",
+          "target_page": 6
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.shelf.auto",
+          "target_page": 7
+        }
+      ],
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/blocks/shelf.png",
+          "caption": "herbsandharvest.guide_book.chapters.blocks.shelf_caption",
+          "image_width": 110,
+          "image_height": 62
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.shelf.info",
+      "summary": "herbsandharvest.bukvar.blocks.7.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/blocks/shelf_gui.png",
+          "caption": "herbsandharvest.guide_book.chapters.blocks.shelf_gui_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.blocks.7.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.shelf.auto",
+      "summary": "herbsandharvest.bukvar.blocks.8.summary",
+      "elements": [
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.blocks.8.text_1"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.churn",
+      "summary": "herbsandharvest.bukvar.blocks.9.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/blocks/churn.png",
+          "caption": "herbsandharvest.guide_book.chapters.blocks.churn_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.blocks.9.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.stands",
+      "summary": "herbsandharvest.bukvar.blocks.10.summary",
+      "sub_sections": [
+        {
+          "title": "herbsandharvest.guide_book.blocks.stands.cake",
+          "target_page": 10
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.stands.pastry",
+          "target_page": 11
+        }
+      ],
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/blocks/stands.png",
+          "caption": "herbsandharvest.guide_book.chapters.blocks.stands_caption",
+          "image_width": 110,
+          "image_height": 62
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.stands.cake",
+      "summary": "herbsandharvest.bukvar.blocks.11.summary",
+      "elements": [
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.blocks.11.text_1"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.stands.pastry",
+      "summary": "herbsandharvest.bukvar.blocks.12.summary",
+      "elements": [
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.blocks.12.text_1"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.pot",
+      "summary": "herbsandharvest.bukvar.blocks.13.summary",
+      "sub_sections": [
+        {
+          "title": "herbsandharvest.guide_book.blocks.pot.craft",
+          "target_page": 13
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.pot.soup",
+          "target_page": 14
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.pot.list",
+          "target_page": 15
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.pot.listc",
+          "target_page": 16
+        }
+      ],
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/blocks/pots.png",
+          "caption": "herbsandharvest.guide_book.chapters.blocks.pots_caption",
+          "image_width": 110,
+          "image_height": 62
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.pot.craft",
+      "summary": "herbsandharvest.bukvar.blocks.14.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/blocks/pot_craft.png",
+          "caption": "herbsandharvest.guide_book.chapters.blocks.pot_craft_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.blocks.14.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.pot.soup",
+      "summary": "herbsandharvest.bukvar.blocks.15.summary",
+      "elements": [
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.blocks.15.text_1"
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.blocks.15.text_2"
+        },
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:broccoli_cheddar_soup",
+              "text": "guide.herbsandharvest.broc_cheddar_soup_desc"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.blocks.15.text_4"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.pot.list",
+      "summary": "herbsandharvest.bukvar.blocks.16.summary",
+      "elements": [
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:beef_stew_pot",
+              "text": "guide.herbsandharvest.beef_stew_pot_desc"
+            },
+            {
+              "item": "herbsandharvest:broccoli_cheddar_pot",
+              "text": "guide.herbsandharvest.broccoli_cheddar_pot_desc"
+            },
+            {
+              "item": "herbsandharvest:chicken_dumplings_pot",
+              "text": "guide.herbsandharvest.chicken_dump_pot_desc"
+            },
+            {
+              "item": "herbsandharvest:chicken_noodle_pot",
+              "text": "guide.herbsandharvest.chicken_noodle_pot_desc"
+            },
+            {
+              "item": "herbsandharvest:chicken_rice_pot",
+              "text": "guide.herbsandharvest.chicken_rice_pot_desc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.pot.listc",
+      "summary": "herbsandharvest.bukvar.blocks.17.summary",
+      "elements": [
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:corn_chowder_pot",
+              "text": "guide.herbsandharvest.corn_chowder_pot_desc"
+            },
+            {
+              "item": "herbsandharvest:pea_soup_pot",
+              "text": "guide.herbsandharvest.pea_soup_pot_desc"
+            },
+            {
+              "item": "herbsandharvest:potato_soup_pot",
+              "text": "guide.herbsandharvest.potato_soup_pot_desc"
+            },
+            {
+              "item": "herbsandharvest:squash_soup_pot",
+              "text": "guide.herbsandharvest.squash_soup_pot_desc"
+            },
+            {
+              "item": "herbsandharvest:tomato_soup_pot",
+              "text": "guide.herbsandharvest.tomato_soup_pot_desc"
+            },
+            {
+              "item": "herbsandharvest:vegetable_soup_pot",
+              "text": "guide.herbsandharvest.veg_soup_pot_desc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.pan",
+      "summary": "herbsandharvest.bukvar.blocks.18.summary",
+      "sub_sections": [
+        {
+          "title": "herbsandharvest.guide_book.blocks.pan.info",
+          "target_page": 18
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.pan.make",
+          "target_page": 19
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.pan.list",
+          "target_page": 20
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.pan.listc",
+          "target_page": 21
+        }
+      ],
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/blocks/pots.png",
+          "caption": "herbsandharvest.guide_book.chapters.blocks.pots_caption",
+          "image_width": 110,
+          "image_height": 62
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.pan.info",
+      "summary": "herbsandharvest.bukvar.blocks.19.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/blocks/pan_craft.png",
+          "caption": "herbsandharvest.guide_book.chapters.blocks.pans_craft_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.blocks.19.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.pan.make",
+      "summary": "herbsandharvest.bukvar.blocks.20.summary",
+      "elements": [
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.blocks.20.text_1"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.pan.list",
+      "summary": "herbsandharvest.bukvar.blocks.21.summary",
+      "elements": [
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:wellington_pan",
+              "text": "guide.herbsandharvest.wellington_pan_desc"
+            },
+            {
+              "item": "herbsandharvest:chicken_pan",
+              "text": "guide.herbsandharvest.chicken_pan_desc"
+            },
+            {
+              "item": "herbsandharvest:eggplant_pan",
+              "text": "guide.herbsandharvest.eggplant_pan_desc"
+            },
+            {
+              "item": "herbsandharvest:lamb_pan",
+              "text": "guide.herbsandharvest.lamb_pan_desc"
+            },
+            {
+              "item": "herbsandharvest:lasagna_pan",
+              "text": "guide.herbsandharvest.lasagna_pan_desc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.pan.listc",
+      "summary": "herbsandharvest.bukvar.blocks.22.summary",
+      "elements": [
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:meatloaf_pan",
+              "text": "guide.herbsandharvest.meatloaf_pan_desc"
+            },
+            {
+              "item": "herbsandharvest:pork_pan",
+              "text": "guide.herbsandharvest.pork_pan_desc"
+            },
+            {
+              "item": "herbsandharvest:roast_pan",
+              "text": "guide.herbsandharvest.roast_pan_desc"
+            },
+            {
+              "item": "herbsandharvest:salmon_pan",
+              "text": "guide.herbsandharvest.salmon_pan_desc"
+            },
+            {
+              "item": "herbsandharvest:pears_pan",
+              "text": "guide.herbsandharvest.pears_pan_desc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.serve",
+      "summary": "herbsandharvest.bukvar.blocks.23.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/blocks/served.png",
+          "caption": "herbsandharvest.guide_book.chapters.blocks.served_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.blocks.23.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.drink",
+      "summary": "herbsandharvest.bukvar.blocks.24.summary",
+      "sub_sections": [
+        {
+          "title": "herbsandharvest.guide_book.blocks.drink.pitcher",
+          "target_page": 24
+        },
+        {
+          "title": "herbsandharvest.guide_book.blocks.drink.cup",
+          "target_page": 25
+        }
+      ],
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/blocks/drink.png",
+          "caption": "herbsandharvest.guide_book.chapters.blocks.drink_caption",
+          "image_width": 110,
+          "image_height": 62
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.drink.pitcher",
+      "summary": "herbsandharvest.bukvar.blocks.25.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/blocks/pitcher_craft.png",
+          "caption": "herbsandharvest.guide_book.chapters.blocks.pitcher_craft_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.blocks.25.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.blocks.drink.cup",
+      "summary": "herbsandharvest.bukvar.blocks.26.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/blocks/cup_craft.png",
+          "caption": "herbsandharvest.guide_book.chapters.blocks.cup_craft_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.blocks.26.text_2"
+        }
+      ]
+    }
+  ]
+}

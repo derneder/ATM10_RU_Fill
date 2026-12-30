@@ -1,0 +1,281 @@
+{
+  "pages": [
+    {
+      "type": "standard",
+      "summary": "herbsandharvest.bukvar.crops.1.summary",
+      "sub_sections": [
+        {
+          "title": "herbsandharvest.guide_book.crops.info",
+          "target_page": 1
+        },
+        {
+          "title": "herbsandharvest.guide_book.crops.tall",
+          "target_page": 2
+        },
+        {
+          "title": "herbsandharvest.guide_book.crops.grapes",
+          "target_page": 3
+        },
+        {
+          "title": "herbsandharvest.guide_book.crops.list",
+          "target_page": 4
+        }
+      ],
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/intro/crops.png",
+          "caption": "herbsandharvest.guide_book.chapters.intro.crops_caption",
+          "image_width": 110,
+          "image_height": 62
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.crops.info",
+      "summary": "herbsandharvest.bukvar.crops.2.summary",
+      "elements": [
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.crops.2.text_1"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.crops.tall",
+      "summary": "herbsandharvest.bukvar.crops.3.summary",
+      "elements": [
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.crops.3.text_1"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.crops.grapes",
+      "summary": "herbsandharvest.bukvar.crops.4.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/grapes/grapes.png",
+          "caption": "herbsandharvest.guide_book.chapters.grapes.grapes_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.crops.4.text_2"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.crops.list",
+      "sub_sections": [
+        {
+          "title": "herbsandharvest.guide_book.crops.list.lista",
+          "target_page": 5
+        },
+        {
+          "title": "herbsandharvest.guide_book.crops.list.listb",
+          "target_page": 6
+        },
+        {
+          "title": "herbsandharvest.guide_book.crops.list.listc",
+          "target_page": 7
+        }
+      ],
+      "summary": "herbsandharvest.bukvar.crops.5.summary",
+      "elements": [
+        {
+          "type": "image",
+          "image_path": "textures/gui/guide/chapters/intro/crops.png",
+          "caption": "herbsandharvest.guide_book.chapters.intro.crops_caption",
+          "image_width": 110,
+          "image_height": 62
+        },
+        {
+          "type": "text",
+          "literal_text": "",
+          "text": null
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.crops.list.lista",
+      "summary": "",
+      "elements": [
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:asparagus",
+              "text": "guide.herbsandharvest.asparagus_desc"
+            },
+            {
+              "item": "herbsandharvest:barley",
+              "text": "guide.herbsandharvest.barley_desc"
+            },
+            {
+              "item": "herbsandharvest:eggplant",
+              "text": "guide.herbsandharvest.eggplant_desc"
+            },
+            {
+              "item": "herbsandharvest:blackberry",
+              "text": "guide.herbsandharvest.blackberry_desc"
+            },
+            {
+              "item": "herbsandharvest:blueberry",
+              "text": "guide.herbsandharvest.blueberry_desc"
+            },
+            {
+              "item": "herbsandharvest:broccoli",
+              "text": "guide.herbsandharvest.broccoli_desc"
+            },
+            {
+              "item": "herbsandharvest:cabbage",
+              "text": "guide.herbsandharvest.cabbage_desc"
+            },
+            {
+              "item": "herbsandharvest:cauliflower",
+              "text": "guide.herbsandharvest.cauliflower_desc"
+            },
+            {
+              "item": "herbsandharvest:celery",
+              "text": "guide.herbsandharvest.celery_desc"
+            },
+            {
+              "item": "herbsandharvest:corn",
+              "text": "guide.herbsandharvest.corn_desc"
+            },
+            {
+              "item": "herbsandharvest:cucumber",
+              "text": "guide.herbsandharvest.cucumber_desc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.crops.list.listb",
+      "summary": "",
+      "elements": [
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:garlic_bulb",
+              "text": "guide.herbsandharvest.garlic_bulb_desc"
+            },
+            {
+              "item": "herbsandharvest:green_bean",
+              "text": "guide.herbsandharvest.green_bean_desc"
+            },
+            {
+              "item": "herbsandharvest:green_pepper",
+              "text": "guide.herbsandharvest.green_pepper_desc"
+            },
+            {
+              "item": "herbsandharvest:lettuce",
+              "text": "guide.herbsandharvest.lettuce_desc"
+            },
+            {
+              "item": "herbsandharvest:oats_item",
+              "text": "guide.herbsandharvest.oats_item_desc"
+            },
+            {
+              "item": "herbsandharvest:onion",
+              "text": "guide.herbsandharvest.onion_desc"
+            },
+            {
+              "item": "herbsandharvest:peanut",
+              "text": "guide.herbsandharvest.peanut_desc"
+            },
+            {
+              "item": "herbsandharvest:peas",
+              "text": "guide.herbsandharvest.peas_desc"
+            },
+            {
+              "item": "herbsandharvest:pineapple",
+              "text": "guide.herbsandharvest.pineapple_desc"
+            },
+            {
+              "item": "herbsandharvest:radish",
+              "text": "guide.herbsandharvest.radish_desc"
+            },
+            {
+              "item": "herbsandharvest:rice_item",
+              "text": "guide.herbsandharvest.rice_item_desc"
+            },
+            {
+              "item": "herbsandharvest:raspberry",
+              "text": "guide.herbsandharvest.raspberry_desc"
+            },
+            {
+              "item": "herbsandharvest:rye",
+              "text": "guide.herbsandharvest.rye_desc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "title": "herbsandharvest.guide_book.crops.list.listc",
+      "summary": "",
+      "elements": [
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:squash",
+              "text": "guide.herbsandharvest.squash_desc"
+            },
+            {
+              "item": "herbsandharvest:strawberry",
+              "text": "guide.herbsandharvest.strawberry_desc"
+            },
+            {
+              "item": "herbsandharvest:sweet_potato",
+              "text": "guide.herbsandharvest.sweet_potato_desc"
+            },
+            {
+              "item": "herbsandharvest:tomato",
+              "text": "guide.herbsandharvest.tomato_desc"
+            },
+            {
+              "item": "herbsandharvest:turnip",
+              "text": "guide.herbsandharvest.turnip_desc"
+            },
+            {
+              "item": "herbsandharvest:zucchini",
+              "text": "guide.herbsandharvest.zucchini_desc"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "literal_text": null,
+          "text": "herbsandharvest.bukvar.crops.8.text_2"
+        },
+        {
+          "type": "icon_list",
+          "entries": [
+            {
+              "item": "herbsandharvest:grapes",
+              "text": "guide.herbsandharvest.grapes_desc"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
