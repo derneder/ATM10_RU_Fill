@@ -1,0 +1,836 @@
+{
+  "schema": 1,
+  "terms": [
+    {
+      "en": "Actually Additions Manual (WIP)",
+      "ru": "Мануал Actually Additions (WIP)",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.booklet"
+    },
+    {
+      "en": "Advanced Energy Laser Relay",
+      "ru": "Улучшенное энергетическое лазерное реле",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.laser_relay_advanced"
+    },
+    {
+      "en": "Advanced Item Laser Relay",
+      "ru": "Улучшенное предметное лазерное реле",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.laser_relay_item_advanced"
+    },
+    {
+      "en": "Aethium",
+      "ru": "Аэтиум",
+      "namespace": "envirocore",
+      "source": "Названия материалов ATM10 8.8, согласованы 30.12.2026"
+    },
+    {
+      "en": "Aethium",
+      "ru": "Аэтиум",
+      "namespace": "envirotech",
+      "source": "Названия материалов ATM10 8.8, согласованы 30.12.2026"
+    },
+    {
+      "en": "Atomic Reconstructor",
+      "ru": "Атомный реконструктор",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.atomic_reconstructor"
+    },
+    {
+      "en": "Banner Pattern",
+      "ru": "Узор флага",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.book_pattern, item.actuallyadditions.drill_pattern, item.actuallyadditions.leaf_blo_pattern, item.actuallyadditions.phan_con_pattern"
+    },
+    {
+      "en": "bar",
+      "ru": "бар",
+      "namespace": "*",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта",
+      "note": "Единица давления"
+    },
+    {
+      "en": "Bat's Wing",
+      "ru": "Крыло летучей мыши",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.bats_wing"
+    },
+    {
+      "en": "Black Crystal Cluster",
+      "ru": "Чёрный кристаллический кластер",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.void_crystal_cluster"
+    },
+    {
+      "en": "Black Quartz Brick Slab",
+      "ru": "Плита из чёрных кварцевых кирпичей",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.black_quartz_brick_slab"
+    },
+    {
+      "en": "Black Quartz Brick Stairs",
+      "ru": "Ступеньки из чёрных кварцевых кирпичей",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.black_quartz_brick_stair"
+    },
+    {
+      "en": "Black Quartz Brick Wall",
+      "ru": "Ограда из чёрных кварцевых кирпичей",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.black_quartz_brick_wall"
+    },
+    {
+      "en": "Black Quartz Bricks",
+      "ru": "Чёрные кварцевые кирпичи",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.black_quartz_brick_block"
+    },
+    {
+      "en": "Black Quartz Pillar Slab",
+      "ru": "Плита из чёрной кварцевой колонны",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.black_quartz_pillar_slab"
+    },
+    {
+      "en": "Black Quartz Pillar Stairs",
+      "ru": "Ступеньки из чёрной кварцевой колонны",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.black_quartz_pillar_stair"
+    },
+    {
+      "en": "Black Quartz Pillar Wall",
+      "ru": "Ограда из чёрной кварцевой колонны",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.black_quartz_pillar_wall"
+    },
+    {
+      "en": "Blue Crystal Cluster",
+      "ru": "Синий кристаллический кластер",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.palis_crystal_cluster"
+    },
+    {
+      "en": "Canola Oil",
+      "ru": "масло канолы",
+      "namespace": "actuallyadditions",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "CF",
+      "ru": "CF",
+      "namespace": "*",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта",
+      "note": "Crystal Flux; латиницей"
+    },
+    {
+      "en": "Cheat Mode",
+      "ru": "Жульничество",
+      "namespace": "jei",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта",
+      "note": "Оставлено по решению владельца"
+    },
+    {
+      "en": "Chemical",
+      "ru": "химикат",
+      "namespace": "mekanism",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "Chisel",
+      "ru": "долото",
+      "namespace": "*",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "Coffee Beans",
+      "ru": "Кофейные зёрна",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.coffee_beans"
+    },
+    {
+      "en": "Contraption",
+      "ru": "механизм",
+      "namespace": "create",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "Crusher",
+      "ru": "Дробилка",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.crusher"
+    },
+    {
+      "en": "Crystal Flux",
+      "ru": "Кристальный флакс",
+      "namespace": "actuallyadditions",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "Crystallized Canola Seeds",
+      "ru": "Кристаллизованные семена канолы",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.crystallized_canola_seed"
+    },
+    {
+      "en": "Crystallized Oil",
+      "ru": "Кристаллизованное масло",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.crystallized_oil, fluid.actuallyadditions.crystallized_oil"
+    },
+    {
+      "en": "Cyan Drill",
+      "ru": "Бирюзовая дрель",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.drill_cyan"
+    },
+    {
+      "en": "Cyan Lamp",
+      "ru": "Бирюзовая лампа",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.lamp_cyan"
+    },
+    {
+      "en": "Diamatine Crystal Block",
+      "ru": "Блок кристалла диамантина",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.diamatine_crystal_block"
+    },
+    {
+      "en": "Dirty Dust",
+      "ru": "Загрязнённая пыль",
+      "namespace": "*",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "Double Battery",
+      "ru": "Двойная батарея",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.double_battery"
+    },
+    {
+      "en": "Double Crusher",
+      "ru": "Двойная дробилка",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.crusher_double"
+    },
+    {
+      "en": "Drill Area Augment I",
+      "ru": "Улучшение дрели: область I",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.drill_upgrade_three_by_three"
+    },
+    {
+      "en": "Drill Area Augment II",
+      "ru": "Улучшение дрели: область II",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.drill_upgrade_five_by_five"
+    },
+    {
+      "en": "Drill Fortune Augment II (Gives Fortune III!)",
+      "ru": "Улучшение дрели: удача II (даёт удачу III!)",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.drill_upgrade_fortune_ii"
+    },
+    {
+      "en": "Emeradic Crystal Block",
+      "ru": "Блок кристалла эмерадика",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.emeradic_crystal_block"
+    },
+    {
+      "en": "Empowered",
+      "ru": "улучшенный",
+      "namespace": "actuallyadditions",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "Empowered Canola Seeds",
+      "ru": "Улучшенные семена канолы",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.empowered_canola_seed"
+    },
+    {
+      "en": "Empowered Diamatine Crystal",
+      "ru": "Улучшенный кристалл диамантина",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.empowered_diamatine_crystal"
+    },
+    {
+      "en": "Empowered Diamatine Crystal Block",
+      "ru": "Блок улучшенного кристалла диамантина",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.empowered_diamatine_crystal_block"
+    },
+    {
+      "en": "Empowered Emeradic Crystal",
+      "ru": "Улучшенный кристалл эмерадика",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.empowered_emeradic_crystal"
+    },
+    {
+      "en": "Empowered Emeradic Crystal Block",
+      "ru": "Блок улучшенного кристалла эмерадика",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.empowered_emeradic_crystal_block"
+    },
+    {
+      "en": "Empowered Enori Crystal",
+      "ru": "Улучшенный кристалл энори",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.empowered_enori_crystal"
+    },
+    {
+      "en": "Empowered Enori Crystal Block",
+      "ru": "Блок улучшенного кристалла энори",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.empowered_enori_crystal_block"
+    },
+    {
+      "en": "Empowered Oil",
+      "ru": "Улучшенное масло",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.empowered_oil, fluid.actuallyadditions.empowered_oil"
+    },
+    {
+      "en": "Empowered Oil Bucket",
+      "ru": "Ведро улучшенного масла",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.empowered_oil_bucket"
+    },
+    {
+      "en": "Empowered Palis Crystal",
+      "ru": "Улучшенный кристалл палиса",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.empowered_palis_crystal"
+    },
+    {
+      "en": "Empowered Palis Crystal Block",
+      "ru": "Блок улучшенного кристалла палиса",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.empowered_palis_crystal_block"
+    },
+    {
+      "en": "Empowered Restonia Crystal",
+      "ru": "Улучшенный кристалл рестонии",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.empowered_restonia_crystal"
+    },
+    {
+      "en": "Empowered Restonia Crystal Block",
+      "ru": "Блок улучшенного кристалла рестонии",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.empowered_restonia_crystal_block"
+    },
+    {
+      "en": "Empowered Void Crystal Block",
+      "ru": "Блок улучшенного кристалла войда",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.empowered_void_crystal_block"
+    },
+    {
+      "en": "Empowerer",
+      "ru": "Наполнитель",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.empowerer"
+    },
+    {
+      "en": "Energizer",
+      "ru": "Зарядник",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.energizer"
+    },
+    {
+      "en": "Enervator",
+      "ru": "Разрядник",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.enervator"
+    },
+    {
+      "en": "Enori Crystal Block",
+      "ru": "Блок кристалла энори",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.enori_crystal_block"
+    },
+    {
+      "en": "Erodium",
+      "ru": "Эродиум",
+      "namespace": "envirocore",
+      "source": "Названия материалов ATM10 8.8, согласованы 30.12.2026"
+    },
+    {
+      "en": "Erodium",
+      "ru": "Эродиум",
+      "namespace": "envirotech",
+      "source": "Названия материалов ATM10 8.8, согласованы 30.12.2026"
+    },
+    {
+      "en": "Ethetic Green Quartz",
+      "ru": "Эстетический зелёный кварц",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.ethetic_green_block"
+    },
+    {
+      "en": "Ethetic Green Quartz Slab",
+      "ru": "Плита из эстетического зелёного кварца",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.ethetic_green_slab"
+    },
+    {
+      "en": "Ethetic Green Quartz Stairs",
+      "ru": "Ступеньки из эстетического зелёного кварца",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.ethetic_green_stairs"
+    },
+    {
+      "en": "Ethetic Green Quartz Wall",
+      "ru": "Ограда из эстетического зелёного кварца",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.ethetic_green_wall"
+    },
+    {
+      "en": "Ethetic Quartz",
+      "ru": "Эстетический кварц",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.ethetic_white_block"
+    },
+    {
+      "en": "Ethetic Quartz Slab",
+      "ru": "Плита из эстетического кварца",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.ethetic_white_slab"
+    },
+    {
+      "en": "Ethetic Quartz Stairs",
+      "ru": "Ступеньки из эстетического кварца",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.ethetic_white_stairs"
+    },
+    {
+      "en": "Ethetic Quartz Wall",
+      "ru": "Ограда из эстетического кварца",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.ethetic_white_wall"
+    },
+    {
+      "en": "Experience Solidifier",
+      "ru": "Отвердитель опыта",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.xp_solidifier"
+    },
+    {
+      "en": "FE",
+      "ru": "FE",
+      "namespace": "*",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта",
+      "note": "Единица энергии; не раскрывать и не переводить"
+    },
+    {
+      "en": "Firework Box",
+      "ru": "Коробка фейерверков",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.firework_box"
+    },
+    {
+      "en": "Firework Box Cart (WIP)",
+      "ru": "Вагонетка с коробкой фейерверков (WIP)",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.minecart_firework_box"
+    },
+    {
+      "en": "Flux",
+      "ru": "флюкс",
+      "namespace": "appflux",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта",
+      "note": "Исключение из общего термина «флакс»"
+    },
+    {
+      "en": "Glazed Terracotta",
+      "ru": "глазурованная керамика",
+      "namespace": "*",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "Goo",
+      "ru": "Слизь",
+      "namespace": "justdirethings",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "Green Crystal Cluster",
+      "ru": "Зелёный кристаллический кластер",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.emeradic_crystal_cluster"
+    },
+    {
+      "en": "Hatch",
+      "ru": "шлюз",
+      "namespace": "mekanism",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта",
+      "note": "Для многоблочных машин"
+    },
+    {
+      "en": "Ionite",
+      "ru": "Ионит",
+      "namespace": "envirocore",
+      "source": "Названия материалов ATM10 8.8, согласованы 30.12.2026"
+    },
+    {
+      "en": "Ionite",
+      "ru": "Ионит",
+      "namespace": "envirotech",
+      "source": "Названия материалов ATM10 8.8, согласованы 30.12.2026"
+    },
+    {
+      "en": "Iron Nugget",
+      "ru": "Железный самородок",
+      "namespace": "*",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта",
+      "note": "Ванильная норма, одобренная владельцем"
+    },
+    {
+      "en": "Joule",
+      "ru": "джоуль",
+      "namespace": "*",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "Kyronite",
+      "ru": "Киронит",
+      "namespace": "envirocore",
+      "source": "Названия материалов ATM10 8.8, согласованы 30.12.2026"
+    },
+    {
+      "en": "Kyronite",
+      "ru": "Киронит",
+      "namespace": "envirotech",
+      "source": "Названия материалов ATM10 8.8, согласованы 30.12.2026"
+    },
+    {
+      "en": "Lamp Controller",
+      "ru": "Контроллер ламп",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.lamp_controller"
+    },
+    {
+      "en": "Lens of Certain Death",
+      "ru": "Линза верной смерти",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.lens_of_certain_death"
+    },
+    {
+      "en": "Lens of Disenchanting",
+      "ru": "Линза снятия чар",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.lens_of_disenchanting"
+    },
+    {
+      "en": "Light Blue Crystal Cluster",
+      "ru": "Голубой кристаллический кластер",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.diamatine_crystal_cluster"
+    },
+    {
+      "en": "Light Blue Crystal Shard",
+      "ru": "Голубой осколок кристалла",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.diamatine_crystal_shard"
+    },
+    {
+      "en": "Light Blue Drill",
+      "ru": "Голубая дрель",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.drill_light_blue"
+    },
+    {
+      "en": "Light Blue Lamp",
+      "ru": "Голубая лампа",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.lamp_light_blue"
+    },
+    {
+      "en": "Litherite",
+      "ru": "Литерит",
+      "namespace": "envirocore",
+      "source": "Названия материалов ATM10 8.8, согласованы 30.12.2026"
+    },
+    {
+      "en": "Litherite",
+      "ru": "Литерит",
+      "namespace": "envirotech",
+      "source": "Названия материалов ATM10 8.8, согласованы 30.12.2026"
+    },
+    {
+      "en": "Magenta",
+      "ru": "пурпурный",
+      "namespace": "occultism",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "Mana",
+      "ru": "мана",
+      "namespace": "*",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "mB",
+      "ru": "мВ",
+      "namespace": "*",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта",
+      "note": "Норма пака для milli-bucket"
+    },
+    {
+      "en": "mL",
+      "ru": "мЛ",
+      "namespace": "*",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта",
+      "note": "Миллилитр"
+    },
+    {
+      "en": "Nanorite",
+      "ru": "Нанорит",
+      "namespace": "envirocore",
+      "source": "Названия материалов ATM10 8.8, согласованы 30.12.2026"
+    },
+    {
+      "en": "Nanorite",
+      "ru": "Нанорит",
+      "namespace": "envirotech",
+      "source": "Названия материалов ATM10 8.8, согласованы 30.12.2026"
+    },
+    {
+      "en": "Nugget",
+      "ru": "самородок",
+      "namespace": "*",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта",
+      "note": "Ванильная норма; модовые исключения записаны отдельно"
+    },
+    {
+      "en": "Nugget",
+      "ru": "кусочек",
+      "namespace": "ad_astra",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта",
+      "note": "Родной перевод мода"
+    },
+    {
+      "en": "Nugget",
+      "ru": "кусочек",
+      "namespace": "mekanism",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта",
+      "note": "Родной перевод мода"
+    },
+    {
+      "en": "Nugget",
+      "ru": "кусочек",
+      "namespace": "mekmm",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта",
+      "note": "Действующий перевод пака"
+    },
+    {
+      "en": "Palis Crystal Block",
+      "ru": "Блок кристалла палиса",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.palis_crystal_block"
+    },
+    {
+      "en": "Phantom Connector",
+      "ru": "Фантомный соединитель",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.phantom_connector"
+    },
+    {
+      "en": "Pladium",
+      "ru": "Пладиум",
+      "namespace": "envirocore",
+      "source": "Названия материалов ATM10 8.8, согласованы 30.12.2026"
+    },
+    {
+      "en": "Pladium",
+      "ru": "Пладиум",
+      "namespace": "envirotech",
+      "source": "Названия материалов ATM10 8.8, согласованы 30.12.2026"
+    },
+    {
+      "en": "Powered Furnace",
+      "ru": "Электропечь",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.powered_furnace"
+    },
+    {
+      "en": "Purple",
+      "ru": "фиолетовый",
+      "namespace": "occultism",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "Quadruple Battery",
+      "ru": "Четверная батарея",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.quadruple_battery"
+    },
+    {
+      "en": "Quintuple Battery",
+      "ru": "Пятикратная батарея",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.quintuple_battery"
+    },
+    {
+      "en": "Range Booster",
+      "ru": "Усилитель радиуса действия",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.phantom_booster"
+    },
+    {
+      "en": "Red Crystal Cluster",
+      "ru": "Красный кристаллический кластер",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.restonia_crystal_cluster"
+    },
+    {
+      "en": "Refined Canola Oil",
+      "ru": "Рафинированное масло канолы",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.refined_canola_oil, fluid.actuallyadditions.refined_canola_oil"
+    },
+    {
+      "en": "Restonia Crystal Block",
+      "ru": "Блок кристалла рестонии",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.restonia_crystal_block"
+    },
+    {
+      "en": "RF",
+      "ru": "RF",
+      "namespace": "*",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта",
+      "note": "Единица энергии; не раскрывать и не переводить"
+    },
+    {
+      "en": "Rice Slimeball",
+      "ru": "Рисовый слизевый шар",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.rice_slimeball"
+    },
+    {
+      "en": "Sculk Shrieker",
+      "ru": "скалковый крикун",
+      "namespace": "*",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "Single Battery",
+      "ru": "Одинарная батарея",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.single_battery"
+    },
+    {
+      "en": "Slot",
+      "ru": "слот",
+      "namespace": "*",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "Slurry",
+      "ru": "суспензия",
+      "namespace": "mekanism",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "Smooth Black Quartz",
+      "ru": "Гладкий чёрный кварц",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.smooth_black_quartz_block"
+    },
+    {
+      "en": "Smooth Black Quartz Slab",
+      "ru": "Плита из гладкого чёрного кварца",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.smooth_black_quartz_slab"
+    },
+    {
+      "en": "Smooth Black Quartz Stairs",
+      "ru": "Ступеньки из гладкого чёрного кварца",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.smooth_black_quartz_stair"
+    },
+    {
+      "en": "Smooth Black Quartz Wall",
+      "ru": "Ограда из гладкого чёрного кварца",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.smooth_black_quartz_wall"
+    },
+    {
+      "en": "Spiritus",
+      "ru": "Спиритус",
+      "namespace": "neovitae",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "Stack Upgrade",
+      "ru": "Переполнение",
+      "namespace": "sophisticatedstorage",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта",
+      "note": "Название линейки улучшений"
+    },
+    {
+      "en": "Storage Crate Keeper (WIP)",
+      "ru": "Хранитель ящика хранения (WIP)",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.crate_keeper"
+    },
+    {
+      "en": "Triple Battery",
+      "ru": "Тройная батарея",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.triple_battery"
+    },
+    {
+      "en": "Void Crystal",
+      "ru": "кристалл войда",
+      "namespace": "actuallyadditions",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "Void Crystal Block",
+      "ru": "Блок кристалла войда",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.void_crystal_block"
+    },
+    {
+      "en": "Warden",
+      "ru": "хранитель",
+      "namespace": "*",
+      "source": "PROJECT.md и STATE.md: решения терминологии, подтверждённые владельцем проекта"
+    },
+    {
+      "en": "White Crystal Cluster",
+      "ru": "Белый кристаллический кластер",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: block.actuallyadditions.enori_crystal_cluster"
+    },
+    {
+      "en": "Wings Of The Bats (WIP)",
+      "ru": "Крылья летучих мышей (WIP)",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: item.actuallyadditions.wings_of_the_bats"
+    },
+    {
+      "en": "Worm",
+      "ru": "Червь",
+      "namespace": "actuallyadditions",
+      "source": "ATM10 8.7, текущий пак Bukvar; ключи: entity.actuallyadditions.worm"
+    },
+    {
+      "en": "Xerothium",
+      "ru": "Ксеротиум",
+      "namespace": "envirocore",
+      "source": "Названия материалов ATM10 8.8, согласованы 30.12.2026"
+    },
+    {
+      "en": "Xerothium",
+      "ru": "Ксеротиум",
+      "namespace": "envirotech",
+      "source": "Названия материалов ATM10 8.8, согласованы 30.12.2026"
+    }
+  ]
+}

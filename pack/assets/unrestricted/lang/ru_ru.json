@@ -1,0 +1,20 @@
+{
+  "chat.unrestricted.reportable_server": "На этом сервере нет Unrestricted. Ваши сообщения в чате подписываются, и другие игроки по-прежнему могут на них пожаловаться.",
+  "disconnect.unrestricted.banned": "На этот сервер нельзя войти с учётной записью, заблокированной для сетевой игры.",
+  "disconnect.unrestricted.multiplayer_disabled": "На этот сервер нельзя войти, если в настройках учётной записи Microsoft отключена сетевая игра.",
+  "unrestricted.configuration.allowBannedAccounts": "Разрешить вход игрокам с блокировкой сетевой игры",
+  "unrestricted.configuration.allowChatDisabledAccounts": "Разрешить чат игрокам с отключённым чатом",
+  "unrestricted.configuration.allowMultiplayerDisabledAccounts": "Разрешить вход игрокам с отключённой сетевой игрой",
+  "unrestricted.configuration.convertToGameMessage": "Отправлять сообщения чата как системные",
+  "unrestricted.configuration.hideInsecureMessageIndicators": "Скрывать пометку «Небезопасно»",
+  "unrestricted.configuration.hideSystemMessageIndicators": "Скрывать пометку системных сообщений",
+  "unrestricted.configuration.hideWarningToast": "Скрывать уведомление о невозможности проверить сообщения",
+  "unrestricted.configuration.requireUnrestrictedClient": "Требовать Unrestricted на стороне клиента",
+  "unrestricted.configuration.requireUnrestrictedClientMessage": "Сообщение для игроков без Unrestricted",
+  "unrestricted.configuration.section.unrestricted.client.toml": "Настройки клиента",
+  "unrestricted.configuration.section.unrestricted.client.toml.title": "Настройки клиента Unrestricted",
+  "unrestricted.configuration.section.unrestricted.server.toml": "Настройки сервера",
+  "unrestricted.configuration.section.unrestricted.server.toml.title": "Настройки сервера Unrestricted",
+  "unrestricted.configuration.title": "Unrestricted",
+  "unrestricted.configuration.warnOnReportableServer": "Предупреждать при входе на сервер без Unrestricted"
+}
