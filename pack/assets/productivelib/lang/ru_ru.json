@@ -22,5 +22,8 @@
   "productivelib.information.upgrade.upgrade_entity_filter.clear": "Чтобы очистить фильтр, положите его в сетку крафта.",
   "productivelib.information.upgrade.upgrade_entity_filter.empty": "Нажмите ПКМ по существам, чтобы добавить их в фильтр.",
   "productivelib.information.upgrade.upgrade_entity_filter.list_header": "Существа:",
-  "productivelib.information.upgrade.valid_blocks.list_header": "Подходящие блоки:"
+  "productivelib.information.upgrade.upgrade_entity_filter.list_item": " - %s",
+  "productivelib.information.upgrade.valid_blocks.list_header": "Подходящие блоки:",
+  "productivelib.information.upgrade.valid_blocks.list_item": " - %s",
+  "productivelib.information.upgrade.valid_blocks.list_item_content": "   %s"
 }

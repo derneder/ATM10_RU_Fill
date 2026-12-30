@@ -16,6 +16,8 @@
   "cumulus_menus.world_preview.toast.title": "Сервер ещё сохраняется",
   "gui.cumulus_menus.button.menu_launch": "Запустить меню",
   "gui.cumulus_menus.button.menu_list": "Список меню",
+  "gui.cumulus_menus.menu.button.quick_load": "Q",
+  "gui.cumulus_menus.menu.button.world_preview": "W",
   "gui.cumulus_menus.menu.load": "Быстрая загрузка",
   "gui.cumulus_menus.menu.preview": "Переключить мир",
   "gui.cumulus_menus.title.menu_selection": "Выберите главное меню",
