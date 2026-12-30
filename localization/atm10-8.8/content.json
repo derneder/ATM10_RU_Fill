@@ -1,0 +1,198 @@
+{
+  "data": {
+    "data/dungeons_arise/loot_table/chests/bandit_towers/bandit_towers_supply.json": {
+      "sha256": "853084590181f09799c1195d5d93238ae765140e48c0d9a115d5af89f3d9f66e",
+      "messages": 1,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/chests/bandit_village/bandit_village_supply.json": {
+      "sha256": "853084590181f09799c1195d5d93238ae765140e48c0d9a115d5af89f3d9f66e",
+      "messages": 1,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/chests/bathhouse/bathhouse_barrels.json": {
+      "sha256": "902e3ddaebb161d01304b1d7958f0687c0e0bec8374742dc83da83eb6a3d967d",
+      "messages": 5,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/chests/bathhouse/bathhouse_normal.json": {
+      "sha256": "9fb9b320e4bbea313c9b3832ef805690404e67450dbb73abfc973b77713ea041",
+      "messages": 5,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/chests/greenwood_pub/greenwood_pub_barrels_hallways.json": {
+      "sha256": "5e699b781b5b88a430c66012e94632213c108e94869187ee7154ffc15ca71d77",
+      "messages": 41,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/chests/heavenly_challenger/heavenly_challenger_supply.json": {
+      "sha256": "e5ccbe6e2d1de79bdf670b888246ff2b0c497c430d7a0360fdc3013f4096de52",
+      "messages": 1,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/chests/illager_windmill/illager_windmill_barrels.json": {
+      "sha256": "9e54fc8fc11011cc91aa223d3c585e1c1d3b111045a91276d449a342099214e4",
+      "messages": 1,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/chests/infested_temple/infested_temple_vault_normal.json": {
+      "sha256": "8852b02cd07aa0acba6d9063c30f0b65ebca192c6ab333e99b9f21756cec21d0",
+      "messages": 2,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/chests/kisegi_sanctuary/kisegi_sanctuary_vault_normal.json": {
+      "sha256": "e4b9226f41640f69f19d04adfefdef6c1623efc17e75757483419354538968de",
+      "messages": 3,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/chests/kisegi_sanctuary/kisegi_sanctuary_vault_ominous.json": {
+      "sha256": "3919ed8bda185d0a4a1697b9f445da0f1e136ac06dc9af43ae3b2ca4d5202738",
+      "messages": 2,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/chests/mechanical_nest/mechanical_nest_supply.json": {
+      "sha256": "7c62b4bc5c59d6b6a2a5ed002b83f588110f949f22aaa3b04bcd1703f0399c9d",
+      "messages": 51,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/chests/mining_complex/mining_complex_barrel.json": {
+      "sha256": "42730c590b8ac8d69bc80bfac7b1bab6e7439c4a9f4ef0d151617779270fd0bc",
+      "messages": 1,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/chests/plague_asylum/plague_asylum_potions.json": {
+      "sha256": "8e8bd6d2c4f235ba860d42f76b4b0ef97e98c74b19d6699dee93bb64d6431536",
+      "messages": 8,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/pots/infested_temple/infested_temple_pots.json": {
+      "sha256": "64f1468caa33b2d440f38c9b38310c752540a467ab91c27f4ba00e29ea8dad38",
+      "messages": 1,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/pots/mining_complex/mining_complex_pots.json": {
+      "sha256": "73d0228c3e59994a5ff2e9757c9e57799c0f064e4d69d044c05ffe1594de508d",
+      "messages": 1,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/spawners/infested_temple/infested_temple_normal.json": {
+      "sha256": "a3653c0b1fba98d8c2c70cd4b7298285d7988d19e772ea67ab8b9fa311eed1eb",
+      "messages": 1,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/spawners/infested_temple/infested_temple_ominous.json": {
+      "sha256": "366c41cdc11ec915a6ec1d6b93c382ef5e13e79ba7f2602d8faea3ef2fc00f9f",
+      "messages": 2,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/spawners/kisegi_sanctuary/kisegi_sanctuary_normal.json": {
+      "sha256": "102e7c84064ef3ca0751ff637c74b19a8927329332e2b9ac47b06f8134308305",
+      "messages": 1,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/dungeons_arise/loot_table/spawners/kisegi_sanctuary/kisegi_sanctuary_ominous.json": {
+      "sha256": "ea84129a6aff2679b48c8aceb926f144c030b1cbb623da5a1cc3d67023113dd3",
+      "messages": 3,
+      "jar": "DungeonsArise-1.21.1-2.1.68-release.jar"
+    },
+    "data/hellish_trials/loot_table/spawners/nether_trial/nether_trial_normal.json": {
+      "sha256": "ce055d5ba0daf212aa97cf1cc8183946d38a80b0015ae9441a670efa3a7f1dcc",
+      "messages": 1,
+      "jar": "HellishTrials-neoforge-1.0.5.jar"
+    },
+    "data/hellish_trials/loot_table/spawners/nether_trial/nether_trial_ominous.json": {
+      "sha256": "b49a108fa832cbed1fe5d292c1443da5e0f98bf2157501e440d180ebc018a238",
+      "messages": 1,
+      "jar": "HellishTrials-neoforge-1.0.5.jar"
+    },
+    "data/structory_towers/loot_table/potions/eternal_glowing.json": {
+      "sha256": "a6c4d1c0540d46c296bb17dcf20d3c2d7043181a8bff586a27b6c3d86908570a",
+      "messages": 2,
+      "jar": "Structory_Towers_26.1_v1.0.16.jar"
+    },
+    "data/structory_towers/loot_table/potions/heroism.json": {
+      "sha256": "72d19c7bf57209fba40ceed2de3796b25ba3f36db20abaf920993cd444790b15",
+      "messages": 1,
+      "jar": "Structory_Towers_26.1_v1.0.16.jar"
+    },
+    "data/structory_towers/loot_table/potions/darkness.json": {
+      "sha256": "0677481317845ca577662aa136a892291cbf30758f76f1d589e5450720f64ab9",
+      "messages": 1,
+      "jar": "Structory_Towers_26.1_v1.0.16.jar"
+    },
+    "data/structory_towers/loot_table/potions/bad_omen.json": {
+      "sha256": "90019db8b236dc93be0ab42fd55c6f813bc88d49e71273316c280637dee03cb3",
+      "messages": 1,
+      "jar": "Structory_Towers_26.1_v1.0.16.jar"
+    },
+    "data/betterstrongholds/loot_table/chests/cmd_yung.json": {
+      "sha256": "08815e21d1e78b964b169b3aeff48f47570e0d387e837c9b9f7ad12f0338f36f",
+      "messages": 1,
+      "jar": "YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar"
+    },
+    "data/apotheosis/apothic_elites/overworld/honeyed_archer.json": {
+      "sha256": "3c00a0562ab4d65a595679641d0baf42889fb6753ca197f1cf9c26f3b922021f",
+      "messages": 1,
+      "jar": "Apotheosis-1.21.1-8.9.0.jar"
+    },
+    "data/apotheosis/apothic_elites/overworld/undead_knight.json": {
+      "sha256": "67be60b099452141e661cc754e87d999cbee35d6595bf98015ff651615ea3815",
+      "messages": 1,
+      "jar": "Apotheosis-1.21.1-8.9.0.jar"
+    },
+    "data/apotheosis/apothic_elites/the_nether/withering_archer.json": {
+      "sha256": "ea130e53d8b891dfbef26fbf844e05f964b241ad40772b7eabfa3ea4c1fc187b",
+      "messages": 1,
+      "jar": "Apotheosis-1.21.1-8.9.0.jar"
+    },
+    "data/forbidden_arcanus/forbidden_arcanus/research/knowledge/forbiddenomicon.json": {
+      "sha256": "2098063689d35b601b2de1f5dd8932d624b98b26fc51e61d3b31bc3fb3e5ea28",
+      "messages": 2,
+      "jar": "forbidden_arcanus-1.21.1-2.6.2.jar"
+    },
+    "data/forbidden_arcanus/forbidden_arcanus/research/knowledge/research_desk.json": {
+      "sha256": "10329ae5a0e590ce6970e91eb6b94cbda04289f56ac142264febe00eaedaca13",
+      "messages": 2,
+      "jar": "forbidden_arcanus-1.21.1-2.6.2.jar"
+    },
+    "data/forbidden_arcanus/forbidden_arcanus/research/knowledge/welcome.json": {
+      "sha256": "442c165112760daa0ad96b37035219a3ca34edcf7c7455d42a3cf4c1094cc00b",
+      "messages": 2,
+      "jar": "forbidden_arcanus-1.21.1-2.6.2.jar"
+    },
+    "kubejs/data/silentgear/silentgear_traits/advanced_aquatic.json": {
+      "sha256": "b92adfff52919b7574b85a38b4572d1ffcaf4b933957cfa9c44e14e62cc3bacc",
+      "messages": 2
+    },
+    "kubejs/data/silentgear/silentgear_traits/advanced_flame_ward.json": {
+      "sha256": "a246ebc2c118f54d127edae5a223ecfad951a9eac8ceb853cb94b9bffd75cdc5",
+      "messages": 3
+    },
+    "kubejs/data/silentgear/silentgear_traits/cure_levitation.json": {
+      "sha256": "7cbce2d94510c6170f792145aafbab77910de17e523e7fe07a2943dff1b771f8",
+      "messages": 2
+    },
+    "kubejs/data/silentgear/silentgear_traits/cure_nausea.json": {
+      "sha256": "c75215259f69646825be2cdf253fd4f5ebc4973001509558099ec00ae9ea1c42",
+      "messages": 2
+    }
+  },
+  "scripts": {
+    "kubejs/server_scripts/announcements/announcements.js": {
+      "sha256": "ae233a67b9aa41900781d91f066486402912a0b9460b00235679a1ee4ec454c3",
+      "messages": 21
+    },
+    "kubejs/startup_scripts/update_checker.js": {
+      "sha256": "11587fec0524af7aeea3d11d03e06360506f329ca311682468650588cc0a8f6c",
+      "messages": 2
+    },
+    "kubejs/startup_scripts/incompatible_versions.js": {
+      "sha256": "e71acb2ccbd918ed4715708cd4f51b056c9f0bca12af474c82a3ed0044cb9480",
+      "messages": 7
+    },
+    "kubejs/server_scripts/banlist_script.js": {
+      "sha256": "62c361fc36419f8e345bb70bb0f938c5623df73810f9c087b09a2ee8ac1f7458",
+      "messages": 5
+    }
+  }
+}
