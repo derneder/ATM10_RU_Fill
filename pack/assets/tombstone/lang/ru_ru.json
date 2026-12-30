@@ -18,5 +18,6 @@
   "tombstone.message.watcher_knowledge_4.unlocked": "Ашкар наконец свободен и в знак благодарности оставляет вам летающий ковёр",
   "bonus.tombstone.enhanced_grave_prayer": "Улучшает ваши молитвы у могил, наделяя множеством полезных эффектов",
   "tombstone.item.ritual_flute.use": "Нажмите ПКМ по подходящему блоку, чтобы сыграть мелодию, связанную с изученным ритуалом",
-  "tombstone.message.heal_coral.success": "Вы оживили мёртвый коралл"
+  "tombstone.message.heal_coral.success": "Вы оживили мёртвый коралл",
+  "tombstone.item.book_of_scribe.use": "Возьмите свиток, который хотите скопировать, в основную руку, а эту книгу — в дополнительную. Щёлкните правой кнопкой мыши по могильной душе."
 }

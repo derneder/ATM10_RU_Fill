@@ -130,5 +130,6 @@
   "jade.typeNameEntity": "%s (%s)",
   "config.jade.plugin_minecraft.fluid_storage.potion_effects": "Эффекты зелий",
   "config.jade.plugin_minecraft.fluid_storage.potion_effects_desc": "Показывать эффекты жидкостей, содержащих зелья. В режиме «Только в подробном режиме» эффекты видны, пока вы удерживаете ${SHOW_DETAILS}.",
-  "config.jade.plugin_minecraft.fluid_storage.potion_effects_detailed": "Только в подробном режиме"
+  "config.jade.plugin_minecraft.fluid_storage.potion_effects_detailed": "Только в подробном режиме",
+  "gui.jade.translated_by": "Русский перевод — %s"
 }

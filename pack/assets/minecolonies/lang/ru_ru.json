@@ -1,5 +1,6 @@
 {
   "com.minecolonies.command.resetstats.success": "Вся статистика колонии %s (%s) сброшена. Зданий со сброшенной статистикой — %s.",
+  "com.minecolonies.coremod.gui.tooldesc.scepterlumberjack": "Чтобы ограничить рабочую зону лесоруба, возьмите лесной инструмент и щёлкните правой кнопкой мыши по одному углу, а левой — по противоположному. Выбранные точки задают границы зоны и по высоте.",
   "minecolonies.quests.tutorial.welcome.obj0.answer0.reply.answer0": "Хорошо, я берусь за дело!",
   "minecolonies.quests.tutorial.welcome.obj2.answer0.reply.answer0": "Хорошо, я берусь за дело!",
   "minecolonies.quests.tutorial.welcome.obj3.answer0.reply.answer0": "Хорошо, я берусь за дело!"
