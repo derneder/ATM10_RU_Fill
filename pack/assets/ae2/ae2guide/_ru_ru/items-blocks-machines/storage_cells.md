@@ -159,6 +159,8 @@ item_ids:
   </Row>
 </Column>
 
+<a name="portable-item-storage"></a>
+
 ## Переносное предметное хранилище
 
 Работает как крошечный <ItemLink id="chest" /> в кармане — или как разновидность рюкзака. Заряжается в <ItemLink id="charger" />
