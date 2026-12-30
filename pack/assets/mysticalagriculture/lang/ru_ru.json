@@ -1,5 +1,7 @@
 {
   "block.mysticalagriculture.awakened_supremium_growth_accelerator": "Пробуждённый супремиевый ускоритель роста",
+  "book.mysticalagriculture.entry.elemental_essences.page.1": "Эссенции воздуха, земли, воды и огня можно использовать в рецептах $(l:elemental/awakening_altar)алтаря пробуждения$(), поместив их в $(l:elemental/essence_vessel)сосуды для эссенции$(). $(br2)Чтобы получить дополнительный урожай, посадите семена стихий на $(l:basics/essence_farmland)пашне из эссенции 1-го уровня$().",
+  "book.mysticalagriculture.entry.infusion_altar.page.3": "Когда вы установите алтарь наполнения, вокруг него появятся подсказки, где разместить пьедесталы. $(br2)$(l:https://blakesmods.com/wiki/mysticalagriculture/guides/creating-seeds)Откройте подробное руководство по использованию алтаря наполнения.$()",
   "crop.mysticalagriculture.amethyst_bronze": "аметистовой бронзы",
   "enchantment.mysticalagriculture.soul_siphoner": "Похититель душ",
   "enchantment.mysticalagriculture.soul_siphoner.desc": "Увеличивает количество душ, собираемых при убийстве мобов, на 10 процентов за уровень.",
