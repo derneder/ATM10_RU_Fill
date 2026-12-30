@@ -53,8 +53,27 @@ class TestCatalog(unittest.TestCase):
         self.assertEqual([x["issue"] for x in c.issues], ["duplicate", "conflict", "invalid_json"])
         self.assertFalse(c.ru)
 
+    def test_book_fallback_keys_from_pack_do_not_inflate_kubejs(self):
+        loc = "assets/test/lang/en_us.json"
+        self.catalog.add("a.jar", loc, b'{"a":"A"}')
+        self.catalog.add("kubejs", loc, b'{"b":"B"}')
+        self.catalog.add("pack", loc, b'{"a":"Edit","book.chapter.title":"C"}')
+        with tempfile.TemporaryDirectory() as t:
+            result = self.catalog.write(Path(t))
+        self.assertEqual(result["kubejs_only_keys"], 1)
+        self.assertEqual(result["pack_only_keys"], 1)
+        self.assertEqual(result["total"], 3)
+
 
 class TestNonLanguageResources(unittest.TestCase):
+    def test_legacy_oracle_translation_paths(self):
+        base = "assets/oracle_index/books/mffs/"
+        for path in ("introduction.mdx", ".content/ingredients/steel_compound.mdx"):
+            self.assertEqual(book(base + ".translated/ru_ru/" + path),
+                             ("oracle_index", "mffs/" + path, "ru_ru"))
+            self.assertIsNone(book(base + ".translated/fr_fr/" + path))
+        self.assertIsNone(book(base + ".translated/broken.md"))
+
     def test_book_paths(self):
         en = book("assets/mod/patchouli_books/book/en_us/entries/first.json")
         ru = book("assets/mod/patchouli_books/book/ru_ru/entries/first.json")
@@ -282,6 +301,24 @@ class TestSourceChanges(unittest.TestCase):
         inline = json.loads((out / "inline_books.json").read_bytes())
         self.assertEqual(inline["assets/herbsandharvest/books/cover.json"]["references"],
                          {"pages[1].summary": "mod.book.subtitle"})
+
+    def test_localized_chapter_does_not_replace_the_original_for_comparisons(self):
+        old, new = self.root / "old", self.root / "new"
+        audit(self.mc, old, pack=self.pack)
+        name = "assets/herbsandharvest/books/cover.json"
+        override = self.pack / name
+        override.parent.mkdir(parents=True)
+        override.write_text('{"pages":[{"summary":"book.cover.summary","elements":'
+                            '[{"type":"text","literal_text":null,"text":"book.cover.body"}]}]}')
+        result = audit(self.mc, new, pack=self.pack, baseline=old)
+        self.assertEqual(result["changes"]["inline_books"]["changed_en"], 0)
+        self.assertEqual(result["inline_books"]["text_fields"], 0)
+        current = json.loads((new / "inline_books.json").read_bytes())[name]
+        self.assertEqual(current["references"]["pages[0].elements[0].text"], "book.cover.body")
+        self.files[name] = self.files[name].replace("Read me", "New instructions")
+        self.jar.write_bytes(make_zip(self.files))
+        changed = audit(self.mc, self.root / "changed", pack=self.pack, baseline=old)
+        self.assertEqual(changed["changes"]["inline_books"]["changed_en"], 1)
 
     def test_old_english_scope_includes_previous_native_translations(self):
         # A mod stopped supplying its own RU value. It was outside the original

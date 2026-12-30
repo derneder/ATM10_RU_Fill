@@ -139,6 +139,7 @@ class Catalog:
         self.en = {}
         self.ru = {}
         self.jar_en = set()
+        self.kubejs_en = set()
         self.sources = {}
         self.issues = []
 
@@ -176,6 +177,8 @@ class Catalog:
                                     "previous": self.sources[locale, ident]})
             if jar and locale == "en_us":
                 self.jar_en.add(ident)
+            if source == "kubejs" and locale == "en_us":
+                self.kubejs_en.add(ident)
             self.sources[locale, ident] = source
             table[ident] = value
 
@@ -203,7 +206,9 @@ class Catalog:
         return {
             "jar_keys": len(self.jar_en), "jar_missing": len(self.jar_en - self.ru.keys()),
             "jarjar_loaded": jarjar_loaded,
-            "kubejs_only_keys": len(self.en) - len(self.jar_en), "total": len(self.en),
+            "kubejs_only_keys": len(self.kubejs_en - self.jar_en),
+            "pack_only_keys": len(self.en.keys() - self.jar_en - self.kubejs_en),
+            "total": len(self.en),
             "missing": len(uncovered), "other_namespace_hits": sum(map(len, other.values())),
             "missing_by_namespace": {ns: len(items) for ns, items in missing.items()},
             "issues": Counter(x["issue"] for x in self.issues),
@@ -227,12 +232,13 @@ def book(name):
     if match:
         ns, locale, path = match.groups()
         return "ie_manual", f"{ns}/{path}", locale
-    match = re.fullmatch(r"assets/oracle_index/books/([^/]+)/translated/([^/]+)/(.+\.mdx?)", name)
+    # Legacy books such as MFFS use .translated, schema 1 uses translated.
+    match = re.fullmatch(r"assets/oracle_index/books/([^/]+)/\.?translated/([^/]+)/(.+\.mdx?)", name)
     if match:
         book_id, locale, path = match.groups()
         return ("oracle_index", f"{book_id}/{path}", "ru_ru") if locale == "ru_ru" else None
     match = re.fullmatch(r"assets/oracle_index/books/([^/]+)/(.+\.mdx?)", name)
-    if match and not match.group(2).startswith("translated/"):
+    if match and not match.group(2).startswith(("translated/", ".translated/")):
         book_id, path = match.groups()
         return "oracle_index", f"{book_id}/{path}", "en_us"
     match = re.fullmatch(r"assets/([^/]+)/lang/bestiary/(en_us|ru_ru)_0/(.+\.txt)", name)
@@ -363,7 +369,8 @@ def inline_fields(value, path=""):
     if isinstance(value, dict):
         for key, child in value.items():
             field = f"{path}.{key}" if path else key
-            if key in {"literal_text", "summary"} and isinstance(child, str) and child.strip():
+            text_key = key == "text" and value.get("type") == "text" and not value.get("literal_text")
+            if (text_key or key in {"literal_text", "summary"}) and isinstance(child, str) and child.strip():
                 yield field, child
             else:
                 yield from inline_fields(child, field)
@@ -422,12 +429,15 @@ def audit(mc, out, pack=PACK, *, baseline=None):
     lang = Catalog()
     books = defaultdict(dict)
     inline = {}
+    inline_sources = {}
 
     def visit(source, name, read):
         if LANG.fullmatch(name):
             lang.add(source, name, read())
         elif name.startswith("assets/herbsandharvest/books/") and name.endswith(".json"):
             inline[name] = inline_book(read())
+            if source != "pack":
+                inline_sources[name] = fingerprint(inline[name])
         elif any(marker in name for marker in BOOK_MARKERS):
             item = book(name)
             if item:
@@ -469,7 +479,7 @@ def audit(mc, out, pack=PACK, *, baseline=None):
             "ru_only": sorted(ru.keys() - en.keys()),
             "same_as_en": sorted(k for k in en.keys() & ru.keys() if en[k] == ru[k]),
         }
-    sources["inline_books"] = {name: fingerprint(item) for name, item in inline.items()}
+    sources["inline_books"] = inline_sources
     result["inline_books"] = {"files": len(inline), "text_fields": sum(len(i["fields"]) for i in inline.values()),
                               "invalid_json": sorted(name for name, item in inline.items() if "error" in item)}
     (out / "inline_books.json").write_text(dump(inline), encoding="utf-8")
