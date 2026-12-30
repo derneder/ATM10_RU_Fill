@@ -1,0 +1,126 @@
+import hashlib
+import io
+import json
+import tempfile
+import unittest
+import zipfile
+from pathlib import Path
+
+import atm10
+
+
+def archive(name="assets/mod/lang/en_us.json", data=b"{}"):
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as z:
+        z.writestr(name, data)
+    return buf.getvalue()
+
+
+class TestFiles(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+
+    def test_extract_keeps_structure(self):
+        with zipfile.ZipFile(io.BytesIO(archive("overrides/kubejs/assets/mod/test.json"))) as z:
+            atm10.extract(z, self.root)
+        self.assertEqual((self.root / "kubejs/assets/mod/test.json").read_bytes(), b"{}")
+
+    def test_unsafe_archive_paths(self):
+        for path in ["../test", "foo/../../test", "/test", r"..\test", "C:/bad"]:
+            with self.subTest(path=path), self.assertRaises(ValueError):
+                with zipfile.ZipFile(io.BytesIO(archive("overrides/" + path))) as z:
+                    atm10.extract(z, self.root)
+
+    def test_bad_file_metadata(self):
+        data = {"projectId": 10, "id": 20, "fileLength": 129, "fileName": "xx.jar"}
+        atm10.check_metadata(data, 10, 20)
+        for override in ({"projectId": 9}, {"id": 21}, {"fileName": "../xx.jar"},
+                         {"fileLength": 0}, {"fileName": "xx.exe"}):
+            with self.subTest(override=override), self.assertRaises(ValueError):
+                atm10.check_metadata(data | override, 10, 20)
+
+    def test_reject_bad_download_without_publishing(self):
+        path = self.root / "bad.jar"
+        raw = archive()
+        with self.assertRaises(ValueError):
+            atm10.save_checked(io.BytesIO(raw), path, len(raw), "0" * 40)
+        self.assertFalse(path.exists())
+        with self.assertRaises(ValueError):
+            atm10.save_checked(io.BytesIO(raw), path, len(raw) + 1)
+        self.assertEqual(list(self.root.iterdir()), [])
+
+    def test_unhashed_zip_checks_crc(self):
+        broken = archive().replace(b"{}", b"xx")
+        with self.assertRaises(ValueError):
+            atm10.save_checked(io.BytesIO(broken), self.root / "bad.zip", len(broken))
+        self.assertEqual(list(self.root.iterdir()), [])
+
+    def test_clean_cache_reusable_and_detect_corrupt(self):
+        path = self.root / "good.jar"
+        raw = archive()
+        sha1 = hashlib.sha1(raw).hexdigest()
+        atm10.save_checked(io.BytesIO(raw), path, len(raw), sha1)
+        self.assertEqual(atm10.verify(path, len(raw), sha1)["sha256"], hashlib.sha256(raw).hexdigest())
+        path.write_bytes(b"*" * len(raw))
+        with self.assertRaises(ValueError):
+            atm10.verify(path, len(raw), sha1)
+
+    def test_select_loader_files_from_modlist(self):
+        mods = {"aa.jar": {"modrinthHash": "1" * 40}, "textures.zip (resourcepack)": {}}
+        self.assertEqual(atm10.destination("aa.jar", mods), ("mods", "1" * 40))
+        self.assertEqual(atm10.destination("textures.zip", mods), ("resourcepacks", None))
+        self.assertEqual(atm10.destination("shader.zip", mods), ("shaderpacks", None))
+        with self.assertRaises(ValueError):
+            atm10.destination("wrong.jar", mods)
+
+    def test_cache_hit_and_integrity(self):
+        raw = archive()
+        path = self.root / "res.zip"
+        path.write_bytes(raw)
+        meta = {"projectId": 10, "id": 20, "fileName": path.name, "fileLength": len(raw)}
+        result = atm10.download(meta, path, None, offline=True)
+        self.assertEqual(result["sha1"], hashlib.sha1(raw).hexdigest())
+        with self.assertRaises(ValueError):
+            atm10.download(meta, path, "f" * 40, offline=True)
+        self.assertEqual(path.read_bytes(), raw)
+
+
+class TestInstance(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        (self.root / "metadata").mkdir()
+        (self.root / "minecraft/mods").mkdir(parents=True)
+        raw = archive()
+        digest = hashlib.sha1(raw).hexdigest()
+        manifest = {"version": "8.8", "name": "All the Mods 10", "minecraft": {"version": "1.21.1"},
+                    "files": [{"projectID": 3, "fileID": 4}], "overrides": "overrides"}
+        mods = {name: {"modrinthHash": digest} for name in ("inside.jar", "separate.jar")}
+        package = self.root / "test.zip"
+        with zipfile.ZipFile(package, "w") as z:
+            z.writestr("manifest.json", json.dumps(manifest))
+            z.writestr("overrides/config/crash_assistant/modlist.json", json.dumps(mods))
+            z.writestr("overrides/mods/inside.jar", raw)
+        mod = self.root / "minecraft/mods/separate.jar"
+        mod.write_bytes(raw)
+        for project, file_id, path in [(atm10.PROJECT, 1, package), (3, 4, mod)]:
+            data = {"projectId": project, "id": file_id, "fileName": path.name, "fileLength": path.stat().st_size}
+            (self.root / f"metadata/{file_id}.json").write_text(json.dumps({"data": data}))
+
+    def test_build_then_offline_verify(self):
+        result = atm10.sync(self.root, "8.8", 1, 1, False)
+        self.assertEqual(len(result["files"]), 2)
+        self.assertEqual(result, atm10.sync(self.root, "8.8", 1, 1, True))
+        (self.root / "minecraft/mods/inside.jar").write_bytes(b"bad")
+        with self.assertRaises(ValueError):
+            atm10.sync(self.root, "8.8", 1, 1, True)
+
+    def test_reject_wrong_version_and_extra_jar(self):
+        with self.assertRaises(ValueError):
+            atm10.sync(self.root, "8.9", 1, 1, False)
+        (self.root / "minecraft/mods/extra.jar").write_bytes(archive())
+        with self.assertRaises(ValueError):
+            atm10.sync(self.root, "8.8", 1, 1, False)
