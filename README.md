@@ -4,6 +4,19 @@
 
 An unofficial Russian translation add-on for **All the Mods 10 (ATM10)**. It fills in missing Russian translations for mods and their in-game content. If a mod already has a good Russian translation, this pack leaves it unchanged.
 
+## ATM10 8.8 · Installation
+
+The full archive includes **one resource pack** with the proofread translations and books. FTB Quests and KubeJS load their files from the instance folders.
+
+1. Close Minecraft. In Prism Launcher, open the instance's Minecraft folder. Back up `resourcepacks`, `config/ftbquests/quests` and `kubejs`. Compare any local edits before replacing files.
+2. Extract **Bukvar-ATM10-8.8-RU.zip** into that folder, merging directories. If you have the complete fifth or sixth wave for 8.8, you can use **Bukvar-ATM10-8.8-RU-Update.zip** instead. Leave the ZIP inside `resourcepacks` intact.
+3. Start the game, select Russian, and enable **Bukvar_ATM10_8.8_RU.zip** above other translations. Disable the older Proofreading and Placeholders packs if present.
+
+For dictionaries and books alone, put **Bukvar_ATM10_8.8_RU.zip** directly in `resourcepacks`. The [quest installation notes](pack/quests_ru/README.txt) explain the split files used in 8.8. The archives have been checked locally. In-game verification is still pending.
+
+<details>
+<summary>ATM10 8.5 · Earlier release and installation instructions</summary>
+
 ## What's Included
 
 - **75,749 translated strings across 355 mods:** item and block names, tooltips, user interfaces, settings, achievements, and book texts.
@@ -41,9 +54,24 @@ If you are a mod author and do not want your mod's translation included in this 
 
 ---
 
+</details>
+
 # Букварь: русификатор ATM10
 
 Дополняет русскую локализацию сборки **All the Mods 10**: переводит то, что в модах осталось на английском. Там, где у мода уже есть хороший русский перевод, пакет его не трогает.
+
+## ATM10 8.8 · Установка
+
+Полный архив содержит **один ресурспак** со всеми правками вычитки и книгами. FTB Quests и KubeJS читают свои файлы из каталогов экземпляра.
+
+1. Закройте игру. В Prism Launcher откройте папку Minecraft экземпляра. Сохраните копии `resourcepacks`, `config/ftbquests/quests` и `kubejs`. Если вы правили эти файлы, сравните версии перед заменой.
+2. Распакуйте **Bukvar-ATM10-8.8-RU.zip** в эту папку с объединением каталогов. Если у вас уже установлена полная пятая или шестая волна для 8.8, можно взять **Bukvar-ATM10-8.8-RU-Update.zip**. Вложенный ZIP в `resourcepacks` оставьте упакованным.
+3. Запустите игру, выберите русский язык и включите **Bukvar_ATM10_8.8_RU.zip** выше остальных переводов. Если были включены старые дополнения Proofreading или Placeholders, отключите их.
+
+Если нужны только словари и книги, положите **Bukvar_ATM10_8.8_RU.zip** в `resourcepacks`. [Инструкция для квестов](pack/quests_ru/README.txt) поясняет, где находятся отдельные главы в 8.8. Установку архивов проверили локально. Проверка в игре ещё предстоит.
+
+<details>
+<summary>ATM10 8.5 · Предыдущая версия и порядок установки</summary>
 
 ## Что внутри
 
@@ -77,5 +105,7 @@ AllTheCompressed, Auroral, Bibliocraft Legacy, Cable Tiers, Camol, Chipped, Chis
 ## Авторские права
 
 Это неофициальный проект, он не связан с командой All the Mods и авторами модов. Права на моды, их названия и исходные тексты принадлежат их авторам. Пакет содержит только переводы, без кода и текстур.
+
+</details>
 
 Если вы автор мода и не хотите, чтобы перевод вашего мода был здесь, напишите мне, и я его уберу.
