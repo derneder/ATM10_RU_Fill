@@ -12,7 +12,7 @@ Social Links: GitHub, https://github.com/derneder/ATM10_RU_Fill
 License: All Rights Reserved
 Версия игры у файла: 1.21.1, тип релиза Beta
 
-Версия описания 8.8-r1. При обновлении сверьте версию сборки, ссылку и число записей с опубликованным файлом.
+Ресурспак для ATM10 8.8. Полный перевод доступен в моде «Букварь» v1.0.0. При обновлении сверьте версию сборки, ссылку и число записей с опубликованным файлом.
 Текст страницы начинается ниже.
 -->
 
@@ -24,7 +24,7 @@ Bukvar adds Russian translations to **All the Mods 10 version 8.8** on Minecraft
 
 Place the CurseForge ZIP in the modpack’s `resourcepacks` folder and leave it zipped. Select Russian in Minecraft. In **Options → Resource Packs**, enable Bukvar above other translations and disable older versions and add-ons.
 
-For quests, loot names and notifications, use the [complete installation on the project page](https://github.com/derneder/ATM10_RU_Fill#readme). It includes this resource pack and all required FTB Quests and KubeJS files in one download. Follow the instructions on that page.
+For the complete translation including quests, use the [Bukvar mod on the project page](https://github.com/derneder/ATM10_RU_Fill#readme). Drop its single JAR into the modpack’s `mods` folder. This resource pack is already included.
 
 ## About the project
 
@@ -42,7 +42,7 @@ Bukvar is an unofficial project independent of the All the Mods team and mod aut
 
 Поместите ZIP с CurseForge в папку `resourcepacks` вашей сборки, оставив его упакованным. Выберите русский язык в игре. В меню **Настройки → Наборы ресурсов** включите Букварь выше других переводов. Отключите старые версии Букваря и его дополнения.
 
-Для перевода квестов, названий добычи и уведомлений скачайте [полный перевод на странице проекта](https://github.com/derneder/ATM10_RU_Fill#readme). В одном архиве уже есть этот ресурспак и все нужные файлы FTB Quests и KubeJS. Инструкция по установке приведена там же.
+Для полного перевода с квестами скачайте [мод «Букварь» на странице проекта](https://github.com/derneder/ATM10_RU_Fill#readme) и положите один JAR в папку `mods` сборки. Этот ресурспак уже входит в мод.
 
 ## О проекте
 
