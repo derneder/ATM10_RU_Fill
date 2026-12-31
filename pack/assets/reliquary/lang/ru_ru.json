@@ -245,5 +245,7 @@
   "waila.reliquary.pedestal.switched_on": "Переключён",
   "reliquary.configuration.huntableEntitiesBlockList": "Сущности, которые нельзя отслеживать",
   "reliquary.configuration.pushableEntitiesBlockList": "Сущности, которые нельзя отталкивать",
-  "reliquary.configuration.pushableProjectilesBlockList": "Снаряды, которые нельзя отталкивать"
+  "reliquary.configuration.pushableProjectilesBlockList": "Снаряды, которые нельзя отталкивать",
+  "item.reliquary.elsewhere_flask.tooltip": "Позволяет выпить все зелья из фляги одновременно.",
+  "item.reliquary.ender_staff.tooltip2": "Удерживайте Shift и прокручивайте колёсико мыши для смены режима:\n[Малая дистанция, Большая дистанция, Призрачный узел или Привязка]"
 }

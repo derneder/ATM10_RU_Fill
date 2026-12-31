@@ -2,5 +2,9 @@
   "message.dimstorage.bind_dimchest": "ПКМ, чтобы привязать сундук измерений",
   "message.dimstorage.for_details": "для подробностей",
   "message.dimstorage.hold": "Удерживайте",
-  "message.dimstorage.press": "Нажмите"
+  "message.dimstorage.press": "Нажмите",
+  "gui.dimstorage.amount": "Объём: %s мБ",
+  "gui.dimstorage.liquid": "Жидкость: %s",
+  "gui.dimstorage.luminosity": "Светимость: %s",
+  "gui.dimstorage.temperature": "Температура: %s °C"
 }

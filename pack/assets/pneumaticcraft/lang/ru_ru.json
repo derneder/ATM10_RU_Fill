@@ -288,5 +288,12 @@
   "pneumaticcraft.gui.progWidget.area.type.axis.x": "X",
   "pneumaticcraft.gui.progWidget.area.type.axis.y": "Y",
   "pneumaticcraft.gui.progWidget.area.type.axis.z": "Z",
-  "pneumaticcraft.gui.tubeModule.celsius": "°C"
+  "pneumaticcraft.gui.tubeModule.celsius": "°C",
+  "pneumaticcraft.death.drone": "Ваш дрон уничтожен в измерении %s [X: %s, Y: %s, Z: %s]",
+  "pneumaticcraft.death.drone.named": "Ваш дрон «%s» уничтожен в измерении %s [X: %s, Y: %s, Z: %s]",
+  "pneumaticcraft.gui.redstoneModule.operation_counter.tooltip": "По переднему фронту сигнала на канале %s выходной сигнал увеличивается на 1. Если его сила превышает MIN(%d, 15), она сбрасывается до 0.",
+  "pneumaticcraft.gui.remote.tooltip.boundToSecurityStation": "Привязан к станции безопасности по координатам %s",
+  "pneumaticcraft.gui.tab.minigun.slotInfo": "Обычно миниган берёт боеприпасы из первого по порядку слота, в котором они есть.\n\nНаведите курсор на слот и нажмите §a%s§f, чтобы закрепить или открепить его. Если слот закреплён, миниган берёт боеприпасы только из него.\n\nЭто удобно, если у вас есть боеприпасы разных типов.",
+  "pneumaticcraft.gui.tab.problems.security_station.rebooting": "§fПерезагрузка станции\nСтанция безопасности не обеспечивает защиту до завершения перезагрузки. Осталось: %s.",
+  "pneumaticcraft.message.camo.notEnoughBlocks": "Не хватает блоков: %s!"
 }

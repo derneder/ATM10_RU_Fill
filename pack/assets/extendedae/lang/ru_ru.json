@@ -10,5 +10,7 @@
   "gui.extendedae.vacuum_interface.render_enable": "Показать рабочую область",
   "gui.extendedae.vacuum_interface.set_work_area": "Настройка области",
   "gui.extendedae.vacuum_interface.size_config": "Рабочая область (X Y Z)",
-  "gui.extendedae.vacuum_interface.urgent": "Высокая скорость"
+  "gui.extendedae.vacuum_interface.urgent": "Высокая скорость",
+  "chat.ex_pattern_access_terminal.pos": "Подсвечен поставщик шаблонов. Координаты: %s, измерение: %s, расстояние: %s бл.",
+  "chat.wireless.highlight": "Подсвечен беспроводной соединитель. Координаты: %s, измерение: %s, расстояние: %s бл."
 }

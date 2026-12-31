@@ -1029,5 +1029,8 @@
   "ars_nouveau.right_click_to_remove": "Нажмите ПКМ, чтобы удалить",
   "ars_nouveau.rotating_turret_aims": "Теперь турель нацелена на %s",
   "ars_nouveau.solid_mode": "Сплошной цвет",
-  "ars_nouveau.transparency": "Прозрачность"
+  "ars_nouveau.transparency": "Прозрачность",
+  "ars_nouveau.color_gui.blue_slider": "Синий: %s",
+  "ars_nouveau.color_gui.green_slider": "Зелёный: %s",
+  "ars_nouveau.color_gui.red_slider": "Красный: %s"
 }

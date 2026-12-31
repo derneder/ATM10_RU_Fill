@@ -854,5 +854,9 @@
   "waypoint.icon.set.all.name.tooltip": "Все иконки",
   "waypoint.icon.set.journeymap.name.tooltip": "Оригинальные иконки JourneyMap",
   "waypoint.icon.set.mapdeco.name.tooltip": "Иконки украшений карт Minecraft",
-  "waypoint.icon.set.minecraft.name.tooltip": "Иконки предметов Minecraft"
+  "waypoint.icon.set.minecraft.name.tooltip": "Иконки предметов Minecraft",
+  "jm.common.webserver_only_ready": "Откройте в браузере адрес§b§n http://localhost%1$s §f(внутриигровая карта отключена).",
+  "jm.waypoint.group.edit.id": "Идентификатор: %s",
+  "jm.waypoint.import_rei_errors": "Импортировано меток из Rei’s MiniMap: %1$s. Ошибок: %2$s. Подробности в журнале.",
+  "jm.waypoint.import_vox_errors": "Импортировано меток из VoxelMap: %1$s. Ошибок: %2$s. Подробности в журнале."
 }

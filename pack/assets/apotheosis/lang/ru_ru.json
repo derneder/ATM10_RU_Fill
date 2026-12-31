@@ -66,5 +66,6 @@
   "text.apotheosis.malice_notice_final": "Злоба сплетается с %s и полностью овладевает вашим предметом!",
   "tier_augment.apotheosis.damage_reduction": "+%s%% к сопротивлению: %s",
   "title.apotheosis.stoneforming": "Камнеформинг",
-  "misc.apotheosis.attribute_toggle.state": "[%s]"
+  "misc.apotheosis.attribute_toggle.state": "[%s]",
+  "text.apotheosis.touched_by_malice": "Помеченный Злобой (×%s)"
 }

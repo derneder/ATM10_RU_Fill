@@ -97,5 +97,6 @@
   "tooltip.titanium.facing_handler.simulation": "Процессор гидропонной симуляции",
   "tooltip.industrialforegoing.hydroponic.drop_format": " - %s%s x %s",
   "tooltip.industrialforegoing.sec_short": "с",
-  "tooltip.industrialforegoing.tick_short": "т"
+  "tooltip.industrialforegoing.tick_short": "т",
+  "item.industrialforegoing.laser_lens": "Лазерная линза (%s)"
 }

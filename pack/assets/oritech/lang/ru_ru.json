@@ -147,5 +147,8 @@
   "tooltip.oritech.redstone_enabled.tooltip": "Машина работает в обычном режиме.\nЧтобы отключить её, подайте сигнал редстоуна на модуль управления.",
   "tooltip.oritech.redstone_enabled_direct.tooltip": "Машина работает в обычном режиме.\nЧтобы отключить её, подайте сигнал редстоуна на этот блок или модуль управления.",
   "tooltip.oritech.redstone_input_control": "Позволяет отключить машину сигналом редстоуна, поданным на этот модуль.",
-  "tooltip.oritech.shrinker_action": "Результат получит следующие способности:"
+  "tooltip.oritech.shrinker_action": "Результат получит следующие способности:",
+  "tooltip.oritech.jetpack_fuel": "%f/%f мБ %s",
+  "tooltip.oritech.mode_sided_bottom": ": только вывод\n",
+  "tooltip.oritech.mode_sided_top": ": только ввод\n"
 }

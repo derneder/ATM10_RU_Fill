@@ -581,5 +581,8 @@
   "trait.silentgear.flutter": "Лёгкость пера",
   "trait.silentgear.flutter.desc": "Броня увеличивает высоту, с которой можно упасть без урона",
   "advancements.silentgear.repair_kit.description": "Создайте ремонтный комплект любого вида, чтобы починить сломанное снаряжение",
-  "advancements.silentgear.template_board.description": "Изготовьте шаблонные доски из бревна с помощью ножа или кинжала"
+  "advancements.silentgear.template_board.description": "Изготовьте шаблонные доски из бревна с помощью ножа или кинжала",
+  "item.silentgear.blueprint_book.selected": "Выбрано: ",
+  "item.silentgear.repair_kit.material": "- %s: %s",
+  "part.silentgear.type.main": "Основная деталь"
 }

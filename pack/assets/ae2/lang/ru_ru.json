@@ -1,5 +1,8 @@
 {
   "gui.ae2.Resume": "Продолжить",
   "gui.ae2.Suspend": "Приостановить",
-  "dimension.ae2.spatial_storage": "Пространственное хранилище"
+  "dimension.ae2.spatial_storage": "Пространственное хранилище",
+  "ae2.rei_jei_integration.flowing_fluid_name": "%s (течёт)",
+  "chat.ae2.ChannelModeCurrent": "Текущий режим канала: %s",
+  "theoneprobe.ae2.channels": "Каналов: %1$d"
 }

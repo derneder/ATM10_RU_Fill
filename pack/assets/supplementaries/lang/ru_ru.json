@@ -760,5 +760,7 @@
   "structure.minecraft.village_taiga": "Таёжная деревня",
   "supplementaries.configuration.configs_button_position": "Положение кнопки настроек",
   "supplementaries.configuration.general.configs_button_position": "Положение кнопки настроек",
-  "supplementaries.configuration.rope.broken_by_arrows": "Разрушается стрелами"
+  "supplementaries.configuration.rope.broken_by_arrows": "Разрушается стрелами",
+  "item.supplementaries.bamboo_spikes_tipped.effect": "Бамбуковые шипы с эффектом «%s»",
+  "message.supplementaries.cannon.maneuver": "Нажмите %1$s, чтобы слезть, или %2$s, чтобы выстрелить"
 }

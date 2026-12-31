@@ -583,5 +583,6 @@
   "twilightforest.tips.wrought_iron": "Кованые железные слитки нельзя получить обычным способом — только разбирая сделанные из них блоки.",
   "misc.twilightforest.ore_meter_ratio": "(%s%%)",
   "misc.twilightforest.ore_meter_separator": "-",
-  "travellers_gear.info_indent": "  ⤷ "
+  "travellers_gear.info_indent": "  ⤷ ",
+  "advancement.twilightforest.naga_armors.desc": "Создайте %s и %s"
 }

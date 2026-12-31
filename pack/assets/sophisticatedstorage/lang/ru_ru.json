@@ -157,5 +157,7 @@
   "sophisticatedstorage.configuration.woodTank": "Деревянный бак",
   "gui.sophisticatedstorage.status.tier_upgrade_access_denied": "Нельзя улучшить хранилище, которое вы не можете открыть",
   "gui.sophisticatedstorage.status.tier_upgrade_open_storage": "Закройте хранилище, прежде чем повышать его уровень",
-  "gui.sophisticatedstorage.status.tier_upgrade_packed_storage": "Распакуйте хранилище, прежде чем повышать его уровень"
+  "gui.sophisticatedstorage.status.tier_upgrade_packed_storage": "Распакуйте хранилище, прежде чем повышать его уровень",
+  "block.sophisticatedstorage.storage_connector": "%1$s%2$sСоединитель хранилища",
+  "item.sophisticatedstorage.storage_connector": "%1$s%2$sСоединитель хранилища"
 }

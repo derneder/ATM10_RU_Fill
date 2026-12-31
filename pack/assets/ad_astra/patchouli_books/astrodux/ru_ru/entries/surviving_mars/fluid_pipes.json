@@ -1,0 +1,29 @@
+{
+  "name": "Жидкостные трубы",
+  "icon": "ad_astra:ostrum_fluid_pipe",
+  "sortnum": 4,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Жидкостные трубы",
+      "item": "ad_astra:ostrum_fluid_pipe",
+      "text": "По трубам передаются жидкости, как по кабелям — энергия. Сделайте трубы и ключ. Щёлкайте ключом по трубе правой кнопкой мыши, чтобы по очереди переключать режимы. Доступны четыре варианта — без режима, обычный режим, приём и извлечение."
+    },
+    {
+      "type": "patchouli:crafting",
+      "text": "В режиме приёма труба забирает жидкость из сети, а в режиме извлечения закачивает её в сеть.",
+      "recipe": "ad_astra:desh_fluid_pipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:ostrum_fluid_pipe",
+      "recipe2": "ad_astra:wrench"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:fluid_pipe_duct",
+      "text": "У труб, как и у кабелей, есть свой коннектор. Он позволяет провести трубу через стену в любую сторону, сохранив герметичность помещения."
+    }
+  ]
+}

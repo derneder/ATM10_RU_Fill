@@ -166,5 +166,9 @@
   "potion.potency.7": "VII",
   "potion.potency.8": "XIII",
   "potion.potency.9": "IX",
-  "death.attack.blood_magic.else": "%1$s пал жертвой магии крови"
+  "death.attack.blood_magic.else": "%1$s пал жертвой магии крови",
+  "death.attack.blood_magic": "%1$s погиб от магии крови %2$s",
+  "death.attack.irons_spellbooks.divine_smite": "%1$s пал от небесной кары %2$s",
+  "death.attack.irons_spellbooks.sonic_boom": "%1$s погиб от звукового удара %2$s",
+  "death.attack.irons_spellbooks.thunder_step": "%1$s погиб от удара током на пути %2$s"
 }

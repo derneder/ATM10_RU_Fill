@@ -258,5 +258,8 @@
   "tech_level.draconicevolution.chaotic": "Хаотический",
   "tech_level.draconicevolution.draconic": "Драконий",
   "tech_level.draconicevolution.draconium": "Дракониевый",
-  "tech_level.draconicevolution.wyvern": "Виверны"
+  "tech_level.draconicevolution.wyvern": "Виверны",
+  "gui.draconicevolution.energy_net.io_output_false": "приём энергии из блока",
+  "gui.draconicevolution.energy_net.io_output_true": "передача энергии в блок",
+  "gui.draconicevolution.fusion_craft.ne_tier_injectors": "Недостаточно инжекторов уровня «%s»."
 }

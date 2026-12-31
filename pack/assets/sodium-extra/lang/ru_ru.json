@@ -236,5 +236,8 @@
   "sodium-extra.overlay.coordinates_unavailable": "Координаты недоступны (включён reducedDebugInfo).",
   "sodium-extra.suggestRSO.header": "Совет: установите Reese’s Sodium Options",
   "sodium-extra.suggestRSO.message": "Настоятельно рекомендуем установить Reese’s Sodium Options вместе с Sodium Extra. С ростом числа функций в экране настроек графики Sodium без него бывает трудно ориентироваться.",
-  "sodium-extra.units.blocks": "%s бл."
+  "sodium-extra.units.blocks": "%s бл.",
+  "sodium-extra.option.fog_type.render_distance_end": "%s — дальняя граница тумана",
+  "sodium-extra.option.fog_type.render_distance_start": "%s — ближняя граница тумана",
+  "sodium-extra.option.fog_type.sky_end": "%s — граница тумана на небе"
 }

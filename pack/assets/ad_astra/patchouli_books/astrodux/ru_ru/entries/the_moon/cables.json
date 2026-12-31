@@ -1,0 +1,32 @@
+{
+  "name": "Кабели",
+  "icon": "ad_astra:desh_cable",
+  "sortnum": 6,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Кабели",
+      "item": "ad_astra:desh_cable",
+      "text": "Кабели передают энергию на большие расстояния. Есть два вида кабелей — из стали и из деша. Вторые передают энергию быстрее. С помощью ключа можно протянуть кабель в нужную сторону или отсоединить его от узла сети."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:steel_cable",
+      "recipe2": "ad_astra:desh_cable"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:wrench"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Кабельные коннекторы",
+      "text": "Обычные кабели занимают не весь блок. Если провести такой кабель сквозь стену, помещение потеряет герметичность, а распылитель кислорода и генератор гравитации перестанут работать. Кабельный коннектор передаёт энергию так же, как кабель, но занимает весь блок и предотвращает утечки."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:cable_duct"
+    }
+  ]
+}

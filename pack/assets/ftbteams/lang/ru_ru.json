@@ -20,5 +20,6 @@
   "ftbteams.message.team_stages_header": "Командные этапы этой команды (%s):",
   "ftbteams.out_of_lives": "У вашей группы закончились жизни! Нельзя приглашать новых участников!",
   "ftbteams.party_full": "Нельзя добавить новых игроков: ваша группа заполнена! Макс. размер: %s",
-  "ftbteams.team_already_exists": "Команда %s уже существует!"
+  "ftbteams.team_already_exists": "Команда %s уже существует!",
+  "ftbteams.party_api_only": "В этой сборке нельзя создавать команды напрямую!\n%s"
 }

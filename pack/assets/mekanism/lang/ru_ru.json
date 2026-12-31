@@ -1642,5 +1642,6 @@
   "tag.item.c.storage_blocks.raw_uranium": "Блоки хранения рудного урана",
   "tag.item.c.storage_blocks.steel": "Блоки хранения стали",
   "tag.item.c.storage_blocks.tin": "Блоки хранения олова",
-  "tag.item.c.storage_blocks.uranium": "Блоки хранения урана"
+  "tag.item.c.storage_blocks.uranium": "Блоки хранения урана",
+  "multiblock.mekanism.invalid_inner": "Внутри конструкции по координатам %1$s обнаружен недопустимый блок (%2$s)."
 }

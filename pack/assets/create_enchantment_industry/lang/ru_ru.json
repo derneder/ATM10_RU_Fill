@@ -322,5 +322,6 @@
   "tooltip.create_enchantment_industry.affix_template.level_capacity": "Максимальный уровень: %1$s",
   "tooltip.create_enchantment_industry.affix_template.rarity": "Редкость: %1$s",
   "tooltip.create_enchantment_industry.affix_template.transcendent": "Запредельный",
-  "tooltip.create_enchantment_industry.affix_template.unbound": "Несвязанные данные усиления"
+  "tooltip.create_enchantment_industry.affix_template.unbound": "Несвязанные данные усиления",
+  "create_enchantment_industry.gui.goggles.printing.copy": "Копирование:"
 }
