@@ -261,5 +261,20 @@
   "tech_level.draconicevolution.wyvern": "Виверны",
   "gui.draconicevolution.energy_net.io_output_false": "приём энергии из блока",
   "gui.draconicevolution.energy_net.io_output_true": "передача энергии в блок",
-  "gui.draconicevolution.fusion_craft.ne_tier_injectors": "Недостаточно инжекторов уровня «%s»."
+  "gui.draconicevolution.fusion_craft.ne_tier_injectors": "Недостаточно инжекторов уровня «%s».",
+  "gui.draconicevolution.boolean_property.disabled": "Выключено",
+  "gui.draconicevolution.energy_net.link_broken": "Соединение разорвано!",
+  "gui.draconicevolution.grinder.aoe.info": "Изменяет область действия молотилки.\n(В этой области она убивает мобов.)",
+  "gui.draconicevolution.item_config.add_to_group.info": "Добавить в группу",
+  "gui.draconicevolution.item_config.drop_create_group.info": "Перетащите сюда, чтобы создать группу",
+  "gui.draconicevolution.item_config.drop_to_delete.info": "Перетащите сюда, чтобы удалить.",
+  "gui.draconicevolution.item_config.global.info": "Переключить глобальный режим\nВ глобальном режиме параметр применяется ко всему снаряжению одного типа.\nОтображаемое значение может отличаться от фактического значения на предмете.",
+  "gui.draconicevolution.item_config.no_configurable_items": "В вашем инвентаре отсутствуют предметы, которые можно настроить!",
+  "gui.draconicevolution.reactor.core_volume.info": "Показывает общий объём вещества в реакторе в кубических метрах (драконий + хаос). Значение меняется только при добавлении или извлечении топлива.",
+  "gui.draconicevolution.transfuser.balanced_charge": "Сбалансированный приоритет приёма энергии\nВходящая энергия равномерно распределяется между всеми 4 слотами,\nпри этом скорость подачи в каждый слот ограничена 1/4 общей входной скорости.",
+  "gui.draconicevolution.transfuser.mode_buffer": "Буфер\n - Поглощает энергию из внешних источников\n - Поглощает энергию из слотов разрядки\n - Передаёт энергию внешним потребителям\n - Передаёт энергию в слоты зарядки",
+  "gui.draconicevolution.transfuser.mode_discharge": "Разрядка\n - Передаёт энергию внешним потребителям\n - Передаёт энергию в буферные слоты\n - Можно извлечь после полной разрядки",
+  "item_prop.draconicevolution.aoe_safe.info": "При включённой настройке инструмент не сломает ни одного блока, если обнаружит в области действия блок-сущность. Это поможет случайно не снести половину базы одним щелчком.",
+  "item_prop.draconicevolution.shield_mod.always_visible.info": "Косметическая настройка. Если она выключена, щит виден только при поглощении урона.",
+  "module.draconicevolution.proj_penetration.info": "Увеличивает вероятность того, что снаряд пройдет сквозь цель и может поразить дополнительные цели."
 }

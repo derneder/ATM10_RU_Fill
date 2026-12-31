@@ -64,7 +64,7 @@
   "item.expandedae.greater_accel_card.tooltip.1": "Ещё большее ускорение",
   "item.expandedae.greater_accel_card.tooltip.2": "Примечание: очень энергоёмко!",
   "item.expandedae.pattern_refiller_card": "Карта пополнения шаблонов",
-  "item.expandedae.pattern_refiller_card.tooltip.1": "Автоматически пополняет пустые шаблоны",
+  "item.expandedae.pattern_refiller_card.tooltip.1": "Автоматически пополняет запас пустых шаблонов",
   "item.expandedae.upgrade.tooltip": "Улучшить: %s",
   "item.expandedae.wireless_exp_encoding_terminal": "Беспроводной расширенный терминал кодирования шаблонов",
   "itemGroup.eae": "Expanded AE",

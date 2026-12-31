@@ -17,5 +17,12 @@
   "subtitle.apothic_enchanting.music_disc.arcana": "Firel — Arcana",
   "subtitle.apothic_enchanting.music_disc.eterna": "Firel — Eterna",
   "subtitle.apothic_enchanting.music_disc.quanta": "Firel — Quanta",
-  "text.apothic_enchanting.star_prefix": "🌟 "
+  "text.apothic_enchanting.star_prefix": "🌟 ",
+  "enchantment.apothic_enchanting.chromatic.desc": "Состриженная шерсть меняет цвет на случайный.",
+  "enchantment.apothic_enchanting.magic_protection.desc": "Снижается магический урон, который пользователь наносит и получает.",
+  "enchantment.apothic_enchanting.scavenger.desc": "При убийстве моба его таблица добычи может сработать дважды.",
+  "enchantment.apothic_enchanting.spearfishing.desc": "При убийстве брошенным трезубцем можно поймать рыбу.",
+  "info.apothic_enchanting.enchanting": "Столы зачарования теперь позволяют зачаровывать выше 30-го уровня. Некоторые зачарования появляются только выше 30-го уровня.",
+  "info.apothic_enchanting.filtering_shelf": "Вставляйте зачарованные книги, чтобы исключить их зачарования из предложений стола.",
+  "info.apothic_enchanting.filtering_shelf2": "Получает Этерну и Аркану в зависимости от количества вставленных книг."
 }

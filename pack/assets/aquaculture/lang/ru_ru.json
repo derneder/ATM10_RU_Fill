@@ -11,5 +11,13 @@
   "tag.item.c.ingots.neptunium": "Нептуниевые слитки",
   "tag.item.c.nuggets.neptunium": "Нептуниевые самородки",
   "tag.item.c.storage_blocks.neptunium": "Блоки хранения нептуния",
-  "tag.item.c.tools.knife": "Ножи"
+  "tag.item.c.tools.knife": "Ножи",
+  "aquaculture.double_hook.tooltip.desc": "Даёт шанс поймать сразу две вещи",
+  "aquaculture.double_obsidian_hook.tooltip.desc": "Даёт шанс поймать сразу две вещи",
+  "aquaculture.message13": "Увеличьте свою удочку всего за 19,95 золота! Гарантируем!",
+  "aquaculture.message21": "Дорогой Shadowclaimer, добавь унобтаниевые гипералмазы, из которых можно сделать нерушимую броню и нерушимые инструменты для мгновенной добычи. С уважением, Все.",
+  "aquaculture.message26": "Я перемалываю алмазную броню каждое утро и ем её на завтрак. - mDiyo",
+  "aquaculture.message27": "-Сообщение волшебным образом исчезает из вашей руки.-",
+  "aquaculture.neptunium_hoe.tooltip.title": "Дар Нептуна",
+  "item.aquaculture.tin_can": "Жестяная банка"
 }

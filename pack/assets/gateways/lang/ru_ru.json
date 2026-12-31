@@ -7,5 +7,9 @@
   "subtitle.gateways.gate_end": "Врата закрываются",
   "subtitle.gateways.gate_start": "Врата открываются",
   "subtitle.gateways.gate_warp": "Врата порождают объект",
-  "text.gateways.errored_gate_pearl": "Неизвестные врата: %s"
+  "text.gateways.errored_gate_pearl": "Неизвестные врата: %s",
+  "appmode.gateways.after_every_n_waves": "Применяется каждые %s волн. Макс. %s применений.",
+  "appmode.gateways.only_on_every_n_waves": "Применяется только на каждой %s-й волне.",
+  "error.gateways.too_far": "Врата схлопнулись: существо из волны убежало слишком далеко",
+  "info.gateways.gate_pearl.2": "Открытые Врата разрушатся во вспышке молнии, если им не удастся призвать моба, если какой-либо моб текущей волны уйдёт слишком далеко или если истечёт время волны.\n\nНаграды выходят из Врат по мере их получения."
 }

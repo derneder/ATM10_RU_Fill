@@ -24,5 +24,12 @@
   "program.sfm.warnings.no_viable_input_slots": "Ни один слот не поддерживает извлечение: оператор \"%s\" в %s",
   "program.sfm.warnings.no_viable_output_slots": "Ни один слот не поддерживает вставку: оператор \"%s\" в %s",
   "sfm.command.bust_cable_network_cache.success": "Кэш кабельной сети успешно сброшен.",
-  "sfm.command.bust_water_network_cache.success": "Кэш водной сети успешно сброшен."
+  "sfm.command.bust_water_network_cache.success": "Кэш водной сети успешно сброшен.",
+  "gui.sfm.logs.no_content": "Привет, мир!\nУровень журналирования можно изменить кнопками вверху окна.\nУровни Trace, Debug и Info отключатся после одного запуска программы.\nЗапись в журнал может замедлить выполнение команд.\nНажмите кнопку копирования, чтобы просмотреть журнал в другом редакторе.",
+  "key.sfm.item_inspector.activation_key": "(WIP) Скопировать предмет под курсором в буфер обмена",
+  "log.sfm.capability_cache.hit": "Попадание в кэш возможностей для %s %s направление=%s",
+  "log.sfm.capability_cache.hit_invalid": "Попадание в кэш возможностей для %s %s направление=%s: возможности нет",
+  "log.sfm.capability_cache.miss": "Промах кэша возможностей для %s %s направление=%s",
+  "program.sfm.warnings.adjacent_but_disconnected_label": "Метка «%s» назначена блоку по координатам %s. Блок подключён кабелями, но не распознан как допустимый инвентарь.",
+  "program.sfm.warnings.disconnected_label": "Метка «%s» назначена в мире на %s, но её блок не подключён кабелями."
 }

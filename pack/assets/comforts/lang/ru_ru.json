@@ -1,0 +1,5 @@
+{
+  "comforts.skipping_day": "День пропускается",
+  "gui.comforts.config.sleepingBagBreakChanceLuckMultiplier.description": "Удача игрока умножается на это значение, а результат прибавляется к шансу поломки спального мешка.",
+  "item.comforts.sleeping_bag.auto_use.tooltip.0": "Автоматически пытается уложить вас спать."
+}

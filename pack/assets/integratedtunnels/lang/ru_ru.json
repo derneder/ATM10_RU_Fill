@@ -64,5 +64,10 @@
   "info_book.integratedtunnels.world.item.text1": "&lМировые импортеры предметов&r и &lМировые экспортеры предметов&r позволяют выкладывать предметы в мир, подбирать их и взаимодействовать с сущностями, у которых есть инвентарь, например с выброшенными шалкеровыми ящиками и ослами. Различные свойства аспектов позволяют настраивать выдачу, скорость броска, задержку подбора, наклон и поворот.",
   "parttype.integratedtunnels.interface_filter_energy.info": "Подключает держатель энергии к сети и фильтрует его",
   "parttype.integratedtunnels.interface_filter_fluid.info": "Подключает резервуар жидкости к сети и фильтрует его",
-  "parttype.integratedtunnels.interface_filter_item.info": "Подключает инвентарь предметов к сети и фильтрует его"
+  "parttype.integratedtunnels.interface_filter_item.info": "Подключает инвентарь предметов к сети и фильтрует его",
+  "aspect.integratedtunnels.write.long.world.entity.energy.import.info": "Каждый тик импортировать указанное количество энергии от сущностей, на которые направлен компонент.",
+  "aspect.integratedtunnels.write.nbt.world.entity.item.export.info": "Экспортировать все предметы, соответствующие указанному тегу NBT, в сущности, на которые направлен компонент.",
+  "aspect.integratedtunnels.write.nbt.world.entity.item.import.info": "Импортировать все предметы, соответствующие указанному тегу NBT, из сущностей, на которые направлен компонент.",
+  "aspect.integratedtunnels.write.operator.world.entity.item.export.info": "Экспортировать все предметы, соответствующие заданному предикату, в сущности, на которые направлен компонент.",
+  "aspect.integratedtunnels.write.operator.world.entity.item.import.info": "Импортировать все предметы, соответствующие заданному предикату, из сущностей, на которые направлен компонент."
 }

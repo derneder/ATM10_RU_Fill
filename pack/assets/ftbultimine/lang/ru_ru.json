@@ -18,5 +18,9 @@
   "ftbultimine.server_settings.costs_limits.require_valid_tool_for_block": "Требовать подходящий инструмент для Ultimine",
   "ftbultimine.server_settings.costs_limits.require_valid_tool_for_block.tooltip": "Если true, экипированный инструмент должен подходить для добываемого блока,\nт. е. позволять получить с него добычу\nСм. также «Активировать Ultimine только с инструментами»",
   "ftbultimine.server_settings.features.single_crop_harvesting": "Сбор урожая с одного растения",
-  "ftbultimine.server_settings.features.single_crop_harvesting.tooltip": "Если true, ПКМ по растению без зажатой клавиши Ultimine собирает с него урожай"
+  "ftbultimine.server_settings.features.single_crop_harvesting.tooltip": "Если true, ПКМ по растению без зажатой клавиши Ultimine собирает с него урожай",
+  "ftbultimine.change_shape": "Удерживая Shift, прокрутите колесо мыши или нажмите ↑ или ↓, чтобы изменить форму",
+  "ftbultimine.server_settings.features.right_click_crystals.tooltip": "Требуется мод FTB Ez Crystals (только NeoForge)\nПозволяет собирать аметист из Minecraft и кристаллы из других модов",
+  "ftbultimine.server_settings.misc.merge_tags.tooltip": "В режиме добычи без заданной формы Ultimine может добывать блоки с одним из этих тегов, если у них есть общий тег с первым добываемым блоком.",
+  "ftbultimine.server_settings.misc.merge_tags_shaped.tooltip": "В режимах добычи с заданной формой Ultimine может добывать блоки с одним из этих тегов, если у них есть общий тег с первым добываемым блоком.\nЗначение по умолчанию «*» разрешает добывать любые блоки."
 }

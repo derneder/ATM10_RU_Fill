@@ -59,5 +59,11 @@
   "item.integratedterminals.terminal_storage_portable.ender_upgraded": "Эндер-улучшен",
   "gui.integratedterminals.terminal_crafting_job.craftingplan.duration.unknown": "?",
   "gui.integratedterminals.terminal_crafting_job.craftingplan.progress.short": "%s%%",
-  "gui.integratedterminals.terminal_storage.tooltip.channel_quantity": "  %s: %s"
+  "gui.integratedterminals.terminal_storage.tooltip.channel_quantity": "  %s: %s",
+  "gui.integratedterminals.craftingplan.status.invalid_inputs": "Входные ресурсы отклонены",
+  "gui.integratedterminals.craftingplan.status.invalid_inputs.desc": "Целевое устройство не приняло ингредиенты. Попытка повторится позже.",
+  "gui.integratedterminals.terminal_storage.crafting.filter": "Фильтр и порядок сортировки ингредиентов",
+  "gui.integratedterminals.terminal_storage.crafting.filter.info": "Фильтровать и сортировать по ингредиентам в хранилище или доступным для крафта",
+  "gui.integratedterminals.terminal_storage.crafting.filter.type.all": "§oОба: создаваемые в конце списка",
+  "info_book.integratedterminals.storage_terminal.introduction.text2": "Далее рассказывается, как изготовить терминал и пользоваться его основными и расширенными возможностями."
 }

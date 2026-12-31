@@ -1,0 +1,14 @@
+{
+  "relics.description.charm_of_sinking.ability.sinking.rank_modifier.immortality": "Если носитель реликвии неподвижно стоит на дне под водой более %3$s секунд, он получает эффект бессмертия, который сохраняется до первого движения.",
+  "relics.description.cowboy_hat.ability.riding.description": "Пока носитель едет верхом на ездовом животном, характеристики животного увеличиваются на %1$s%%.",
+  "relics.description.night_vision_goggles.ability.vision.rank_modifier.ambush": "В темноте увеличивает наносимый носителем реликвии урон на величину до %3$s%%. Бонус усиливается с уровнем тьмы вокруг: при слабом освещении он небольшой, а в полной темноте достигает максимума.",
+  "relics.description.onion_ring.ability.hunger_mining.description": "Увеличивает скорость добычи блоков на %1$s%% за каждую единицу насыщенности носителя реликвии.",
+  "relics.description.onion_ring.ability.hunger_mining.rank_modifier.perfect_focus": "При максимальной насыщенности блоки разрушаются мгновенно.",
+  "relics.description.onion_ring.ability.hunger_mining.rank_modifier.sustenance": "Разрушение блоков с вероятностью %4$s%% восполняет 1 единицу сытости.",
+  "relics.description.panic_necklace.ability.panic.rank_modifier.frenzy": "Увеличивает скорость атаки на %6$s%% за каждого моба, считающего носителя реликвии своей целью.",
+  "relics.description.rooted_boots.ability.devouring.description": "Поглощает дёрн под ногами носителя реликвии, превращая его в землю и восполняя %1$s единиц сытости и %2$s единиц насыщенности. После срабатывания способность уходит на перезарядку на %3$s секунд.",
+  "relics.description.running_shoes.ability.runner.description": "Во время непрерывного бега постепенно увеличивает скорость передвижения носителя реликвии, доводя бонус до %1$s%%. После прекращения бега накопленный разгон постепенно рассеивается.",
+  "relics.description.running_shoes.ability.runner.rank_modifier.step_up": "Высота, на которую можно подняться без прыжка, растёт по мере разгона и достигает %2$s блоков на предельной скорости.",
+  "relics.description.scarf_of_invisibility.ability.invisibility.description": "Если носитель реликвии стоит неподвижно более %1$s секунд, он получает эффект исчезновения. Способность прерывается любым взаимодействием с миром, и повторно активировать её можно не раньше, чем через %2$s секунд при условии, что рядом нет существ, считающих игрока своей целью.",
+  "relics.description.umbrella.ability.glider.rank_modifier.bounce": "Нажатие ЛКМ во время падения с зонтом в руках толкает носителя реликвии в направлении, противоположном направлению взгляда, с силой %2$s и расходует 1 из %1$s зарядов. Заряды восстанавливаются, как только носитель реликвии касается земли."
+}

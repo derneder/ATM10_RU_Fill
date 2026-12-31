@@ -3,7 +3,7 @@
   "guideme.configuration.debug.tooltip": "Расширенные настройки отладки для разработки руководств",
   "guideme.configuration.showDebugGuiOverlays": "Отладочные оверлеи интерфейса",
   "guideme.guidebook.Blasting": "Обжиг",
-  "guideme.guidebook.ShapelessCrafting": "Крафт (бесформенный)",
+  "guideme.guidebook.ShapelessCrafting": "Крафт (произвольное расположение)",
   "guideme.guidebook.Smelting": "Плавка",
   "guideme.configuration.title": "Настройки GuideME",
   "guideme.guidebook.HistoryGoForward": "На страницу вперёд",

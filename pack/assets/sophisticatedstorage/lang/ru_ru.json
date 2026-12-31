@@ -159,5 +159,11 @@
   "gui.sophisticatedstorage.status.tier_upgrade_open_storage": "Закройте хранилище, прежде чем повышать его уровень",
   "gui.sophisticatedstorage.status.tier_upgrade_packed_storage": "Распакуйте хранилище, прежде чем повышать его уровень",
   "block.sophisticatedstorage.storage_connector": "%1$s%2$sСоединитель хранилища",
-  "item.sophisticatedstorage.storage_connector": "%1$s%2$sСоединитель хранилища"
+  "item.sophisticatedstorage.storage_connector": "%1$s%2$sСоединитель хранилища",
+  "block.sophisticatedstorage.controller.tooltip": "Позволяет класть предметы в систему подключённых хранилищ, а также подавать и извлекать их по трубам.",
+  "item.sophisticatedstorage.advanced_hopper_upgrade.tooltip": "Перемещает предметы между хранилищем и соседними блоками\nРаботает быстрее и позволяет настраивать ввод и вывод с любой стороны",
+  "item.sophisticatedstorage.hopper_upgrade.tooltip": "Принимает предметы из блока сверху и/или отдаёт их блоку снизу",
+  "item.sophisticatedstorage.stack_upgrade_omega_tier.tooltip": "Умножает число стопок в каждом слоте на максимально возможный множитель (×33 554 431)",
+  "item.sophisticatedstorage.stack_upgrade_tier_1": "Улучшение «Переполнение I»",
+  "item.sophisticatedstorage.stack_upgrade_tier_1_plus": "Улучшение «Переполнение I+»"
 }

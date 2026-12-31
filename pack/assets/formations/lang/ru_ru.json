@@ -3,7 +3,7 @@
   "formations.command.dev_mode.query": "Режим разработки Formations: %s",
   "formations.command.dev_mode.set": "Режим разработки Formations установлен: %s",
   "formations.command.dev_mode.true": "Включено",
-  "formations.command.export.fail": "Не удалось экспортировать шаблонов: %1$s. Ошибки смотрите в консоли!",
+  "formations.command.export.fail": "Число шаблонов, которые не удалось экспортировать: %1$s. Подробности об ошибках см. в консоли!",
   "formations.command.export.no_templates": "В этом мире нет шаблонов!",
   "formations.command.export.success": "Экспортировано шаблонов: %s",
   "formations.command.export.success_fail": "Экспортировано шаблонов: %1$s, не удалось экспортировать: %2$s. Ошибки смотрите в консоли!",

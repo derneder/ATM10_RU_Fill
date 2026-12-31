@@ -12,5 +12,6 @@
   "gui.ae2netanalyser.tick_analyser.range3": "100-500 мкс/тик",
   "gui.ae2netanalyser.tick_analyser.range4": ">500 мкс/тик",
   "gui.ae2netanalyser.tick_analyser.set_duration": "Длительность профилирования (с)",
-  "item.ae2netanalyser.tick_analyser": "МЭ профилировщик тиков"
+  "item.ae2netanalyser.tick_analyser": "МЭ профилировщик тиков",
+  "gui.ae2netanalyser.network_analyser.mode.NONUM": "Без числовых меток"
 }

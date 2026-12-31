@@ -2,5 +2,12 @@
   "keybind.ironjetpacks.ascend": "Подъём",
   "keybind.ironjetpacks.hud": "Переключить HUD",
   "tooltip.ironjetpacks.hud": "HUD",
-  "tooltip.ironjetpacks.toggle_hud": "HUD: %s"
+  "tooltip.ironjetpacks.toggle_hud": "HUD: %s",
+  "keybind.ironjetpacks.engine": "Включить или выключить двигатель",
+  "keybind.ironjetpacks.hover": "Включить или выключить режим зависания",
+  "tooltip.ironjetpacks.hover_ascend_speed": "Скорость подъёма в режиме зависания: %s",
+  "tooltip.ironjetpacks.hover_descend_speed": "Скорость снижения в режиме зависания: %s",
+  "tooltip.ironjetpacks.sprint_fuel_modifier": "Модификатор расхода топлива при спринте: %s",
+  "tooltip.ironjetpacks.sprint_modifier": "Модификатор спринта: %s",
+  "tooltip.ironjetpacks.sprint_vertical_modifier": "Множитель вертикальной скорости при спринте: %s"
 }

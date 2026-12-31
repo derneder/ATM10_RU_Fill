@@ -1,0 +1,5 @@
+{
+  "cos.command.clearcosarmor.success.multiple": "Из инвентарей косметической брони удалено %s шт. у %s игроков",
+  "cos.command.clearcosarmor.success.single": "Удалено %s шт. из инвентаря косметической брони игрока %s",
+  "cos.key.opencosarmorinventory": "Открыть инвентарь косметической брони"
+}

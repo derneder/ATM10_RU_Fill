@@ -222,5 +222,8 @@
   "tag.item.c.buckets.dye.dyenamics_spring_green": "Вёдра весенне-зелёного красителя",
   "tag.item.c.buckets.dye.dyenamics_ultramarine": "Вёдра ультрамаринового красителя",
   "tag.item.c.buckets.dye.dyenamics_wine": "Вёдра винного красителя",
-  "tag.item.create_dragons_plus.not_applicable_for_coloring": "Не подходит для автоматического рецепта окраски"
+  "tag.item.create_dragons_plus.not_applicable_for_coloring": "Не подходит для автоматического рецепта окраски",
+  "block.create_dragons_plus.fluid_hatch.tooltip.summary": "_Позволяет легко взаимодействовать_ с _резервуаром_ при помощи _ёмкостей для жидкостей_.",
+  "create_dragons_plus.ponder.bulk_coloring.text_2": "Как массовое плавление и массовое копчение, массовая окраска автоматически поддерживает некоторые рецепты с красителями",
+  "tag.block.create_dragons_plus.not_applicable_for_polishing": "Не подходит для рецептов автоматической шлифовки полировальным блоком"
 }

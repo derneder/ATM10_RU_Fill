@@ -164,5 +164,14 @@
   "jei.config.client.quickMenu": "Быстрое меню JEI",
   "jei.tooltip.config.open.full": "Нажмите ещё раз, чтобы открыть экран настроек.",
   "jei.tooltip.config.open.full.direct": "Нажмите, чтобы открыть экран настроек.",
-  "jei.tooltip.config.open.quick": "Нажмите, чтобы открыть меню быстрых настроек JEI."
+  "jei.tooltip.config.open.quick": "Нажмите, чтобы открыть меню быстрых настроек JEI.",
+  "jei.config.client.search.tagSearchMode.description": "Поиск по тегам, объединяющим похожие ингредиенты, например брёвна или слитки (префикс: #).",
+  "key.jei.cheatItemStack": "Выдать полную стопку",
+  "key.jei.cheatItemStack2": "Выдать полную стопку (альтернативная клавиша)",
+  "key.jei.cheatOneItem": "Выдать один предмет",
+  "key.jei.cheatOneItem2": "Выдать один предмет (альтернативная клавиша)",
+  "key.jei.closeRecipeGui": "Закрыть просмотр рецептов",
+  "key.jei.showRecipe2": "Показать рецепт ингредиента под курсором (альтернативная клавиша)",
+  "key.jei.showUses2": "Показать применения ингредиента под курсором (альтернативная клавиша)",
+  "key.jei.toggleHideIngredientsWhenNotSearching": "Вкл/выкл скрытие ингредиентов при пустом поиске"
 }

@@ -1,4 +1,11 @@
 {
   "patchouli.networking.open_book.failed": "Не удалось открыть книгу %s",
-  "patchouli.networking.reload_contents.failed": "Не удалось перезагрузить содержимое %S"
+  "patchouli.networking.reload_contents.failed": "Не удалось перезагрузить содержимое %S",
+  "item.patchouli:test_book_1.landing": "Вступительный текст не такой весёлый, но он всё-таки здесь.",
+  "item.patchouli:test_completion.name": "Тестовая книга с разблокировкой по достижениям",
+  "patchouli.gui.lexicon.editor.info": "Этот редактор записей книг Patchouli предназначен для разработки и перевода. Для обычной игры он не нужен.$(br2)Список управляющих кодов приведён в $(l:https://github.com/Vazkii/Patchouli/wiki/Text-Formatting-101)вики Patchouli$().",
+  "patchouli.gui.lexicon.index.info": "Список всех глав этой книги.$(br2)Чтобы искать по списку или любой другой категории, начните вводить запрос. Появится поле поиска.",
+  "patchouli.gui.lexicon.progress_meter": "Прогресс разблокировки: ",
+  "patchouli.gui.lexicon.progress_tooltip.info": "Получайте достижения, чтобы открыть больше записей!",
+  "patchouli.gui.lexicon.shapeless": "Без определённого расположения"
 }

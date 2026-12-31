@@ -79,5 +79,14 @@
   "item.advanced_ae.camo_card": "Карта камуфляжа",
   "item.advanced_ae.quantum_crafter_terminal": "Терминал квантовых крафтеров",
   "item.advanced_ae.wireless_quantum_crafter_terminal": "Беспроводной терминал квантовых крафтеров",
-  "key.ae2.wireless_quantum_crafter_terminal": "Открыть беспроводной терминал квантовых крафтеров"
+  "key.ae2.wireless_quantum_crafter_terminal": "Открыть беспроводной терминал квантовых крафтеров",
+  "block.advanced_ae.adv_pattern_provider": "Продвинутый расширенный поставщик шаблонов",
+  "gui.advanced_ae.ItemNotCraftable": "Для изготовления выбранного блока по запросу нет подходящего шаблона.",
+  "gui.advanced_ae.NoAvailableTarget": "Нет подходящего блока для запроса на изготовление.",
+  "gui.advanced_ae.SetAmount": "Задать количество",
+  "gui.tooltips.advanced_ae.CoreTooltip": "Обеспечивает 256M памяти для крафтинга и %d потоков совместной обработки",
+  "gui.tooltips.advanced_ae.PortableWorkbenchTooltip": "Позволяет использовать переносной верстак для ячеек.",
+  "gui.tooltips.advanced_ae.QuantumArmorFallDamageTooltip": "При ношении предотвращает урон от падения.",
+  "gui.tooltips.advanced_ae.QuantumArmorHotkeyTooltip": "Наденьте этот предмет и нажмите [%s], чтобы открыть настройки.",
+  "item.advanced_ae.adv_pattern_provider_part": "Продвинутый расширенный поставщик шаблонов"
 }

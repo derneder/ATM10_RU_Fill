@@ -21,5 +21,9 @@
   "sleeping.sophisticatedbackpacks.key_enabled": "Раскладывать спальный мешок по нажатию клавиши",
   "sleeping.sophisticatedbackpacks.pick_up": "Свернуть спальный мешок",
   "sleeping.sophisticatedbackpacks.remove_deployed": "Сверните спальный мешок, прежде чем извлекать улучшение.",
-  "upgrade_group.sophisticatedbackpacks.sleeping": "Сон"
+  "upgrade_group.sophisticatedbackpacks.sleeping": "Сон",
+  "item.sophisticatedbackpacks.advanced_tool_swapper_upgrade.tooltip": "Автоматически заменяет инструмент в руке игрока на подходящий для блока или сущности при нажатии ЛКМ\nИмеет настройки фильтрации и позволяет подобрать гаечный ключ или похожий инструмент при взгляде на блок или сущность при нажатии %s",
+  "item.sophisticatedbackpacks.auto_smelting_upgrade.tooltip": "Плавка предметов во вкладке улучшения\nАвтоматически принимает и отдаёт предметы",
+  "item.sophisticatedbackpacks.smelting_upgrade.tooltip": "Плавка предметов во вкладке улучшения",
+  "item.sophisticatedbackpacks.tool_swapper_upgrade.tooltip": "Автоматически заменяет инструмент в руке игрока на подходящий для блока или сущности при нажатии ЛКМ"
 }

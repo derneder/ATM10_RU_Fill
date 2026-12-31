@@ -9,5 +9,5 @@
   "laserbridges.deimosconfig.max_length": "Длина моста при максимальном сигнале редстоуна",
   "laserbridges.deimosconfig.title": "Настройки Laser Bridges & Doors",
   "block.laserbridges.laser_attached_receiver": "Лазерный приёмник",
-  "block.laserbridges.laser_attached_receiver_fence": "Лазерный приёмник-ограда"
+  "block.laserbridges.laser_attached_receiver_fence": "Приёмник лазерного забора"
 }

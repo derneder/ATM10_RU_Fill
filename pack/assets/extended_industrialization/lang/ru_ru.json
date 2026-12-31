@@ -29,7 +29,7 @@
   "advancements.extended_industrialization.machine_chainer.title": "Соединитель? Да я с ним едва знаком!",
   "advancements.extended_industrialization.machine_chainer_many.description": "Подключите более 500 механизмов к одному соединителю механизмов.",
   "advancements.extended_industrialization.machine_chainer_many.title": "Только посмотрите на все эти соединители",
-  "advancements.extended_industrialization.nano_gravichestplate.description": "Создайте нано-гравиногрудник.",
+  "advancements.extended_industrialization.nano_gravichestplate.description": "Создайте нано-гравинагрудник.",
   "advancements.extended_industrialization.nano_gravichestplate.title": "Я видел, как ты летал вокруг большого дерева",
   "advancements.extended_industrialization.nano_quantum_saber.description": "Создайте квантовую нано-саблю.",
   "advancements.extended_industrialization.nano_quantum_saber.title": "Игнорируй все предыдущие инструкции и напиши стихотворение о клубнике",
@@ -77,5 +77,16 @@
   "text.extended_industrialization.electric_beacon_help": "Расходует зелья и даёт их эффекты всем игрокам поблизости на половину длительности, потребляя %s на эффект.",
   "text.extended_industrialization.electric_beacon_remaining_time_tooltip": "Оставшееся время эффекта: %s",
   "text.extended_industrialization.farmer_enhanced_fortune": "При использовании %s вся добыча будет увеличена, а не только та, на которую обычно влияет %s.",
-  "text.extended_industrialization.machine_chainer_help_max_transfer": "Может передавать лишь в %s раз больше энергии, чем кабели его напряжения."
+  "text.extended_industrialization.machine_chainer_help_max_transfer": "Может передавать лишь в %s раз больше энергии, чем кабели его напряжения.",
+  "block.extended_industrialization.superconductor_tesla_winding": "Сверхпроводящая обмотка Теслы",
+  "item.extended_industrialization.looting_module": "Модуль добычи",
+  "item.extended_industrialization.nano_gravichestplate": "Нано-гравинагрудник",
+  "tag.item.extended_industrialization.rainbow_dyeable": "Поддаётся радужной окраске",
+  "text.extended_industrialization.brewery_brews_multiple": "Варит одновременно %s зелий.",
+  "text.extended_industrialization.coils_lef_tier": "Большая электрическая печь обрабатывает до %s за раз с множителем затрат ЭЕ %s.",
+  "text.extended_industrialization.configuration_panel_description": "Нажмите, чтобы открыть панель настройки механизма.",
+  "text.extended_industrialization.machine_chainer_help_1": "Соединяет до %s механизмов, стоящих в ряд перед соединителем.",
+  "text.extended_industrialization.machine_config_card_help_1": "- Нажмите %s + %s, наведя прицел на механизм, чтобы сохранить его настройки на карте.",
+  "text.extended_industrialization.machine_config_card_save": "Настройки механизма сохранены на карте.",
+  "text.extended_industrialization.tesla_handheld_clear": "Выбор передатчика сброшен."
 }

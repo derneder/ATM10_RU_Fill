@@ -1,5 +1,17 @@
 {
   "advancement.naturesaura.aura_bottle_nether": "Страшные, жуткие скелеты",
   "advancement.naturesaura.range_visualizer": "А я кое-что вижу!",
-  "item_group.naturesaura.tab": "Nature's Aura"
+  "item_group.naturesaura.tab": "Nature's Aura",
+  "advancement.naturesaura.aura_bottle_end.desc": "Соберите ауру в Крае, используя предмет «Бутылка и пробка».",
+  "advancement.naturesaura.aura_bottle_nether.desc": "Соберите ауру в Нижнем мире, используя предмет «Бутылка и пробка».",
+  "advancement.naturesaura.aura_bottle_overworld.desc": "Соберите ауру в Верхнем мире, используя предмет «Бутылка и пробка».",
+  "advancement.naturesaura.conversion_catalyst.desc": "Создайте трансмутационный катализатор для легкого преобразования материала",
+  "advancement.naturesaura.infused_tools": "Вооружаемся всерьёз",
+  "advancement.naturesaura.offering.desc": "Создайте стол подношений для подношения богам",
+  "advancement.naturesaura.positive_imbalance.desc": "Окажитесь в области, где уровень ауры достаточно высок, чтобы проявились положительные эффекты дисбаланса.",
+  "advancement.naturesaura.range_visualizer.desc": "Создайте мистическую лупу, чтобы увидеть радиус действия ваших устройств",
+  "advancement.naturesaura.sky_ingot.desc": "Создайте слиток небес, используя подношение богам",
+  "block.naturesaura.ancient_sapling": "Древний саженец",
+  "info.naturesaura.book.landing": "Создавать, собирать и использовать природную ауру ($(aura)) бывает непросто.$(br)Всё, что для этого нужно знать, описано в $(item)Книге природной ауры$().",
+  "item.naturesaura.mover_cart": "Вагонетка притягивания ауры"
 }

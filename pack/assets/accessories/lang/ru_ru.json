@@ -1,0 +1,12 @@
+{
+  "accessories.entity_look_at_cursor.label": "Взгляд на курсор:",
+  "accessories.lines.toggle.hide": "Скрыть все линии",
+  "accessories.lines.toggle.show": "Показать все линии",
+  "text.config.accessories.category.screenOptions.hoveredOptions.tooltip": ["Параметры для управления эффектами отображения элемента под курсором."],
+  "text.config.accessories.category.screenOptions.unHoveredOptions.tooltip": ["Параметры для управления эффектами отображения элементов, на которые не наведён курсор."],
+  "text.config.accessories.option.clientOptions.disabledDefaultRenders.tooltip": ["Отключает стандартное отображение предметов там, где оно используется."],
+  "text.config.accessories.option.clientOptions.showCosmeticAccessories": "Показывать косметический облик предметов",
+  "text.config.accessories.option.screenOptions.entityLooksAtMouseCursor.tooltip": ["При включении модель поворачивается за курсором.\n", "При отключении её можно поворачивать вручную."],
+  "text.config.accessories.option.screenOptions.selectedScreenType.tooltip": ["Определяет, какой экран открывать.\n", "Если экран не задан, игра предложит выбрать его."],
+  "text.config.accessories.option.useExperimentalCaching.tooltip": ["Пытается кэшировать результаты поиска стеков предметов (ItemStack)\n", "для повышения производительности, но может вызвать проблемы."]
+}

@@ -9,5 +9,18 @@
   "subtitles.endermanoverhaul.entity.flower_fields_enderman.death": "Эндермен цветочных полей умирает",
   "subtitles.endermanoverhaul.entity.flower_fields_enderman.hurt": "Эндермен цветочных полей получает урон",
   "tooltip.endermanoverhaul.ancient_pearl_1": "Призывает дружелюбного эндермена, который сражается за вас",
-  "tooltip.endermanoverhaul.ancient_pearl_2": "Нажмите ПКМ с приседанием по призванному эндермену, чтобы забрать жемчуг"
+  "tooltip.endermanoverhaul.ancient_pearl_2": "Нажмите ПКМ с приседанием по призванному эндермену, чтобы забрать жемчуг",
+  "config.endermanoverhaul.friendlyEndermanDespawn": "Исчезновение эндермена-союзника",
+  "config.endermanoverhaul.spawnIceSpikesEnderman": "Появление эндермена ледяных пиков",
+  "config.endermanoverhaul.spawnSoulsandValleyEnderman": "Появление эндермена душ",
+  "config.endermanoverhaul.spawnWarpedForestEnderman": "Появление эндермена искажённого леса",
+  "entity.endermanoverhaul.end_enderman": "Эндермен Энда",
+  "entity.endermanoverhaul.snowy_enderman": "Снежный эндермен",
+  "item.endermanoverhaul.enderman_tooth": "Зуб эндермена",
+  "item.endermanoverhaul.ice_spikes_enderman_spawn_egg": "Яйцо призыва эндермена ледяных пиков",
+  "item.endermanoverhaul.windswept_hills_enderman_spawn_egg": "Яйцо призыва эндермена выветренных холмов",
+  "subtitles.endermanoverhaul.entity.bubble_pearl.hit": "Пузырьковый жемчуг лопается",
+  "subtitles.endermanoverhaul.entity.summoner_pearl.hit": "Попадание призывающим жемчугом",
+  "tooltip.endermanoverhaul.ancient_pet": "Здоровье питомца: %.1f",
+  "tooltip.endermanoverhaul.soul_pearl_1": "Нажмите Shift+ПКМ, чтобы привязать сущность"
 }

@@ -2,8 +2,14 @@
   "block.easy_villagers.inventory_viewer": "Просмотрщик инвентаря",
   "config.jade.plugin_easy_villagers.breeder": "Заводчик",
   "config.jade.plugin_easy_villagers.converter": "Конвертер",
-  "config.jade.plugin_easy_villagers.villager": "Крестьянин",
+  "config.jade.plugin_easy_villagers.villager": "Житель",
   "gui.easy_villagers.inventory_viewer": "Просмотрщик инвентаря",
-  "gui.easy_villagers.villager_equipment": "Снаряжение крестьянина",
-  "gui.easy_villagers.villager_inventory": "Инвентарь крестьянина"
+  "gui.easy_villagers.villager_equipment": "Снаряжение жителя",
+  "gui.easy_villagers.villager_inventory": "Инвентарь жителя",
+  "gui.easy_villagers.food_items": "Еда",
+  "gui.easy_villagers.input": "Предметы на входе",
+  "gui.easy_villagers.output": "Предметы на выходе",
+  "item.easy_villagers.baby_villager": "Ребёнок-житель",
+  "key.easy_villagers.cycle_trades": "Переключить торговые предложения",
+  "tooltip.easy_villagers.cycle_trades": "Переключить торговые предложения"
 }

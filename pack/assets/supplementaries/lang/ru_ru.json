@@ -684,7 +684,7 @@
   "supplementaries.nautilus_studio.hourglass_dust": "Пыль для песочных часов",
   "supplementaries.nautilus_studio.mob_head_effect": "Эффект головы моба",
   "supplementaries.nautilus_studio.placeable_book_visual": "Внешний вид размещаемых книг",
-  "advancements.adventure.cannon.description": "Выстрелите в себя из пушки",
+  "advancements.adventure.cannon.description": "Выстрелите собой из пушки",
   "advancements.adventure.cannon.title": "Выше, выше и прочь!",
   "block.supplementaries.copper_sconce": "Медное бра",
   "block.supplementaries.copper_wall_sconce": "Медное бра",
@@ -738,7 +738,7 @@
   "structure.minecraft.monument": "Океанский монумент",
   "structure.minecraft.nether_fossil": "Ископаемые останки в Незере",
   "structure.minecraft.ocean_ruin_cold": "Руины холодного океана",
-  "structure.minecraft.ocean_ruin_warm": "Руины тепловатого океана",
+  "structure.minecraft.ocean_ruin_warm": "Руины тёплого океана",
   "structure.minecraft.pillager_outpost": "Аванпост разбойников",
   "structure.minecraft.ruined_portal": "Разрушенный портал",
   "structure.minecraft.ruined_portal_desert": "Разрушенный пустынный портал",
@@ -749,7 +749,7 @@
   "structure.minecraft.ruined_portal_swamp": "Разрушенный портал в болоте",
   "structure.minecraft.shipwreck": "Затонувший корабль",
   "structure.minecraft.shipwreck_beached": "Затонувший корабль на пляже",
-  "structure.minecraft.stronghold": "Крепость в Энд",
+  "structure.minecraft.stronghold": "Подземная крепость",
   "structure.minecraft.swamp_hut": "Хижина ведьмы",
   "structure.minecraft.trail_ruins": "Руины тропы",
   "structure.minecraft.trial_chambers": "Камеры испытаний",
@@ -762,5 +762,8 @@
   "supplementaries.configuration.general.configs_button_position": "Положение кнопки настроек",
   "supplementaries.configuration.rope.broken_by_arrows": "Разрушается стрелами",
   "item.supplementaries.bamboo_spikes_tipped.effect": "Бамбуковые шипы с эффектом «%s»",
-  "message.supplementaries.cannon.maneuver": "Нажмите %1$s, чтобы слезть, или %2$s, чтобы выстрелить"
+  "message.supplementaries.cannon.maneuver": "Нажмите %1$s, чтобы слезть, или %2$s, чтобы выстрелить",
+  "block.supplementaries.fine_wood": "Благородная древесина",
+  "block.supplementaries.fine_wood_slab": "Плита из благородной древесины",
+  "block.supplementaries.fine_wood_stairs": "Ступеньки из благородной древесины"
 }

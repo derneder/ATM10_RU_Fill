@@ -1,3 +1,6 @@
 {
-  "tooltip.create_aquatic_ambitions.effect.burning": "Горение"
+  "tooltip.create_aquatic_ambitions.effect.burning": "Горение",
+  "create_aquatic_ambitions.ponder.conduit_processing.text_2": "Воздушный поток, проходящий через воду морского источника, позволяет каналировать предметы",
+  "create_aquatic_ambitions.ponder.conduit_processing.text_3": "Дополнительные слои воды ослабляют силу морского источника, и поток начинает промывать предметы вместо каналирования",
+  "create_aquatic_ambitions.ponder.mechanical_conduit_processing.text_3": "Предметы в каналирующем потоке будут обработаны"
 }

@@ -113,5 +113,16 @@
   "__support_endlessbiomes": "https://www.curseforge.com/minecraft/mc-mods/endless-biomes",
   "__support_hunterillager": "https://www.curseforge.com/minecraft/mc-mods/huntersreturn",
   "__support_improved_exp": "https://www.curseforge.com/minecraft/mc-mods/improved-exp",
-  "__support_stalwart_dungeons": "https://www.curseforge.com/minecraft/mc-mods/stalwart-dungeons"
+  "__support_stalwart_dungeons": "https://www.curseforge.com/minecraft/mc-mods/stalwart-dungeons",
+  "enchantment.endlessbiomes.shared_pain": "Если удар убивает моба, излишек урона от этого удара наносится ближайшим мобам.",
+  "enchantment.minecraft.binding_curse.desc": "Проклятый предмет нельзя вынуть из ячейки брони.",
+  "enchantment.minecraft.blast_protection.desc": "Уменьшает урон и отбрасывание от взрывов.",
+  "enchantment.minecraft.frost_walker.desc": "Превращает воду под игроком в подмороженный лёд.",
+  "enchantment.minecraft.infinity.desc": "Позволяет луку стрелять обычными стрелами, не расходуя их. Для стрельбы нужна хотя бы одна стрела.",
+  "enchantment.minecraft.multishot.desc": "Арбалет выпускает дополнительные стрелы примерно в том же направлении.",
+  "enchantment.minecraft.punch.desc": "Усиливает отбрасывание стрелами, выпущенными из лука.",
+  "enchantment.minecraft.respiration.desc": "Увеличивает время, которое игрок может провести под водой.",
+  "enchantment.minecraft.sharpness.desc": "Увеличивает урон, наносимый предметом.",
+  "enchantment.minecraft.smite.desc": "Увеличивает урон по нежити, например по зомби и скелетам.",
+  "enchantment.minecraft.vanishing_curse.desc": "Проклятый предмет исчезнет, если останется у вас в инвентаре на момент смерти."
 }

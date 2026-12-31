@@ -4,5 +4,7 @@
   "attribute.name.generic.gravity.desc": "Ускорение по направлению к земле, в блоках/с²",
   "attribute.name.generic.step_height.desc": "На сколько блоков можно подняться без прыжка.",
   "attribute.name.player.block_interaction_range.desc": "Дальность взаимодействия с блоками, в блоках.",
-  "attribute.name.player.entity_interaction_range.desc": "Дальность взаимодействия с сущностями, в блоках."
+  "attribute.name.player.entity_interaction_range.desc": "Дальность взаимодействия с сущностями, в блоках.",
+  "effect.apothic_attributes.detonation.desc": "По окончании наносит урон в зависимости от оставшегося времени горения в тиках.",
+  "effect.apothic_attributes.detonation.description": "По окончании наносит урон в зависимости от оставшегося времени горения в тиках."
 }

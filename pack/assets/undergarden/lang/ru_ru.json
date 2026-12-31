@@ -8,5 +8,21 @@
   "item.undergarden.mysterious_pot_spawn_egg": "Яйцо призыва загадочного горшка",
   "tooltip.undergarden.forgotten_tool": "Добыча блоков Подземного сада в 1.5х раза быстрее",
   "tooltip.undergarden.forgotten_weapon": "Наносит в 1.5х раза больше урона всем монстрам Подземного сада, кроме боссов",
-  "tooltip.undergarden.utherium_weapon": "Наносит в 1.5х раза больше урона гнилым монстрам"
+  "tooltip.undergarden.utherium_weapon": "Наносит в 1.5х раза больше урона гнилым монстрам",
+  "advancement.undergarden.all_undergarden_biomes.desc": "Побывайте во всех биомах Подземного сада",
+  "advancement.undergarden.forgotten_tools.desc": "Используйте забвенные слитки, чтобы улучшить клоггрумовые инструменты и получить все 6 забвенных инструментов",
+  "advancement.undergarden.kill_all_rotspawn.desc": "Убейте по одному порождению гнили каждого вида",
+  "advancement.undergarden.kill_rotling.desc": "Убейте гнильцу — самое слабое из порождений гнили",
+  "advancement.undergarden.plant_gloomgourd.desc": "Посадите семя мрачной тыквы",
+  "advancement.undergarden.shoot_slingshot_goo.desc": "Запустите комок сквернослизи в кого-нибудь, чтобы его раздразнить.",
+  "advancement.undergarden.slingshot_20_damage.desc": "Нанесите цели не меньше 20 единиц урона одним камешком...!?",
+  "block.undergarden.miserabell": "Колокольчик несчастья",
+  "block.undergarden.shiverstone_brick_stairs": "Ступеньки из серебристого кирпича",
+  "block.undergarden.smogstem_fence": "Дымоствольный забор",
+  "effect.undergarden.chilly.description": "Замедляет цель и заставляет её дрожать.",
+  "effect.undergarden.featherweight.description": "При получении урона жертва также получает усиленное отбрасывание. Сила отбрасывания зависит от уровня зелья.",
+  "effect.undergarden.gooey.description": "Под ногами жертвы будет постоянно появляться сквернослизь.",
+  "gui.undergarden.jei.category.infusing.time.seconds": "%s с",
+  "item.undergarden.blue_mogmoss": "Синий мог-мох",
+  "item.undergarden.slop_bowl": "Миска бурды"
 }

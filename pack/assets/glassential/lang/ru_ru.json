@@ -1,3 +1,12 @@
 {
-  "tooltip.glassential.pane_collideplayers": "Пропускает только игроков"
+  "tooltip.glassential.pane_collideplayers": "Пропускает только игроков",
+  "block.glassential.cyan_glass_door": "Дверь из бирюзового стекла",
+  "block.glassential.cyan_glass_trapdoor": "Люк из бирюзового стекла",
+  "block.glassential.glass_light_pane": "Светящаяся стеклянная панель",
+  "block.glassential.glass_light_tinted_pane": "Светящаяся тонированная стеклянная панель",
+  "tooltip.glassential.colorable": "Меняйте цвет и свойства с помощью кисти Glassential.",
+  "tooltip.glassential.ghostly": "Пропускает сущности",
+  "tooltip.glassential.ice": "Лёд в термальном стекле не растает",
+  "tooltip.glassential.protected_door": "Устойчива к взрывам, работает как железная дверь",
+  "tooltip.glassential.protected_trapdoor": "Устойчив к взрывам, работает как железный люк"
 }

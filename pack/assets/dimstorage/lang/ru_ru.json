@@ -6,5 +6,10 @@
   "gui.dimstorage.amount": "Объём: %s мБ",
   "gui.dimstorage.liquid": "Жидкость: %s",
   "gui.dimstorage.luminosity": "Светимость: %s",
-  "gui.dimstorage.temperature": "Температура: %s °C"
+  "gui.dimstorage.temperature": "Температура: %s °C",
+  "advancements.dimstorage.dimensional_tablet": "Бак измерений",
+  "advancements.dimstorage.dimensional_tablet.desc": "Многомерный бак",
+  "advancements.dimstorage.dimensional_tank": "Планшет измерений",
+  "advancements.dimstorage.dimensional_tank.desc": "Удалённый инвентарь",
+  "message.dimstorage.changeAutoCollect": "@7Нажмите @b@oShift @7+ ПКМ по любому блоку, кроме сундука измерений, чтобы включить/отключить автосбор"
 }

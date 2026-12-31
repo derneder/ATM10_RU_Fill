@@ -60,5 +60,7 @@
   "item.minecraft.lingering_potion.effect.glowing": "Туманное зелье свечения",
   "item.minecraft.potion.effect.glowing": "Зелье свечения",
   "item.minecraft.splash_potion.effect.glowing": "Взрывное зелье свечения",
-  "item.minecraft.tipped_arrow.effect.glowing": "Стрела свечения"
+  "item.minecraft.tipped_arrow.effect.glowing": "Стрела свечения",
+  "enchantment.deeperdarker.sculk_smite.desc": "Увеличивает урон против скалковых мобов, таких как Раскол и хранитель.",
+  "entity.deeperdarker.angler_fish": "Рыба-удильщик"
 }

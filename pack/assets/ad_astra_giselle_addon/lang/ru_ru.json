@@ -57,5 +57,12 @@
   "item.ad_astra_giselle_addon.trbackpack_netherite_oxygen_can_upgrade": "Улучшение «Незеритовый кислородный баллон»",
   "item.ad_astra_giselle_addon.trbackpack_netherite_oxygen_can_upgrade.tooltip": "Установите в слот улучшений вместе с улучшением «Резервуары», чтобы подавать кислород из резервуаров для «Космического дыхания» даже на жарких планетах.",
   "item.ad_astra_giselle_addon.trbackpack_oxygen_can_upgrade": "Улучшение «Кислородный баллон»",
-  "item.ad_astra_giselle_addon.trbackpack_oxygen_can_upgrade.tooltip": "Установите в слот улучшений вместе с улучшением «Резервуары», чтобы подавать кислород из резервуаров для «Космического дыхания»."
+  "item.ad_astra_giselle_addon.trbackpack_oxygen_can_upgrade.tooltip": "Установите в слот улучшений вместе с улучшением «Резервуары», чтобы подавать кислород из резервуаров для «Космического дыхания».",
+  "block.ad_astra_giselle_addon.gravity_normalizer": "Нормализатор гравитации (устарел)",
+  "description.ad_astra_giselle_addon.space_breathing_unit": "Позволяет дышать в измерениях Ad Astra.\nТакже наполняет удерживаемый предмет кислородом под дождём или в воде.\nТребуется 'Кислородный баллон' в инвентаре.",
+  "gui.ad_astra_giselle_addon.gravity_normalizer.move_to_pos": "Переместить в центр нижней грани",
+  "item.ad_astra_giselle_addon.gravity_normalizer.tooltip": "Возвращает живым существам обычную гравитацию в зоне действия.",
+  "jei.info.ad_astra_giselle_addon.fuel_loader": "Принимает жидкость с тегом '%2$s'.\nЗаправляет вездеходы и ракеты в радиусе %1$s блоков.",
+  "jei.info.ad_astra_giselle_addon.gravity_normalizer": "В зоне действия возвращает живым существам такую же гравитацию, как в Верхнем мире.\nМаксимальная длина: %1$s.",
+  "pneumaticcraft.gui.tab.info.item.armor.generic.ad_astra_giselle_addon.space_breathingUpgrade": "Позволяет дышать в измерениях Ad Astra.\nТребуется 'Кислородный баллон' в инвентаре."
 }

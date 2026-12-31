@@ -30,5 +30,7 @@
   "block.allthetweaks.nether_star_block": "Блок звезды Незера",
   "item.allthetweaks.atm_star": "Звезда ATM",
   "item.allthetweaks.atm_star_shard": "Осколок звезды ATM",
-  "item.allthetweaks.patrick_star": "Патрик Стар"
+  "item.allthetweaks.patrick_star": "Патрик Стар",
+  "allthetweaks.valhelsia_core.dontbuyCosmetics": "Пока это не закончится, ВСЕ косметические функции Valhelsia будут отключены в модпаках ATM.",
+  "travelerstitles.allthemodium.the_other": "Другое измерение"
 }

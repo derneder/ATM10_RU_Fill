@@ -288,7 +288,7 @@
   "create_enchantment_industry.ponder.infuser.header": "Инфузией предметов с помощью инфузора",
   "create_enchantment_industry.ponder.infuser.text_1": "С инфузором и чашей рецепты инфузии можно автоматизировать",
   "create_enchantment_industry.ponder.infuser.text_2": "Как и при инфузии на чародейском столе, инфузору нужна поддержка книжных полок",
-  "create_enchantment_industry.ponder.infuser.text_3": "Чародейский стол расходует на инфузию опыт. Инфузор так же расходует жидкий опыт",
+  "create_enchantment_industry.ponder.infuser.text_3": "Чародейский стол расходует на инфузию опыт. Инфузор тоже расходует жидкий опыт",
   "create_enchantment_industry.ponder.infuser.text_4": "Инфузор может безопасно игнорировать максимальные требования к апофеозным характеристикам в рецептах инфузии",
   "create_enchantment_industry.ponder.infuser.text_5": "Обратите внимание: инфузор реагирует на изменение апофеозных характеристик с небольшой задержкой, а во время обработки изменения на него не влияют",
   "create_enchantment_industry.ponder.tag.apotheotic_creation_components": "Компоненты апофеозного создания",
@@ -323,5 +323,17 @@
   "tooltip.create_enchantment_industry.affix_template.rarity": "Редкость: %1$s",
   "tooltip.create_enchantment_industry.affix_template.transcendent": "Запредельный",
   "tooltip.create_enchantment_industry.affix_template.unbound": "Несвязанные данные усиления",
-  "create_enchantment_industry.gui.goggles.printing.copy": "Копирование:"
+  "create_enchantment_industry.gui.goggles.printing.copy": "Копирование:",
+  "create_enchantment_industry.gui.goggles.classic_enchanting.available_targets": "Доступные цели зачарования:",
+  "create_enchantment_industry.ponder.blaze_forger.intro.header": "Знакомство со всполохом-кузнецом",
+  "create_enchantment_industry.ponder.classic_blaze_enchanter.intro.text_4": "Чары с шаблона будут наложены на предмет без расходования шаблона и без утраты записанных в нём чар",
+  "create_enchantment_industry.ponder.experience.intro.text_7": "Механическое точило также может измельчать предметы. Например, оно может превратить крупицы опыта в жидкий опыт",
+  "create_enchantment_industry.ponder.experience.intro.text_8": "Когда дробильное колесо убивает существо, из него может выпасть немного крупиц опыта",
+  "create_enchantment_industry.ponder.experience.prepare_for_super_enchant.text_5": "Затем добудьте торт опыта. Он служит источником «супер-опыта» и переводит всполохов в режим супер-зачарования.",
+  "create_enchantment_industry.ponder.experience_hatch.intro.text_2": "...Shift + ПКМ по люку, чтобы извлечь сохранённый опыт",
+  "create_enchantment_industry.ponder.experience_hatch.intro.text_6": "Поместите ведро бирюзового красителя в слот фильтра",
+  "create_enchantment_industry.ponder.experience_hatch.intro.text_7": "Теперь бирюзовый краситель можно напрямую закачивать и извлекать как «бирюзовый опыт»",
+  "create_enchantment_industry.ponder.printer.intro.text_3": "...и подайте соответствующую жидкость",
+  "create_enchantment_industry.ponder.printer.intro.text_4": "Копирование написанной книги",
+  "create_enchantment_industry.ponder.printer.intro.text_6": "Дублирование зачарованной книги"
 }

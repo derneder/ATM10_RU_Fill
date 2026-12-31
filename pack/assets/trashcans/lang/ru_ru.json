@@ -1,4 +1,7 @@
 {
   "trashcans.gui.item_trash_can.deleted_items.hide": "Скрыть удалённые предметы",
-  "trashcans.gui.item_trash_can.deleted_items.show": "Показать удалённые предметы"
+  "trashcans.gui.item_trash_can.deleted_items.show": "Показать удалённые предметы",
+  "trashcans.energy_trash_can.info": "Уничтожает энергию и может ограничивать скорость передачи энергии",
+  "trashcans.item_trash_can.info": "Уничтожает предметы. В фильтр можно добавить до 9 видов предметов",
+  "trashcans.liquid_trash_can.info": "Уничтожает жидкости и газы. В фильтре до 9 позиций"
 }

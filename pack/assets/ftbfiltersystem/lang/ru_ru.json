@@ -1,5 +1,6 @@
 {
   "ftbfiltersystem.message.gave_or_filter": "Создан фильтр «Любой из». Уникальных предметов: %s",
   "ftbfiltersystem.message.hold_shift": "Удерживайте Shift, чтобы узнать подробности",
-  "ftbfiltersystem.message.or_filter": "Любой предмет из списка (%s)"
+  "ftbfiltersystem.message.or_filter": "Любой предмет из списка (%s)",
+  "filter.ftbfiltersystem.max_stack_size.tooltip": "Фильтрует предметы по их максимальному размеру стака.\nПредметы, которые нельзя сложить в стак, имеют максимальный размер стака 1."
 }

@@ -41,5 +41,7 @@
   "constructionstick.configuration.wooden_stick": "Самая липкая палочка",
   "constructionstick.configuration.wooden_stick.tooltip": "Настройки самой липкой палочки",
   "constructionstick.placement.denied": "Этот блок нельзя поставить строительной палочкой!",
-  "key.constructionstick.toggle_random": "Переключить случайный режим"
+  "key.constructionstick.toggle_random": "Переключить случайный режим",
+  "constructionstick.description.template_destruction": "Улучшение разрушения уничтожает блоки со стороны, обращённой к вам, кроме блоков с блок-сущностями. Максимальное количество блоков зависит от уровня палочки. Уничтоженные блоки исчезают в пустоте. Если ошиблись, воспользуйтесь отменой.",
+  "constructionstick.option.lock.horizontal.desc": "Построить горизонтальный ряд перед исходным блоком"
 }

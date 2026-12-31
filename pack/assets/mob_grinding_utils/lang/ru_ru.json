@@ -1,9 +1,9 @@
 {
   "block.mob_grinding_utils.entity_spawner.tooltip_1": "Может порождать мобов в области 3x3x1.",
   "block.mob_grinding_utils.entity_spawner.tooltip_2": "Использует яйцо призыва в верхнем слоте.",
-  "block.mob_grinding_utils.entity_spawner.tooltip_3": "В качестве топлива использует XP желейных малышей.",
+  "block.mob_grinding_utils.entity_spawner.tooltip_3": "В качестве топлива использует предметы «XP Желейный малыш».",
   "block.mob_grinding_utils.entity_spawner.tooltip_4": "Усиливается улучшениями скорости XP и улучшениями высоты и ширины спаунера.",
-  "block.mob_grinding_utils.entity_spawner.tooltip_5": "Область действия можно переключать в GUI.",
+  "block.mob_grinding_utils.entity_spawner.tooltip_5": "Отображение области действия можно включить или выключить в GUI.",
   "block.mob_grinding_utils.entity_spawner.tooltip_6": "Позицию можно сместить в GUI.",
   "tooltip.chickenfeed_1": "Скормите курицам.",
   "tooltip.chickenfeed_2": "Одноразово для курицы...",
@@ -87,5 +87,6 @@
   "item.mob_grinding_utils.spawner_upgrade_height": "Улучшение высоты спавнера существ",
   "item.mob_grinding_utils.spawner_upgrade_width": "Улучшение ширины спавнера существ",
   "item.mob_grinding_utils.xp_solidifier_upgrade": "Улучшение скорости XP",
-  "mob_grinding_utiles.jei.solidifier": "Рецепт солидификатора"
+  "mob_grinding_utiles.jei.solidifier": "Рецепт солидификатора",
+  "block.mob_grinding_utils.fan.tooltip_3": "Отображение области действия можно включить или выключить в меню."
 }

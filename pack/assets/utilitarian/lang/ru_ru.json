@@ -46,5 +46,21 @@
   "utilitarian.grrass.description": "Тоже больно. Не дайте молнии в неё ударить!",
   "utilitarian.no_raider.description": "Поставьте на аванпосте, чтобы разбойники перестали возвращаться",
   "utilitarian.sound_muffler.tooltip": "Заглушает звуки в радиусе %s бл.",
-  "utilitarian.configuration.magnetRange": "Радиус действия магнита"
+  "utilitarian.configuration.magnetRange": "Радиус действия магнита",
+  "block.utilitarian.black_trapped_soliciting_carpet": "Чёрный ковёр-ловушка для торговцев",
+  "block.utilitarian.blue_trapped_soliciting_carpet": "Синий ковёр-ловушка для торговцев",
+  "block.utilitarian.brown_trapped_soliciting_carpet": "Коричневый ковёр-ловушка для торговцев",
+  "block.utilitarian.cyan_trapped_soliciting_carpet": "Бирюзовый ковёр-ловушка для торговцев",
+  "block.utilitarian.gray_trapped_soliciting_carpet": "Серый ковёр-ловушка для торговцев",
+  "block.utilitarian.green_trapped_soliciting_carpet": "Зелёный ковёр-ловушка для торговцев",
+  "block.utilitarian.light_blue_trapped_soliciting_carpet": "Голубой ковёр-ловушка для торговцев",
+  "block.utilitarian.light_gray_trapped_soliciting_carpet": "Светло-серый ковёр-ловушка для торговцев",
+  "block.utilitarian.lime_trapped_soliciting_carpet": "Лаймовый ковёр-ловушка для торговцев",
+  "block.utilitarian.magenta_trapped_soliciting_carpet": "Пурпурный ковёр-ловушка для торговцев",
+  "block.utilitarian.orange_trapped_soliciting_carpet": "Оранжевый ковёр-ловушка для торговцев",
+  "block.utilitarian.pink_trapped_soliciting_carpet": "Розовый ковёр-ловушка для торговцев",
+  "block.utilitarian.purple_trapped_soliciting_carpet": "Фиолетовый ковёр-ловушка для торговцев",
+  "block.utilitarian.red_trapped_soliciting_carpet": "Красный ковёр-ловушка для торговцев",
+  "block.utilitarian.white_trapped_soliciting_carpet": "Белый ковёр-ловушка для торговцев",
+  "block.utilitarian.yellow_trapped_soliciting_carpet": "Жёлтый ковёр-ловушка для торговцев"
 }

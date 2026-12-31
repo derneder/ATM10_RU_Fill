@@ -12,5 +12,18 @@
   "gui.extendedae.vacuum_interface.size_config": "Рабочая область (X Y Z)",
   "gui.extendedae.vacuum_interface.urgent": "Высокая скорость",
   "chat.ex_pattern_access_terminal.pos": "Подсвечен поставщик шаблонов. Координаты: %s, измерение: %s, расстояние: %s бл.",
-  "chat.wireless.highlight": "Подсвечен беспроводной соединитель. Координаты: %s, измерение: %s, расстояние: %s бл."
+  "chat.wireless.highlight": "Подсвечен беспроводной соединитель. Координаты: %s, измерение: %s, расстояние: %s бл.",
+  "gui.extendedae.active_formation_plane": "МЭ активная плоскость формирования",
+  "gui.extendedae.assembler_matrix.threads": "Активные задания: %s",
+  "gui.extendedae.assembler_matrix.tooltip": "Поиск шаблона",
+  "gui.extendedae.ex_emc_export_bus_part": "МЭ расширенная шина экспорта трансмутации",
+  "gui.extendedae.ex_pattern_access_terminal.tooltip.03": "Подсвечивает поставщика шаблонов в мире.",
+  "gui.extendedae.pattern_modifier.blank": "Пустые шаблоны",
+  "gui.extendedae.set_output_sides.open": "Открыть настройки вывода",
+  "gui.extendedae.tag_storage_bus.desc.03": "() — приоритет    * — подстановочный знак",
+  "gui.extendedae.tag_storage_bus.tooltip": "Введите тег",
+  "gui.wireless_hub.disconnect.tooltip": "Отсоединить",
+  "gui.wireless_hub.empty_port.tooltip": "Свободный порт",
+  "item.extendedae.ex_emc_export_bus_part": "МЭ расширенная шина экспорта трансмутации",
+  "item.extendedae.ex_emc_import_bus_part": "МЭ расширенная шина импорта трансмутации"
 }

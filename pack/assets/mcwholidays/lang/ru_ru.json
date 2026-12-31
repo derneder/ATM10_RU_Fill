@@ -1,4 +1,26 @@
 {
   "block.mcwholidays.unmeltable_snow": "Нетающий снег",
-  "mcwholidays.toggle.desc": "ПКМ для переключения вариантов"
+  "mcwholidays.toggle.desc": "ПКМ для переключения вариантов",
+  "block.mcwholidays.blue_decorated_christmas_tree_base": "Основание ёлки с синими украшениями",
+  "block.mcwholidays.blue_decorated_christmas_tree_bottom": "Нижняя часть ёлки с синими украшениями",
+  "block.mcwholidays.blue_decorated_christmas_tree_middle": "Средняя часть ёлки с синими украшениями",
+  "block.mcwholidays.blue_decorated_christmas_tree_top": "Верх ёлки с синими украшениями",
+  "block.mcwholidays.colorful_decorated_christmas_tree_base": "Основание ёлки с разноцветными украшениями",
+  "block.mcwholidays.colorful_decorated_christmas_tree_bottom": "Нижняя часть ёлки с разноцветными украшениями",
+  "block.mcwholidays.colorful_decorated_christmas_tree_middle": "Средняя часть ёлки с разноцветными украшениями",
+  "block.mcwholidays.colorful_decorated_christmas_tree_top": "Верх ёлки с разноцветными украшениями",
+  "block.mcwholidays.cyan_ornament": "Бирюзовое украшение",
+  "block.mcwholidays.green_decorated_christmas_tree_base": "Основание ёлки с зелёными украшениями",
+  "block.mcwholidays.green_decorated_christmas_tree_bottom": "Нижняя часть ёлки с зелёными украшениями",
+  "block.mcwholidays.green_decorated_christmas_tree_middle": "Средняя часть ёлки с зелёными украшениями",
+  "block.mcwholidays.green_decorated_christmas_tree_top": "Верх ёлки с зелёными украшениями",
+  "block.mcwholidays.red_decorated_christmas_tree_base": "Основание ёлки с красными украшениями",
+  "block.mcwholidays.red_decorated_christmas_tree_bottom": "Нижняя часть ёлки с красными украшениями",
+  "block.mcwholidays.red_decorated_christmas_tree_middle": "Средняя часть ёлки с красными украшениями",
+  "block.mcwholidays.red_decorated_christmas_tree_top": "Верх ёлки с красными украшениями",
+  "block.mcwholidays.snowman_with_pan": "Снеговик со сковородой",
+  "block.mcwholidays.yellow_decorated_christmas_tree_base": "Основание ёлки с жёлтыми украшениями",
+  "block.mcwholidays.yellow_decorated_christmas_tree_bottom": "Нижняя часть ёлки с жёлтыми украшениями",
+  "block.mcwholidays.yellow_decorated_christmas_tree_middle": "Средняя часть ёлки с жёлтыми украшениями",
+  "block.mcwholidays.yellow_decorated_christmas_tree_top": "Верх ёлки с жёлтыми украшениями"
 }

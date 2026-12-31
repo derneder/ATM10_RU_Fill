@@ -1,7 +1,7 @@
 {
   "amendments.configuration.arrows": "Стрелы",
-  "amendments.configuration.arrows.crossbows_colors": "Цвета арбалетов",
-  "amendments.configuration.arrows.crossbows_colors.description": "Обработанные стрелы показывают свой цвет, когда заряжены в арбалет",
+  "amendments.configuration.arrows.crossbows_colors": "Цвета стрел в арбалетах",
+  "amendments.configuration.arrows.crossbows_colors.description": "В арбалете отображаются цвета заряженных стрел с эффектами",
   "amendments.configuration.banners": "Флаги",
   "amendments.configuration.banners.ceiling_banners": "Потолочные флаги",
   "amendments.configuration.banners.ceiling_banners.description": "Позволяет вешать флаги на потолок",
@@ -91,7 +91,7 @@
   "amendments.configuration.general.tooltip_hints": "Подсказки",
   "amendments.configuration.hanging_sign": "Подвесная табличка",
   "amendments.configuration.hanging_sign.item_pixel_scale": "Масштаб предметов в пикселях",
-  "amendments.configuration.hanging_sign.item_pixel_scale.description": "Масштаб предметов на подвесных табличках (в пикселях, которые они занимают). Установите 8, чтобы лучше совпадать с пикселями таблички",
+  "amendments.configuration.hanging_sign.item_pixel_scale.description": "Размер предметов на подвесных табличках в пикселях. Установите 8, чтобы пиксели предметов лучше совпадали с пикселями таблички.",
   "amendments.configuration.hanging_sign.sign_attachment": "Крепление табличек",
   "amendments.configuration.hanging_sign.sign_attachment.description": "Таблички визуально крепятся к стенам и заборам",
   "amendments.configuration.hanging_sign.swing_physics": "Физика раскачивания",
@@ -132,7 +132,7 @@
   "amendments.configuration.lily_pad.y_offset": "Смещение по Y",
   "amendments.configuration.lily_pad.y_offset.description": "Установите 0, чтобы кувшинки располагались точно как в ванилле. Отрицательные значения помещают их в собственный блок чуть ниже, избегая наложения. Значение по умолчанию — золотая середина, так как кувшинка едва выходит за пределы своего блока",
   "amendments.configuration.misc": "Разное",
-  "amendments.configuration.misc.campfire_smoke_through_blocks": "Дым костра сквозь блоки",
+  "amendments.configuration.misc.campfire_smoke_through_blocks": "Блокировать дым костра под сплошным блоком",
   "amendments.configuration.misc.campfire_smoke_through_blocks.description": "Не отрисовывает дым костра, если над ним есть твёрдый блок",
   "amendments.configuration.misc.candle_holder_item_holding": "Подсвечник в руке",
   "amendments.configuration.misc.candle_holder_item_holding.description": "Особая анимация подсвечников из Supplementaries в руке",
@@ -243,5 +243,8 @@
   "amendments.configuration.treading_water_swim.surface_swimming": "Плавание у поверхности",
   "amendments.configuration.treading_water_swim.surface_swimming.description": "Если удерживать клавишу прыжка, голова остаётся над водой, а игрок перестаёт раскачиваться вверх и вниз.",
   "amendments.configuration.treading_water_swim.water_jump_needs_depth": "Для прыжка в воде нужна глубина",
-  "amendments.configuration.treading_water_swim.water_jump_needs_depth.description": "В воде можно оттолкнуться вверх, только если вода доходит хотя бы до груди или рядом есть уступ."
+  "amendments.configuration.treading_water_swim.water_jump_needs_depth.description": "В воде можно оттолкнуться вверх, только если вода доходит хотя бы до груди или рядом есть уступ.",
+  "item.amendments.dye_bottle.navy": "Тёмно-синий",
+  "item.amendments.dye_bottle.rose": "Розовый",
+  "item.amendments.dye_bottle.tan": "Светло-коричневый"
 }

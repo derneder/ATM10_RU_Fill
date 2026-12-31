@@ -162,5 +162,20 @@
   "tag.mekanism.chemical.mekanism.fusion_fuel": "Д-Т топливо",
   "tag.mekanism.chemical.mekanism.tritium": "Тритий",
   "tag.fluid.c.deuterium": "Дейтерий",
-  "tag.fluid.c.tritium": "Тритий"
+  "tag.fluid.c.tritium": "Тритий",
+  "block.mekanismgenerators.control_rod_assembly": "Блок управляющих стержней",
+  "description.mekanismgenerators.control_rod_assembly": "Набор стержней для остановки цепной реакции деления. Устанавливается на вершине колонны тепловыделяющих элементов.",
+  "description.mekanismgenerators.fission_fuel_assembly": "Пучок топливных стержней, в которых размещается топливо для ядерного реактора. Тепловыделяющие элементы можно ставить друг на друга.",
+  "description.mekanismgenerators.reactor_glass": "Укреплённое стекло, которое можно использовать в ядерных и термоядерных реакторах, а также в других многоблочных структурах.",
+  "description.mekanismgenerators.saturating_condenser": "Конденсирует отработанный пар промышленной турбины в воду для повторного использования. Такие блоки можно размещать в любом порядке над вращательным комплексом.",
+  "fission.mekanismgenerators.heated_coolant_tank": "Бак нагретого теплоносителя",
+  "fission.mekanismgenerators.heating_rate": "Скорость нагрева: %1$s mB/t",
+  "fission.mekanismgenerators.invalid_bad_control_rod": "Не удалось собрать реактор. Блок управляющих стержней неправильно установлен в точке %1$s.",
+  "fission.mekanismgenerators.invalid_bad_fuel_assembly": "Не удалось собрать реактор. Для управляющего стержня в точке %1$s отсутствует тепловыделяющий элемент.",
+  "fission.mekanismgenerators.invalid_extra_control_rod": "Не удалось собрать реактор. В точке %1$s обнаружен лишний блок управляющих стержней.",
+  "fission.mekanismgenerators.missing_control_rod": "Не удалось собрать реактор. Для тепловыделяющего элемента в точке %1$s отсутствует управляющий стержень.",
+  "fission.mekanismgenerators.port_mode_output_coolant": "выход теплоносителя",
+  "fission.mekanismgenerators.surface_area": "Площадь поверхности топлива: %1$s m2",
+  "item.mekanismgenerators.fusion_fuel_bucket": "Ведро с жидким Д-Т топливом",
+  "item.mekanismgenerators.turbine_blade": "Лопасть турбины"
 }

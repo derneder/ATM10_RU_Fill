@@ -6,5 +6,9 @@
   "farmingforblockheads.configuration.excludedGroups": "Исключённые группы",
   "farmingforblockheads.configuration.excludedGroups.tooltip": "Список групп, которые нужно отключить. Имеет приоритет над includedGroups. Например, 'selling.seeds' уберёт с рынка все семена.",
   "farmingforblockheads.configuration.includedGroups": "Включённые группы",
-  "farmingforblockheads.configuration.includedGroups.tooltip": "Список групп, которые нужно включить. 'default' — псевдоним встроенных групп по умолчанию (selling.seeds, selling.saplings и selling.fertilizers.minecraft)."
+  "farmingforblockheads.configuration.includedGroups.tooltip": "Список групп, которые нужно включить. 'default' — псевдоним встроенных групп по умолчанию (selling.seeds, selling.saplings и selling.fertilizers.minecraft).",
+  "farmingforblockheads.configuration.feedingTroughMaxAnimals": "Максимальное количество животных, питающихся из кормушки.",
+  "farmingforblockheads.configuration.fertilizerBonusCropChance.tooltip": "Шанс получения дополнительного урожая при использовании зелёного удобрения.",
+  "farmingforblockheads.configuration.treatMerchantsLikeBabies.tooltip": "Если включено, торговцы технически считаются детёнышами. Это может помешать злоупотреблениям, связанным с добычей при гибели торговца, например с получением крови.",
+  "tooltip.farmingforblockheads.feeding_trough": "Автоматически кормит находящихся рядом животных, готовых к размножению"
 }

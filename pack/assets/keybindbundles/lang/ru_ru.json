@@ -14,7 +14,7 @@
   "key.keybindbundles.open_screen": "Открыть экран назначения клавиш",
   "keybindbundles.configuration.clipMouseToMenu": "Ограничить курсор границами радиального меню",
   "keybindbundles.configuration.ignoreInvalidKeyChecks": "Игнорировать проверки недопустимых клавиш в #isKeyDown",
-  "keybindbundles.configuration.triggerKeymappingOnRelease": "Срабатывание клавиши под курсором при отпускании набора",
+  "keybindbundles.configuration.triggerKeymappingOnRelease": "Выполнять действие под курсором при отпускании клавиши набора",
   "message.keybindbundles.confirm_deletion": "Вы уверены, что хотите удалить этот набор?",
   "title.keybindbundles.adding_bundle": "Создание нового набора клавиш",
   "title.keybindbundles.confirm_deletion": "Подтверждение удаления",

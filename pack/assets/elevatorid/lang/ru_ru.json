@@ -1,3 +1,6 @@
 {
-  "tag.item.elevatorid.elevators": "Лифты"
+  "tag.item.elevatorid.elevators": "Лифты",
+  "block.elevatorid.elevator_magenta": "Пурпурный лифт",
+  "block.elevatorid.elevator_purple": "Фиолетовый лифт",
+  "itemGroup.elevators_tab": "Лифты"
 }

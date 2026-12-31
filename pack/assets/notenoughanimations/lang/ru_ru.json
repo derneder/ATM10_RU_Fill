@@ -10,10 +10,14 @@
   "text.nea.holdUpItemsMode.CONFIG_INVERTED": "Все, кроме предметов из конфига",
   "text.nea.line.rotationAngle": "Угол поворота",
   "text.nea.maxBlockingAngle": "Угол блокирования",
-  "text.nea.maxBlockingAngle.tooltip": "Задаёт угол блокировки поворота при блокировании. Работает только в режиме «Нет».",
+  "text.nea.maxBlockingAngle.tooltip": "Задаёт угол блокировки поворота при блокировании. Работает только в режиме «Отключено».",
   "text.nea.maxNormalAngle": "Обычный угол",
-  "text.nea.maxNormalAngle.tooltip": "Задаёт обычный угол блокировки поворота. Работает только в режиме «Нет».",
+  "text.nea.maxNormalAngle.tooltip": "Задаёт обычный угол блокировки поворота. Работает только в режиме «Отключено».",
   "text.nea.tab.lantern": "Фонари",
   "text.nea.enable.holdupLockToFP": "Осмотр только от первого лица",
-  "text.nea.enable.holdupLockToFP.tooltip": "Показывать анимацию осмотра предметов только при виде от первого лица."
+  "text.nea.enable.holdupLockToFP.tooltip": "Показывать анимацию осмотра предметов только при виде от первого лица.",
+  "text.nea.enable.offhandhiding.tooltip": "Скрывает предмет во второй руке при натягивании лука",
+  "text.nea.enable.showlastusedsword.tooltip": "[Устарело и будет удалено! Для этой функции используйте другие моды!] Показывает на персонаже последний использованный меч. Это визуальный эффект, который не учитывает содержимое инвентаря. Пожалуйста, не сообщайте об ошибке, если меч по-прежнему виден после того, как вы его выбросили или убрали в сундук.",
+  "text.nea.holdUpTarget.tooltip": "Куда направлен предмет при осмотре",
+  "text.nea.ladderAnimationArmHeight.tooltip": "Высота рук при лазании по лестнице"
 }

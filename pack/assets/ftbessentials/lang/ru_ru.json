@@ -1,0 +1,8 @@
+{
+  "ftbessentials.home.show_home": "%s: на расстоянии %s",
+  "ftbessentials.muted.muted": "Игрок %s лишён права писать в чат по решению %s. Срок: %s",
+  "ftbessentials.muted.unmuted": "Игрок %s снова может писать в чат. Запрет снял %s.",
+  "ftbessentials.near.players_within": "%s игрок(ов) в радиусе %s м",
+  "ftbessentials.teleport.notify": "Телепортация через %s с",
+  "ftbessentials.unknown_dest": "Неизвестное место назначения!"
+}

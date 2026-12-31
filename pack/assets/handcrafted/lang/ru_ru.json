@@ -1,4 +1,22 @@
 {
   "block.handcrafted.birch_shelf": "Берёзовая полка",
-  "tooltip.handcrafted.shift_description": "Удерживайте SHIFT для подробностей"
+  "tooltip.handcrafted.shift_description": "Удерживайте SHIFT для подробностей",
+  "item.handcrafted.light_blue_cushion": "Голубая подушка",
+  "item.handcrafted.light_blue_sheet": "Голубая простыня",
+  "painting.handcrafted.beach_sunrise_left.title": "Восход на пляже (левая часть)",
+  "painting.handcrafted.beach_sunrise_right.title": "Восход на пляже (правая часть)",
+  "painting.handcrafted.broken_birches_left_sidepanel.title": "Сломанные берёзы (левая панель)",
+  "painting.handcrafted.broken_birches_right_sidepanel.title": "Сломанные берёзы (правая панель)",
+  "painting.handcrafted.green_woods.title": "Зелёный лес",
+  "painting.handcrafted.marigold_meadows.title": "Луга с бархатцами",
+  "painting.handcrafted.misty_mountains.title": "Туманные горы",
+  "painting.handcrafted.safari_sunset.title": "Закат на сафари",
+  "painting.handcrafted.small_safari_sunset.title": "Закат на сафари",
+  "tag.item.handcrafted.fancy_beds": "Изысканные кровати",
+  "tooltip.handcrafted.bed_pillow": "Щелкните правой кнопкой мыши с подушкой в руке, чтобы изменить цвет подушки кровати.",
+  "tooltip.handcrafted.bed_sheet": "Щелкните правой кнопкой мыши с простынёй в руке, чтобы сменить простыни.",
+  "tooltip.handcrafted.counter": "Щелкните правой кнопкой мыши с деревом или камнем в руке, чтобы изменить поверхность стойки.",
+  "tooltip.handcrafted.crockery_combo": "Щелкните правой кнопкой мыши по тарелке с любым предметом в руке, чтобы положить его на неё.",
+  "tooltip.handcrafted.cushion": "Щелкните правой кнопкой мыши с подушкой в руке, чтобы изменить внешний вид блока.",
+  "tooltip.handcrafted.sheet": "Щелкните правой кнопкой мыши с простынёй в руке, чтобы изменить внешний вид блока."
 }

@@ -33,5 +33,10 @@
   "item.sophisticatedcore.storage.tooltip.fluid_xp": "%s ур. опыта %s",
   "item.sophisticatedcore.storage.tooltip.fluid_xp_with_capacity": "%s / %s ур. опыта %s",
   "sophisticatedcore.configuration.disabledItems": "Отключённые предметы мода",
-  "sophisticatedcore.configuration.disabledItems.tooltip": "Укажите реестровые ID предметов, которые нужно отключить в рецептах и скрыть на вкладках творческого режима. Остальные предметы останутся доступны.\nПример: sophisticatedbackpacks:smelting_upgrade"
+  "sophisticatedcore.configuration.disabledItems.tooltip": "Укажите реестровые ID предметов, которые нужно отключить в рецептах и скрыть на вкладках творческого режима. Остальные предметы останутся доступны.\nПример: sophisticatedbackpacks:smelting_upgrade",
+  "gui.sophisticatedcore.settings.buttons.shift_click_open_tab.on.tooltip": "При нажатии с Shift игра сначала попробует переместить стопку из хранилища или инвентаря в открытую вкладку. Если это невозможно, стопка переместится в инвентарь или хранилище соответственно.",
+  "gui.sophisticatedcore.upgrades.buttons.feed_immediately_when_hurt": "Кормить игрока сразу при получении урона\nПри неполном здоровье настройка уровня голода игнорируется",
+  "gui.sophisticatedcore.upgrades.buttons.hunger_level_any": "Кормить игрока, как только он хоть немного проголодался\n(при этом часть восстанавливаемых едой единиц сытости пропадает)",
+  "gui.sophisticatedcore.upgrades.buttons.hunger_level_full": "Кормить лишь в том случае, когда игрок достаточно голоден\n(без потери единиц сытости, которые восстанавливает еда)",
+  "gui.sophisticatedcore.upgrades.buttons.hunger_level_half": "Кормить лишь в том случае, когда игрок достаточно голоден\n(с потерей не более половины единиц сытости, которые восстанавливает еда)"
 }

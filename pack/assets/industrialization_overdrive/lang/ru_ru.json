@@ -5,7 +5,7 @@
   "item.industrialization_overdrive.upgrade_stacker": "Накопитель улучшений",
   "item.industrialization_overdrive.vajra": "Ваджра",
   "itemGroup.industrialization_overdrive.industrialization_overdrive": "Предметы Industrialization Overdrive",
-  "key.categories.industrialization_overdrive": "Предметы Industrialization Overdrive",
+  "key.categories.industrialization_overdrive": "Industrialization Overdrive",
   "key.industrialization_overdrive.terminal_mode_switch": "Переключить режим строителя мультиблоков",
   "pyro_tier.industrialization_overdrive.modern_industrialization.cupronickel_coil": "Медно-никелевый сплав",
   "pyro_tier.industrialization_overdrive.modern_industrialization.kanthal_coil": "Фехраль",
@@ -46,7 +46,7 @@
   "text.industrialization_overdrive.multiblock_builder_template_copied": "Шаблон скопирован из %s, %s, %s",
   "text.industrialization_overdrive.total_eu_per_tick": "Всего ЭЕ/т: %s",
   "text.industrialization_overdrive.upgrade_stacker_info": "Хранит больше %s улучшений одного типа для машин с пакетной обработкой.",
-  "text.industrialization_overdrive.upgrade_stacker_store": "- %s: убрать все подходящие улучшения из инвентаря",
+  "text.industrialization_overdrive.upgrade_stacker_store": "- %s: поместить все подходящие улучшения из инвентаря в накопитель",
   "text.industrialization_overdrive.upgrade_stacker_take_all": "- %s + %s: извлечь все улучшения",
   "text.industrialization_overdrive.vajra_silk_touch_info": "Шёлковое касание: %s",
   "text.industrialization_overdrive.vajra_speed_changed": "Скорость изменена: %d.",
@@ -111,5 +111,5 @@
   "text.industrialization_overdrive.me_hatch_storage_mode_state": "Режим хранения: %s",
   "text.industrialization_overdrive.mixed_input_hatch": "Смешанный шлюз ввода",
   "text.industrialization_overdrive.mixed_output_hatch": "Смешанный шлюз вывода",
-  "text.industrialization_overdrive.multiblock_builder_outside_build_height": "Блок в точке %s нельзя установить за пределами допустимой высоты строительства."
+  "text.industrialization_overdrive.multiblock_builder_outside_build_height": "Точка %s находится за пределами допустимой высоты строительства, поэтому блок нельзя установить."
 }

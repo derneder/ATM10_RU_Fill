@@ -255,5 +255,6 @@
   "moonlight.config.common.y": "Y",
   "moonlight.config.common.z": "Z",
   "gui.moonlight.config.general": "Основное",
-  "tag.item.moonlight.non_recolorable": "Не перекрашивается"
+  "tag.item.moonlight.non_recolorable": "Не перекрашивается",
+  "item.minecraft.potion_lingering": "Оседающее зелье"
 }

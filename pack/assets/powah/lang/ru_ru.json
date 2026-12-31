@@ -10,5 +10,11 @@
   "tag.item.c.raw_uraninite_ores": "Неочищенный уранинит",
   "tag.item.c.regular_ices": "Лёд",
   "tag.item.c.uraninite_blocks": "Уранинитовые блоки",
-  "tag.item.c.uraninite_ores": "Уранинитовые руды"
+  "tag.item.c.uraninite_ores": "Уранинитовые руды",
+  "info.powah.fuel.consumption": "Расход топлива",
+  "info.powah.gen.mode": "Автоматический режим",
+  "info.powah.generation.factor": "Множитель выработки",
+  "info.powah.new.capacity": "Новая ёмкость: %s FE",
+  "info.powah.new.energy": "Новый запас энергии: %s FE",
+  "info.powah.production": "Выработка"
 }

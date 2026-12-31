@@ -12,5 +12,12 @@
   "infobook.cyclopscore.keybinding": "Привязка клавиш",
   "infobook.cyclopscore.keybindings": "Привязки клавиш",
   "itemGroup.cyclopscore": "Cyclops Core",
-  "_comment": "# Ванильные дополнения"
+  "_comment": "# Ванильные дополнения",
+  "chat.cyclopscore.command.invalidSubcommand": "Недопустимая подкоманда",
+  "multiblock.cyclopscore.error.blockCount.exact": "Ожидалось ровно %s блоков типа «%s», найдено %s.",
+  "multiblock.cyclopscore.error.blockCount.max": "Ожидалось не более %s блоков типа «%s», найдено %s.",
+  "multiblock.cyclopscore.error.blockCount.min": "Ожидалось не менее %s блоков типа «%s», найдено %s.",
+  "multiblock.cyclopscore.error.size.cube": "Размеры %s не образуют куб, поскольку длины сторон различаются.",
+  "multiblock.cyclopscore.error.size.max": "Обнаружены размеры %s, тогда как ожидалось не более %s.",
+  "multiblock.cyclopscore.error.size.min": "Обнаружены размеры %s, тогда как ожидалось не менее %s."
 }

@@ -1,0 +1,17 @@
+{
+  "block.quarryplus.replacer": "Заменитель блоков для карьера",
+  "item.quarryplus.fuel_module_normal": "Топливный модуль карьера",
+  "item.quarryplus.replacer_module": "Модуль замены блоков для карьера",
+  "nei.handler.qpusage": "Использование машин QuarryPlus",
+  "pp.list.setting": "Упорядоченный список жидкостей, которые может откачивать улучшенная помпа. Направление:",
+  "quarryplus.chat.filler_mode": "Режим рамки",
+  "quarryplus.chat.marker_area": "Область этого маркера:",
+  "quarryplus.chat.pump_mapping": "---- Соответствие направлений и жидкостей",
+  "quarryplus.gui.adv_quarry.area_frame": "Рамка области",
+  "quarryplus.gui.adv_quarry.ready_to_start": "Готово к запуску",
+  "quarryplus.tooltip.advpump": "Это автономная помпа.%1$sУстановите её над блоком жидкости.",
+  "quarryplus.tooltip.blockpump": "Этот блок служит дополнением для %1$s.%2$sУстановите его рядом с %1$s.",
+  "quarryplus.tooltip.quarry_screen.bedrock_toggle": "Нажмите ПКМ по карьеру с модулем удаления бедрока, чтобы включить или выключить эту функцию",
+  "tof.bottom": "Перейти к концу списка",
+  "tof.top": "Перейти к началу списка"
+}

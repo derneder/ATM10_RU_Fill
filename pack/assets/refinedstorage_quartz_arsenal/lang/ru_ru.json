@@ -1,0 +1,6 @@
+{
+  "key.refinedstorage_quartz_arsenal.open_wireless_crafting_grid": "Открыть беспроводной терминал создания",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.autocraftingEnergyUsage.tooltip": "Энергия, используемая для автокрафта ресурса в беспроводном терминале создания.",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.clearMatrixEnergyUsage": "Энергия, используемая для очистки сетки крафта",
+  "text.autoconfig.refinedstorage_quartz_arsenal.option.wirelessCraftingGrid.clearMatrixEnergyUsage.tooltip": "Энергия, используемая для очистки сетки крафта в беспроводном терминале создания."
+}

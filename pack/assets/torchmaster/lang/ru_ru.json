@@ -8,5 +8,10 @@
   "screen.torchmaster.volume_gui.range": "Дальность в каждом направлении: §a%s§r бл.",
   "screen.torchmaster.volume_gui.title": "Отображение области действия Torchmaster",
   "screen.torchmaster.volume_gui.toggle_off": "Включить отображение области",
-  "screen.torchmaster.volume_gui.toggle_on": "Выключить отображение области"
+  "screen.torchmaster.volume_gui.toggle_on": "Выключить отображение области",
+  "block.torchmaster.dreadlamp.tooltip": "Предотвращает естественное появление пассивных мобов в большом радиусе вокруг лампы, в том числе спрутов, летучих мышей и оцелотов",
+  "block.torchmaster.megatorch.tooltip": "Предотвращает естественное появление враждебных мобов в большом радиусе вокруг факела",
+  "command.torchmaster.entity_dump.completed": "Список сущностей сохранён в файл журнала",
+  "command.torchmaster.torch_list.completed": "Список факелов сохранён в файл журнала",
+  "text.config.torchmaster-config.option.blockVillageSieges.tooltip": "Если этот параметр включён, мегафакел предотвращает осады деревень зомби"
 }

@@ -1,0 +1,14 @@
+{
+  "Bastions, Evil, and Bones...": "Бастионы, зло и кости…",
+  "Enter an Overworld City": "Побывайте в городе Верхнего мира",
+  "Find all new Temples!": "Найдите все новые храмы!",
+  "Find all new Witch Huts!": "Найдите все новые хижины ведьм!",
+  "Find an End themed Ruined Portal!": "Найдите разрушенный портал в стиле Энда!",
+  "Overworld City Map": "Карта города Верхнего мира",
+  "repurposed_structures.midnightconfig.blacklistedRSLoottablesFromImportingModdedItems": "Таблицы добычи Repurposed Structures, для которых отключён импорт предметов из других модов",
+  "repurposed_structures.midnightconfig.blacklistedRSLoottablesFromImportingModdedItems.tooltip": "Добавьте идентификаторы таблиц добычи Repurposed Structures,\nдля которых нужно отключить автоматический импорт предметов из других модов.\nРазделите несколько идентификаторов запятой.\nНапример:\n\"repurposed_structures:chests/mansions/birch,\nrepurposed_structures:chests/mineshafts/jungle\"",
+  "repurposed_structures.midnightconfig.importModdedItems": "Импорт предметов из модов",
+  "repurposed_structures.midnightconfig.importModdedItems.tooltip": "Переносит предметы из модов, добавленные в таблицы добычи ванильных структур,\nв таблицы добычи Repurposed Structures.\nНапример, в снежной пирамиде будут встречаться все предметы из модов,\nкоторые можно найти в ванильной пустынной пирамиде.",
+  "structure.repurposed_structures.city_overworld": "Город Верхнего мира",
+  "structure.repurposed_structures.witch_hut_dark_forest": "Хижина ведьмы тёмного леса"
+}

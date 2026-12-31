@@ -3,5 +3,10 @@
   "misc.apothic_spawners.on": "%s: вкл.",
   "stat.apothic_spawners.youthful": "Молодость",
   "stat.apothic_spawners.youthful.desc": "Рассадник по возможности всегда призывает детёнышей",
-  "info.apothic_spawners.capturing": "Благодаря зачарованию «Захват» из монстров могут выпадать их яйца призыва.\\n \\nШанс выпадения: %s%% за уровень"
+  "info.apothic_spawners.capturing": "Благодаря зачарованию «Захват» из монстров могут выпадать их яйца призыва.\\n \\nШанс выпадения: %s%% за уровень",
+  "advancements.apothic_spawners.playerrange.desc": "Увеличьте радиус активации рассадника игроком до 48",
+  "advancements.apothic_spawners.players.desc": "Сделайте так, чтобы рассадник мог работать без игроков поблизости",
+  "stat.apothic_spawners.max_nearby_entities.desc": "Максимальное количество существ, которое может находиться поблизости",
+  "stat.apothic_spawners.redstone_control.desc": "Рассадник требует сигнал редстоуна для активации",
+  "stat.apothic_spawners.spawn_range.desc": "Радиус появления мобов (в блоках)"
 }

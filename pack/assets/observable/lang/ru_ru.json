@@ -3,5 +3,10 @@
   "text.observable.announce": "В этой сборке есть Observable для поиска источников лагов. Как им пользоваться, смотрите здесь: %s.",
   "text.observable.cmd": "Observable — серверный профилировщик сущностей, который помогает выяснить, что вызывает лаги на сервере. Подробнее: %s.",
   "text.observable.docs": "Вики",
-  "text.observable.minRate": "Минимальная нагрузка для отображения (мкс/т):"
+  "text.observable.minRate": "Минимальная нагрузка для отображения (мкс/т):",
+  "key.observable.profile": "Открыть окно анализа нагрузки",
+  "text.observable.maxBlockDist": "Макс. дальность отображения меток блоков (в блоках):",
+  "text.observable.maxEntityDist": "Макс. дальность отображения меток сущностей (в блоках):",
+  "text.observable.sampler": "Анализ с семплером (повышает нагрузку)",
+  "text.observable.unimplemented": "Не реализовано!"
 }

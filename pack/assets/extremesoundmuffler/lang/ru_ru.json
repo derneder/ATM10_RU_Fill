@@ -41,7 +41,7 @@
   "main_screen.btn.csl.recent": "Недавние",
   "main_screen.btn.csl.tooltip": "Показаны звуки: %s",
   "main_screen.btn.delete.anchor": "Удалить якорь",
-  "main_screen.btn.delete.list": "Удалить список заглушённых",
+  "main_screen.btn.delete.list": "Удалить список заглушённых звуков",
   "main_screen.btn.delete.sounds": "Удалить заглушённые звуки",
   "main_screen.btn.next_sounds": "Следующие звуки",
   "main_screen.btn.previous_sounds": "Предыдущие звуки",

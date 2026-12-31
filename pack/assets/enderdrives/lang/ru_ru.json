@@ -97,5 +97,6 @@
   "tooltip.enderdrives.fluidenderdisk.disabled": "§cЭтот жидкостный эндер-диск отключён на сервере.",
   "tooltip.enderdrives.partitioned_fluid": "§7Разметка: §fжидкостей — %s",
   "tooltip.enderdrives.partitioned_item": "§7Разметка: §fпредметов — %s",
-  "tooltip.enderdrives.tape.duplicate_sleep": "Неактивен: в этой МЭ-сети уже активна другая копия этого дискового накопителя."
+  "tooltip.enderdrives.tape.duplicate_sleep": "Неактивен: в этой МЭ-сети уже активна другая копия этого дискового накопителя.",
+  "tooltip.enderdrives.types": "%s§7 из §9%s§7 видов"
 }

@@ -1,3 +1,9 @@
 {
-  "mcwdoors.garage.desc": "Ставьте только одну на потолок; при открытии она опустится вниз"
+  "mcwdoors.garage.desc": "Ставьте только одну на потолок; при открытии она опустится вниз",
+  "item.mcwdoors.print_acacia": "Дизайн тропической двери",
+  "item.mcwdoors.print_bamboo": "Дизайн решётчатой двери",
+  "item.mcwdoors.print_birch": "Дизайн бумажной двери",
+  "item.mcwdoors.print_dark_oak": "Дизайн четырёхпанельной двери",
+  "item.mcwdoors.print_oak": "Дизайн классической двери",
+  "item.mcwdoors.print_spruce": "Дизайн коттеджной двери"
 }

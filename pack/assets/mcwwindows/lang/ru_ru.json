@@ -1,3 +1,26 @@
 {
-  "itemGroup.mcwwindows": "Окна Macaw's"
+  "itemGroup.mcwwindows": "Окна Macaw's",
+  "block.mcwwindows.acacia_louvered_shutter": "Акациевая жалюзийная ставня",
+  "block.mcwwindows.andesite_louvered_shutter": "Андезитовая жалюзийная ставня",
+  "block.mcwwindows.birch_louvered_shutter": "Берёзовая жалюзийная ставня",
+  "block.mcwwindows.blackstone_brick_arrow_slit": "Бойница из чернитного кирпича",
+  "block.mcwwindows.cherry_louvered_shutter": "Вишнёвая жалюзийная ставня",
+  "block.mcwwindows.cobblestone_arrow_slit": "Бойница из булыжника",
+  "block.mcwwindows.crimson_louvered_shutter": "Багровая жалюзийная ставня",
+  "block.mcwwindows.dark_oak_louvered_shutter": "Жалюзийная ставня из тёмного дуба",
+  "block.mcwwindows.dark_prismarine_brick_arrow_slit": "Бойница из тёмного призмаринового кирпича",
+  "block.mcwwindows.diorite_louvered_shutter": "Диоритовая жалюзийная ставня",
+  "block.mcwwindows.ender_brick_arrow_slit": "Бойница из эндернякового кирпича",
+  "block.mcwwindows.granite_louvered_shutter": "Гранитная жалюзийная ставня",
+  "block.mcwwindows.jungle_louvered_shutter": "Жалюзийная ставня из тропического дерева",
+  "block.mcwwindows.mangrove_louvered_shutter": "Мангровая жалюзийная ставня",
+  "block.mcwwindows.mud_brick_arrow_slit": "Бойница из саманного кирпича",
+  "block.mcwwindows.nether_brick_arrow_slit": "Бойница из незерского кирпича",
+  "block.mcwwindows.oak_louvered_shutter": "Дубовая жалюзийная ставня",
+  "block.mcwwindows.prismarine_brick_arrow_slit": "Бойница из призмаринового кирпича",
+  "block.mcwwindows.spruce_louvered_shutter": "Еловая жалюзийная ставня",
+  "block.mcwwindows.stone_brick_arrow_slit": "Бойница из каменного кирпича",
+  "block.mcwwindows.warped_louvered_shutter": "Искажённая жалюзийная ставня",
+  "subtitle.mcwwindows.bars_close": "Щелчок железной решётки",
+  "subtitle.mcwwindows.bars_open": "Щелчок железной решётки"
 }

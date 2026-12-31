@@ -1,5 +1,6 @@
 {
   "subtitle.cucumber.watering_can": "Лейка",
   "tooltip.cucumber.data_components": "Компоненты данных:",
-  "tooltip.cucumber.fluid_tags": "Теги жидкости:"
+  "tooltip.cucumber.fluid_tags": "Теги жидкости:",
+  "tooltip.cucumber.hold_alt_for_data_components": "Удерживайте ALT, чтобы увидеть компоненты данных."
 }

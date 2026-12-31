@@ -2,5 +2,8 @@
   "key.trashslot.delete_all": "Удалить все предметы этого типа",
   "key.trashslot.toggle_lock": "Заблокировать/разблокировать слот для мусорки",
   "tooltip.trashslot.destroy_item": "Уничтожить предмет",
-  "tooltip.trashslot.trash_item": "Выбросить в мусорку"
+  "tooltip.trashslot.trash_item": "Выбросить в мусорку",
+  "trashslot.configuration.allowDeletionWhileTrashSlotIsInvisible": "Разрешить удаление предметов при скрытом слоте для мусора",
+  "trashslot.configuration.enableDeleteKeysInCreative.tooltip": "Установите true, чтобы клавиши удаления предметов также работали в творческом режиме. В творческом режиме предметы удаляются безвозвратно при любом значении instantDeletion!",
+  "trashslot.configuration.enableHints.tooltip": "TrashSlot покажет подсказку, когда вы впервые скроете слот для мусора или откроете поддерживаемый экран, на котором этот слот можно включить. Чтобы отключить подсказку, установите false."
 }

@@ -1,4 +1,10 @@
 {
   "block.factory_blocks.test_block": "Тестовый блок",
-  "item.factory_blocks.debug": "Отладочный предмет (будет удалён)"
+  "item.factory_blocks.debug": "Отладочный предмет (будет удалён)",
+  "item.factory_blocks.caution.tooltip": "Ржавые подмостки",
+  "item.factory_blocks.fan_four_on.tooltip": "Вентилятор (четырёхсторонний, всегда включён)",
+  "item.factory_blocks.fan_malfunction_on.tooltip": "Вентилятор (неисправный, всегда включён)",
+  "item.factory_blocks.grinder.tooltip": "Точильный станок",
+  "item.factory_blocks.hazard.tooltip": "Жёлто-чёрные предупреждающие полосы",
+  "item.factory_blocks.hazardo.tooltip": "Оранжево-белые предупреждающие полосы"
 }

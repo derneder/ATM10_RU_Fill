@@ -16,5 +16,6 @@
   "messages.compactmachines.solid_wall": "Внимание! Неразрушаема для игроков без творческого режима!",
   "messages.compactmachines.teleport_oob": "Потусторонняя сила препятствует вашей телепортации.",
   "rooms.compactmachines.player_room_info": "Игрок «%1$s» находится внутри комнаты %2$s.",
-  "rooms.errors.compactmachines.cannot_enter": "Вы возитесь с уменьшающим устройством, но безуспешно. Оно отказывается работать."
+  "rooms.errors.compactmachines.cannot_enter": "Вы возитесь с уменьшающим устройством, но безуспешно. Оно отказывается работать.",
+  "gamerule.compactmachines.damage_psd_on_exit": "Повреждать ПУУ при выходе"
 }

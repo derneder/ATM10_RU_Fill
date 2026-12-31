@@ -1,0 +1,11 @@
+{
+  "text.autoconfig.bettermineshafts-fabric-1_21.option.maxY": "Максимальная координата по оси Y",
+  "text.autoconfig.bettermineshafts-fabric-1_21.option.maxY.@Tooltip": "Максимальная высота пола шахты.",
+  "text.autoconfig.bettermineshafts-fabric-1_21.option.minY.@Tooltip": "Минимальная высота пола шахты.",
+  "text.autoconfig.bettermineshafts-fabric-1_21.option.ores.@Tooltip[1]": "УБЕДИТЕСЬ, ЧТО СУММА ВСЕХ ЗНАЧЕНИЙ РАВНА 100,",
+  "text.autoconfig.bettermineshafts-fabric-1_21.option.ores.cobble": "Шанс появления булыжника (пустое месторождение)",
+  "text.autoconfig.bettermineshafts-fabric-1_21.option.ores.cobble.@Tooltip": "Процентная вероятность того, что месторождение будет состоять только из булыжника.",
+  "text.autoconfig.bettermineshafts-fabric-1_21.option.spawnRates.mainShaftTntMinecartSpawnRate.@Tooltip": "Частота появления вагонеток с динамитом в главной шахте.",
+  "text.autoconfig.bettermineshafts-fabric-1_21.option.spawnRates.smallShaftPieceChainLength": "Число участков в малой шахте",
+  "text.autoconfig.bettermineshafts-fabric-1_21.option.spawnRates.smallShaftTntMinecartSpawnRate.@Tooltip": "Частота появления вагонеток с динамитом в малых шахтах."
+}

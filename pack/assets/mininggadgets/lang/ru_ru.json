@@ -19,5 +19,11 @@
   "mininggadgets.tooltip.screen.sizemode.normal": "Обычный режим",
   "mininggadgets.tooltip.screen.sizemode.pathway": "2 вниз (дорожки)",
   "tooltop.mininggadgets.paver": "Прокладывает дорожку под вами во время копания",
-  "tooltop.mininggadgets.size": "Позволяет копать с большим радиусом"
+  "tooltop.mininggadgets.size": "Позволяет копать с большим радиусом",
+  "mininggadgets.tooltip.item.show_upgrades": "Удерживайте Shift, чтобы посмотреть улучшения",
+  "tooltop.mininggadgets.efficiency": "Накладывает «Эффективность» на Горный гаджет",
+  "tooltop.mininggadgets.fortune": "Накладывает «Удачу» на Горный гаджет",
+  "tooltop.mininggadgets.magnet": "Отправляет добычу из разрушенных блоков прямо в ваш инвентарь",
+  "tooltop.mininggadgets.range": "Увеличивает дальность на 5 блоков с каждым уровнем",
+  "tooltop.mininggadgets.silk": "Накладывает «Шёлковое касание» на Горный гаджет"
 }

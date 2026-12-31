@@ -6,5 +6,8 @@
   "text.autoconfig.betterendisland-fabric-1_21.option.general.spawnCentralTowerOnResummon": "Восстанавливать центральную башню при повторном призыве",
   "text.autoconfig.betterendisland-fabric-1_21.option.general.spawnCentralTowerOnResummon.@Tooltip": "Должна ли центральная башня восстанавливаться в Энде при повторном призыве Эндер-дракона",
   "text.autoconfig.betterendisland-fabric-1_21.option.general.useVanillaEndGateways": "Создавать ванильные врата Энда",
-  "text.autoconfig.betterendisland-fabric-1_21.option.general.useVanillaEndGateways.@Tooltip": "Создавать ли в Энде ванильные врата вместо обновлённых"
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.useVanillaEndGateways.@Tooltip": "Создавать ли в Энде ванильные врата вместо обновлённых",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.resummonedDragonDropsEgg": "Яйцо за победу над повторно призванным драконом",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.resummonedDragonDropsEgg.@Tooltip": "Выпадает ли яйцо Эндер-дракона после каждой победы над ним.",
+  "text.autoconfig.betterendisland-fabric-1_21.option.general.useVanillaSpawnPlatform.@Tooltip": "Должна ли в Энде появляться ванильная обсидиановая площадка вместо обновлённой."
 }

@@ -1,4 +1,10 @@
 {
   "info.lollipop.fe.pet.tick": "%s FE/т",
-  "info.lollipop.mb.pet.tick": "%s мБ/т"
+  "info.lollipop.mb.pet.tick": "%s мБ/т",
+  "info.lollipop.clear": "Очистить",
+  "info.lollipop.io.mode.all": "Принимать/отдавать",
+  "info.lollipop.max.channels": "Макс. каналов: %s",
+  "info.lollipop.stored": "В запасе",
+  "info.lollipop.using": "Расход",
+  "wiki.lollipop.welcome_back": "С возвращением, %s"
 }

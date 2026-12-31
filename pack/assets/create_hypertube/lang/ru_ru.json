@@ -38,5 +38,6 @@
   "hypertube.hud.splitter.left": "Налево",
   "hypertube.hud.splitter.right": "Направо",
   "item.create_hypertube.hypertube_funnel.tooltip.placement": "Нельзя разместить в мире.",
-  "item.create_hypertube.hypertube_funnel.tooltip.recipe": "Используется только для крафта."
+  "item.create_hypertube.hypertube_funnel.tooltip.recipe": "Используется только для крафта.",
+  "block.hypertube.hyper_entrance.sneak_to_enter": "Присядьте, чтобы войти"
 }

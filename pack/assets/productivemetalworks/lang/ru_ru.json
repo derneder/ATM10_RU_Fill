@@ -1,0 +1,22 @@
+{
+  "block.productivemetalworks.powered_heating_coil": "Электрическая нагревательная катушка",
+  "book.productivemetalworks.intro_page.metalworks": "Добро пожаловать в Productive Metalworks, мод по мотивам плавильни из Tinkers’ Construct. Здесь много общего с ней, хотя есть и отличия. Мод добавляет только литейную и НЕ ПРЕДНАЗНАЧЕН для изготовления инструментов.",
+  "book.productivemetalworks.intro_page.sgearmetalworks": "Добро пожаловать в Productive Metalworks, мод по мотивам плавильни из Tinkers’ Construct. Здесь много общего с ней, хотя есть и отличия. Мод не добавляет инструментов и оружия. Он совместим с Silent Gear и меняет способ получения деталей экипировки. Подробнее в разделе $(l:sgear)«Silent Gear»$(/l).",
+  "book.productivemetalworks.intro_page.structure": "Нижний слой литейной должен состоять из нагревательных катушек. Они обеспечивают её нагрев. Угловые блоки литейной необязательны.$(br)По умолчанию при переплавке сырой руды литейная даёт вдвое больше металла. Скорость плавления зависит от топлива. Все рецепты плавления можно посмотреть в JEI.",
+  "productivebees.ingredient.description.allthemodium_bee": "Чтобы получить эту пчелу, вам нужно найти рецепт её яйца призыва.",
+  "productivebees.ingredient.description.brass_bee": "Чтобы получить эту пчелу, вам нужно найти рецепт её яйца призыва.",
+  "productivebees.ingredient.description.bronze_bee": "Чтобы получить эту пчелу, вам нужно найти рецепт её яйца призыва.",
+  "productivebees.ingredient.description.constantan_bee": "Чтобы получить эту пчелу, вам нужно найти рецепт её яйца призыва.",
+  "productivebees.ingredient.description.electrum_bee": "Чтобы получить эту пчелу, вам нужно найти рецепт её яйца призыва.",
+  "productivebees.ingredient.description.enderium_bee": "Чтобы получить эту пчелу, вам нужно найти рецепт её яйца призыва.",
+  "productivebees.ingredient.description.invar_bee": "Чтобы получить эту пчелу, вам нужно найти рецепт её яйца призыва.",
+  "productivebees.ingredient.description.lumium_bee": "Чтобы получить эту пчелу, вам нужно найти рецепт её яйца призыва.",
+  "productivebees.ingredient.description.signalum_bee": "Чтобы получить эту пчелу, вам нужно найти рецепт её яйца призыва.",
+  "productivebees.ingredient.description.soul_lava_bee": "Чтобы получить эту пчелу, вам нужно найти рецепт её яйца призыва.",
+  "productivebees.ingredient.description.steel_bee": "Чтобы получить эту пчелу, вам нужно найти рецепт её яйца призыва.",
+  "productivebees.ingredient.description.unobtainium_bee": "Чтобы получить эту пчелу, вам нужно найти рецепт её яйца призыва.",
+  "productivebees.ingredient.description.vibranium_bee": "Чтобы получить эту пчелу, вам нужно найти рецепт её яйца призыва.",
+  "productivemetalworks.ponder.foundry_smelting.text_1": "Чтобы добавить предметы в литейную, вы можете либо поместить их через интерфейс контроллера...",
+  "productivemetalworks.unit.nugget.multiple": "%s самородков",
+  "productivemetalworks.unit.nugget.single": "%s самородок"
+}

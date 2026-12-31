@@ -90,7 +90,7 @@
   "item.forbidden_arcanus.enhancer.artisan_relic.clibano": "Позволяет создавать новые сплавы.",
   "item.forbidden_arcanus.enhancer.artisan_relic.hephaestus_forge": "Экономит много опыта.",
   "item.forbidden_arcanus.enhancer.clibano_effect": "Эффект в клибано:",
-  "item.forbidden_arcanus.enhancer.crescent_moon.hephaestus_forge": "Снижает требуемый ореал в зависимости от времени суток.",
+  "item.forbidden_arcanus.enhancer.crescent_moon.hephaestus_forge": "Снижает необходимое количество ореала в зависимости от времени суток.",
   "item.forbidden_arcanus.enhancer.crimson_stone.clibano": "Использованные души горят дольше. (Скоро)",
   "item.forbidden_arcanus.enhancer.crimson_stone.hephaestus_forge": "Значительно уменьшает количество требуемых душ.",
   "item.forbidden_arcanus.enhancer.divine_pact.hephaestus_forge": "Позволяет создавать небесные предметы.",
@@ -120,7 +120,7 @@
   "item.forbidden_arcanus.smithing_template.darkstone_upgrade.ingredients": "Предмет-модификатор",
   "item.forbidden_arcanus.soul_binding_crystal": "Кристалл привязки души",
   "item.forbidden_arcanus.soul_crimson_stone": "Багровый камень душ",
-  "item.forbidden_arcanus.splash_aureal_bottle": "Взрывная ореаловная бутылка",
+  "item.forbidden_arcanus.splash_aureal_bottle": "Взрывная бутылка ореала",
   "item.forbidden_arcanus.stored_entity": "Сущность: %s",
   "item.forbidden_arcanus.stored_entity.with_name": "Сущность: %s (%s)",
   "item.forbidden_arcanus.terrastomp_prism": "Призма земной поступи",
@@ -139,5 +139,7 @@
   "modifier.forbidden_arcanus.magnetized": "Намагниченный",
   "modifier.forbidden_arcanus.soulbound": "Привязанный к душе",
   "upgrade.forbidden_arcanus.darkstone_upgrade": "Применить модификатор предмета",
-  "tooltip.forbidden_arcanus.essence.storage_format": "%s / %s"
+  "tooltip.forbidden_arcanus.essence.storage_format": "%s / %s",
+  "item.forbidden_arcanus.aureal_bottle": "Бутылка ореала",
+  "item.forbidden_arcanus.spawner_scrap": "Осколок рассадника монстров"
 }

@@ -17,5 +17,9 @@
   "craftingtweaks.configuration.common.compressDenylist.tooltip": "Список записей modid:name, которые не будут создаваться клавишей сжатия.",
   "craftingtweaks.configuration.common.compressRequiresCraftingGrid": "Сжатие только в сетке крафта",
   "craftingtweaks.configuration.common.compressRequiresCraftingGrid.tooltip": "Установите false, если хотите, чтобы сжатие/распаковка работали вне интерфейсов крафта (работает в инвентаре игрока, только если мод установлен на сервере)",
-  "key.craftingtweaks.transfer_stack": "Перенести в сетку крафта"
+  "key.craftingtweaks.transfer_stack": "Перенести в сетку крафта",
+  "key.craftingtweaks.compress_all": "Сжать всё",
+  "key.craftingtweaks.compress_one": "Сжать предмет",
+  "key.craftingtweaks.compress_stack": "Сжать стак",
+  "key.craftingtweaks.rotate_counter_clockwise": "Повернуть сетку (против часовой стрелки)"
 }

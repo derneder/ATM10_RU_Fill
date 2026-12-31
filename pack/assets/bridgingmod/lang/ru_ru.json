@@ -5,5 +5,13 @@
   "config.bridgingmod.option.minBridgeDistanceHorizontal.description.0": "Насколько далеко от вас по горизонтали должен быть блок, чтобы от него можно было строить мост.",
   "config.bridgingmod.option.minBridgeDistanceVertical": "Мин. расстояние по вертикали",
   "config.bridgingmod.option.minBridgeDistanceVertical.description.0": "Насколько далеко от вас по вертикали должен быть блок, чтобы от него можно было строить мост.",
-  "config.bridgingmod.value.percentage": "%1$.2f ％"
+  "config.bridgingmod.value.percentage": "%1$.2f ％",
+  "config.bridgingmod.category.debug.tooltip": "Функции, которые пригодятся разработчикам и могут быть полезны вам.",
+  "config.bridgingmod.option.enableBridgingAssist.description.0": "Включить строительство мостов как в Bedrock Edition? От этого параметра зависит работа большинства функций мода.\n",
+  "config.bridgingmod.option.enableNonSolidReplace.description.0": "При строительстве мостов можно заменять блоки, допускающие замену, например высокую траву и воду.",
+  "config.bridgingmod.option.perspectiveLock.description.1": "Если вы используете 'Free Look' или 'Better Third Person' и вам не нравится поведение по умолчанию, попробуйте изменить этот параметр.",
+  "config.bridgingmod.option.showOutline.description.0": "При строительстве моста контур показывает, куда встанет следующий блок. Он выглядит как обычный контур выделения блока.",
+  "config.bridgingmod.option.supportedBridgeAxes.description.0": "Хотите строить мосты только по горизонтали, как в Bedrock Edition? Этот параметр позволяет выбрать оси, вдоль которых можно размещать блоки.",
+  "config.bridgingmod.option.supportedBridgeAxesWhenCrouched.description.0": "См. параметр «Ось мостового соединения». Эта настройка задаёт допустимые оси, пока вы крадётесь.\n",
+  "enum.bridgingmod.source_perspective.always_eyeline": "Только направление взгляда"
 }

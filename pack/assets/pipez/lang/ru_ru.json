@@ -1,0 +1,7 @@
+{
+  "tooltip.pipez.distribution.furthest": "Сначала дальние",
+  "tooltip.pipez.distribution.nearest": "Сначала ближние",
+  "tooltip.pipez.filter.item_tag.description": "Теги с префиксом # или ID предмета",
+  "tooltip.pipez.rate.energy": "Передаёт %s FE каждый тик",
+  "tooltip.pipez.wrench": "Нажмите на трубу, чтобы настроить"
+}

@@ -1,3 +1,6 @@
 {
-  "solcarrot.networking.food_list_message.failed": "Не удалось синхронизировать список еды! %s"
+  "solcarrot.networking.food_list_message.failed": "Не удалось синхронизировать список еды! %s",
+  "command.solcarrot.foodlist.size.desc.foods_eaten.plural": "Вы попробовали разных видов еды: %s!",
+  "command.solcarrot.foodlist.size.desc.foods_eaten.singular": "Вы попробовали один вид еды!",
+  "command.solcarrot.foodlist.size.desc.milestone.more": "Чтобы увеличить максимальный запас здоровья, попробуйте ещё столько видов еды: %s."
 }

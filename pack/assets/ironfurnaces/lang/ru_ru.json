@@ -70,7 +70,7 @@
   "tooltip.ironfurnaces.augment_blasting": "Разрешает только рецепты обжига.",
   "tooltip.ironfurnaces.augment_factory_con": "-Использует энергию для нагрева вместо топлива.",
   "tooltip.ironfurnaces.augment_factory_pro": "+Превращает печь в фабрику.",
-  "tooltip.ironfurnaces.augment_fuel_con": "-Замедляет время плавки всех рецептов на 25%.",
+  "tooltip.ironfurnaces.augment_fuel_con": "-Замедляет плавку по всем рецептам на 25%.",
   "tooltip.ironfurnaces.augment_fuel_pro": "+Топливо даёт вдвое больше тепла.",
   "tooltip.ironfurnaces.augment_generator_con": "-Печь больше не может переплавлять предметы.",
   "tooltip.ironfurnaces.augment_generator_pro": "+Тепло печи будет производить энергию.",

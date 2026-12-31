@@ -1,3 +1,7 @@
 {
-  "wirelesschargers.item_group": "Беспроводные зарядники"
+  "wirelesschargers.item_group": "Беспроводные зарядники",
+  "wirelesschargers.charger.info.blocks": "Заряжает блоки в области размером %1$dx%1$dx%1$d блоков.",
+  "wirelesschargers.charger.info.players": "Заряжает предметы игроков в области размером %1$dx%1$dx%1$d блоков.",
+  "wirelesschargers.charger.info.transfer_rate_blocks": "Скорость зарядки: %d за блок",
+  "wirelesschargers.charger.info.transfer_rate_players": "Скорость зарядки: %d за игрока"
 }

@@ -4,5 +4,17 @@
   "resourcePack.enderio.athena": "Соединяемые текстуры Ender IO (Athena)",
   "tooltip.enderio.conduit.slot.fluid_filter": "Слот фильтра жидкостей",
   "tooltip.enderio.conduit.slot.item_filter": "Слот фильтра предметов",
-  "tooltip.enderio.conduit.slot.redstone_filter": "Слот редстоун-фильтра"
+  "tooltip.enderio.conduit.slot.redstone_filter": "Слот редстоун-фильтра",
+  "advancements.enderio.rich.description": "Заставь остальных подумать, что ты богат",
+  "advancements.enderio.richer.description": "Заставь остальных подумать, что ты ещё богаче",
+  "gui.enderio.conduit.round_robin.disabled": "Циклическое распределение отключено",
+  "gui.enderio.conduit.round_robin.enabled": "Циклическое распределение включено",
+  "gui.enderio.filter.damage_filter": "Фильтр по износу",
+  "gui.enderio.filter.match_tags": "Учитывать NBT",
+  "item.enderio.redstone_toggle_filter": "Редстоун-фильтр с переключателем",
+  "tooltip.enderio.conduit.fluid.effective_rate": "Эффективная скорость: %s мБ/тик",
+  "tooltip.enderio.conduit.fluid.raw_rate": "Скорость: %s мБ/тик сети",
+  "tooltip.enderio.fluid_tank.contents_tooltip": "%d/%d мБ %s",
+  "tooltip.enderio.tool.void_vial.hint": "Собирает сферы опыта за игрока. Накопленный опыт можно перелить в резервуар или выпить.",
+  "tooltip.enderio.tool.void_vial.stored_experience": "Сохранено: %s уровней + %s ед. опыта"
 }

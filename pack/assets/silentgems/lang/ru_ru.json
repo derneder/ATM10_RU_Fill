@@ -37,5 +37,7 @@
   "trait.silentgems.step_up": "Шаг вверх",
   "trait.silentgems.step_up.desc": "Увеличивает высоту шага",
   "trait.silentgems.twinkletoes": "Лёгкая поступь",
-  "trait.silentgems.twinkletoes.desc": "Увеличивает скорость передвижения крадучись"
+  "trait.silentgems.twinkletoes.desc": "Увеличивает скорость передвижения крадучись",
+  "trait.silentgems.fractal.desc": "По мере износа повышает твёрдость брони, но снижает магическую защиту",
+  "trait.silentgems.leaping.desc": "Увеличивает высоту прыжка и замедляет падение"
 }

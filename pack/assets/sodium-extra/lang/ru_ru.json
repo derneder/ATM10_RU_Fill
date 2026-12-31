@@ -38,7 +38,7 @@
   "options.particles.minecraft.enchant.tooltip": "Летят от книжных полок к чародейским столам.",
   "options.particles.minecraft.enchanted_hit.tooltip": "Появляется при ударе по сущности с некоторыми зачарованиями на урон (например, «Острота», «Небесная кара», «Бич членистоногих» или «Пронзатель»).",
   "options.particles.minecraft.end_rod.tooltip": "Исходит от стержней Энда и тянется за снарядами шалкера.",
-  "options.particles.minecraft.entity_effect.tooltip": "Исходят от обработанных стрел, облаков эффектов, туманных зелий, сотворения заклинаний и многих источников эффектов, кроме маяков и морских источников.",
+  "options.particles.minecraft.entity_effect.tooltip": "Эти частицы испускают стрелы с эффектами, облака эффектов, туманные зелья и многие другие источники эффектов, кроме маяков и морских проводников. Они также появляются при сотворении заклинаний.",
   "options.particles.minecraft.explosion.tooltip": "Появляется при взрывах и от излучателей взрывов. Также возникает при некоторых мощных ударах и в эффектах смерти эндер-дракона.",
   "options.particles.minecraft.explosion_emitter.tooltip": "Появляется во время взрывов.",
   "options.particles.minecraft.falling_dripstone_lava.tooltip": "Появляется, когда капли лавы падают с капельника.",
@@ -239,5 +239,6 @@
   "sodium-extra.units.blocks": "%s бл.",
   "sodium-extra.option.fog_type.render_distance_end": "%s — дальняя граница тумана",
   "sodium-extra.option.fog_type.render_distance_start": "%s — ближняя граница тумана",
-  "sodium-extra.option.fog_type.sky_end": "%s — граница тумана на небе"
+  "sodium-extra.option.fog_type.sky_end": "%s — граница тумана на небе",
+  "sodium-extra.option.fog_type.powder_snow": "Туман в рыхлом снегу"
 }

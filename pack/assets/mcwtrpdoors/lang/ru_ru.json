@@ -1,3 +1,25 @@
 {
-  "block.mcwtrpdoors.bamboo_bark_trapdoor": "Бамбуковый коричневый люк"
+  "block.mcwtrpdoors.bamboo_bark_trapdoor": "Бамбуковый люк с корой",
+  "block.mcwtrpdoors.acacia_bamboo_trapdoor": "Акациевый сетчатый люк",
+  "block.mcwtrpdoors.acacia_bark_trapdoor": "Акациевый люк с корой",
+  "block.mcwtrpdoors.birch_bamboo_trapdoor": "Берёзовый сетчатый люк",
+  "block.mcwtrpdoors.birch_bark_trapdoor": "Берёзовый люк с корой",
+  "block.mcwtrpdoors.cherry_bamboo_trapdoor": "Вишнёвый сетчатый люк",
+  "block.mcwtrpdoors.cherry_bark_trapdoor": "Вишнёвый люк с корой",
+  "block.mcwtrpdoors.crimson_bamboo_trapdoor": "Багровый сетчатый люк",
+  "block.mcwtrpdoors.crimson_bark_trapdoor": "Багровый люк с корой",
+  "block.mcwtrpdoors.dark_oak_bamboo_trapdoor": "Сетчатый люк из тёмного дуба",
+  "block.mcwtrpdoors.dark_oak_bark_trapdoor": "Люк из тёмного дуба с корой",
+  "block.mcwtrpdoors.jungle_bamboo_trapdoor": "Сетчатый люк из тропического дерева",
+  "block.mcwtrpdoors.jungle_bark_trapdoor": "Люк из тропического дерева с корой",
+  "block.mcwtrpdoors.mangrove_bamboo_trapdoor": "Мангровый сетчатый люк",
+  "block.mcwtrpdoors.mangrove_bark_trapdoor": "Мангровый люк с корой",
+  "block.mcwtrpdoors.oak_bamboo_trapdoor": "Дубовый сетчатый люк",
+  "block.mcwtrpdoors.oak_bark_trapdoor": "Дубовый люк с корой",
+  "block.mcwtrpdoors.spruce_bamboo_trapdoor": "Еловый сетчатый люк",
+  "block.mcwtrpdoors.spruce_bark_trapdoor": "Еловый люк с корой",
+  "block.mcwtrpdoors.warped_bamboo_trapdoor": "Искажённый сетчатый люк",
+  "block.mcwtrpdoors.warped_bark_trapdoor": "Искажённый люк с корой",
+  "item.mcwtrpdoors.print_bamboo": "Дизайн сетчатого люка",
+  "item.mcwtrpdoors.print_beach": "Дизайн пляжного люка"
 }

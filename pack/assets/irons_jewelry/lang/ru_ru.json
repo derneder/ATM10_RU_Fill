@@ -41,5 +41,13 @@
   "ui.irons_jewelry.quality.description": "Если %s используется как основная деталь украшения, сила всех бонусов умножается на %s",
   "action.irons_jewelry.apply_effect.description": "(%s %s, %s)",
   "action.irons_jewelry.apply_effect.description_instantaneous": "(%s %s)",
-  "part.irons_jewelry.chain_rhinestone": "Цепочка"
+  "part.irons_jewelry.chain_rhinestone": "Цепочка",
+  "bonus.irons_jewelry.effect_immunity_bonus": "Иммунитет к эффекту",
+  "bonus.irons_jewelry.effect_on_hit_bonus.description": "При получении удара вы получаете %s на %s секунд.",
+  "bonus.irons_jewelry.on_take_damage_bonus": "Действие при получении удара",
+  "bonus.irons_jewelry.on_take_damage_bonus.description": "При получении удара %s.",
+  "bonus.irons_jewelry.trade_discount_bonus.description": "Скидка при торговле: %s предметов.",
+  "bonus.irons_jewelry.trade_discount_bonus.description.singular": "Скидка при торговле: %s предмет.",
+  "damage_type.minecraft.lightning_bolt": "Молния",
+  "tooltip.irons_jewelry.bonus_crafted_header": "Бонусы при изготовлении:"
 }

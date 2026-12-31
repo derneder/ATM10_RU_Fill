@@ -11,5 +11,7 @@
   "tag.item.c.storage_blocks.raw_aluminum": "Блоки хранения необработанного алюминия",
   "tag.item.c.tools.wrench": "Гаечные ключи",
   "unit.xycraft.xynergy": "%s ксинергии",
-  "xycraft.commands.system.frequency": "Частота %s теперь установлена на %s тик(а/ов)"
+  "xycraft.commands.system.frequency": "Частота %s теперь установлена на %s тик(а/ов)",
+  "tag.block.c.ores.xychorium": "Руды ксихория",
+  "tag.item.c.ores.xychorium": "Руды ксихория"
 }

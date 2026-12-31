@@ -1,0 +1,9 @@
+{
+  "advancements.advancedperipherals.nbt_toolkit.description": "Собери хранилище NBT и чтец блоков. Теперь тебе открыты все тайны мира!",
+  "block.advancedperipherals.energy_detector.tooltip": "&7Может обнаружить поток энергии и действует как резистор.",
+  "block.advancedperipherals.inventory_manager.tooltip": "&7Этот блок способен передавать определённые предметы в инвентарь игрока и извлекать их оттуда.",
+  "block.advancedperipherals.nbt_storage.tooltip": "&7Действует как ячейка хранения. Может хранить данные NBT.",
+  "text.advancedperipherals.memory_card.clear": "Карта памяти очищена",
+  "text.advancedperipherals.saddle_turtle.dismount.hint": "Вы управляете %1$s. Нажмите %2$s и %3$s, чтобы спешиться.",
+  "tooltip.advancedperipherals.disabled": "&cЭтот предмет отключён в настройках. Его можно изготовить, но он не будет работать."
+}

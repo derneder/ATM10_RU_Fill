@@ -1,0 +1,4 @@
+{
+  "book.mysticalagriculture.entry.insanium.page.1": "Инсаниевая эссенция на один уровень выше супремиевой. Она нужна для создания культур 6-го уровня. $(br2)У культур 6-го уровня есть особенности: $(br)$(li)Чтобы они росли, под пашней должно находиться $(l:mysticalagriculture:agradditions/cruxes)основание$().$() $(li)При сборе урожая второе семечко никогда не выпадает.$()",
+  "book.mysticalagriculture.entry.insanium.page.2": "$(li)Их $(bold)обычно$() нельзя выращивать с помощью $(l:advances/mystical_fertilizer)Мистического Удобрения$() или $(l:basics/fertilized_essence)Удобряющей эссенции$().$()"
+}

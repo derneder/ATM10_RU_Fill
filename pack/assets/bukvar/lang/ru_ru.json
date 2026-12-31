@@ -23,7 +23,7 @@
   "bukvar.atm10.tooltip.allthemodium.mining_dimension": "§6Также встречается в слое глубинного сланца в Шахтёрском измерении",
   "bukvar.atm10.tooltip.allthemodium.tool": "§7Для добычи нужна незеритовая кирка или лучше",
   "bukvar.atm10.tooltip.artisan_relic": "§aИщите в деревенских мастерских бронника, инструментальщика и оружейника",
-  "bukvar.atm10.tooltip.belt.key": "§7Найдите в управлении действие «Открыть слот инвентарь Пояса»",
+  "bukvar.atm10.tooltip.belt.key": "§7Найдите в настройках управления действие «Открыть инвентарь пояса»",
   "bukvar.atm10.tooltip.belt.slot": "§7Для пояса есть отдельный слот",
   "bukvar.atm10.tooltip.blood_test_tube": "§7Убивайте мобов с пробиркой во второй руке",
   "bukvar.atm10.tooltip.botany_pot.sculk": "§9Для сбора урожая в ботаническом горшке нужна мотыга с «Шёлковым касанием»",
@@ -77,5 +77,5 @@
   "bukvar.atm10.tooltip.vibranium.other": "§bТакже встречается в Другом измерении",
   "bukvar.atm10.tooltip.vibranium.tool": "§7Для добычи нужна всемодиевая кирка или лучше",
   "bukvar.atm10.tooltip.watering_can.disabled": "§cНе работает для фальшивых игроков",
-  "bukvar.atm10.tooltip.watering_can.examples": "§c(Например, для маршрутизаторов и кликеров)"
+  "bukvar.atm10.tooltip.watering_can.examples": "§c(Например, для блоков из Modular Routers, кликеров и других подобных блоков)"
 }

@@ -1,3 +1,10 @@
 {
-  "connectedglass.item_group": "Connected Glass: соединённое стекло"
+  "connectedglass.item_group": "Connected Glass: соединённое стекло",
+  "block.connectedglass.borderless_glass_light_blue": "Соединяемое голубое стекло",
+  "block.connectedglass.borderless_glass_light_blue_pane": "Соединяемая голубая стеклянная панель",
+  "block.connectedglass.clear_glass_light_blue": "Чистое голубое стекло",
+  "block.connectedglass.clear_glass_light_blue_pane": "Чистая голубая стеклянная панель",
+  "block.connectedglass.scratched_glass_light_blue": "Поцарапанное голубое стекло",
+  "block.connectedglass.scratched_glass_light_blue_pane": "Поцарапанная голубая стеклянная панель",
+  "block.connectedglass.tinted_borderless_glass_light_blue": "Тонированное соединяемое голубое стекло"
 }

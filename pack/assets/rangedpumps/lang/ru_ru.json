@@ -1,0 +1,4 @@
+{
+  "block.rangedpumps.pump.state": "%d мБ %s - %d / %d FE",
+  "block.rangedpumps.pump.state_empty": "Пусто - %d / %d FE"
+}

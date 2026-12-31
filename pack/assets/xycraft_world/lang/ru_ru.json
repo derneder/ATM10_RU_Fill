@@ -192,5 +192,10 @@
   "item.xycraft_world.xychorium_gem_green": "Зелёный ксихориевый самоцвет",
   "item.xycraft_world.xychorium_gem_light": "Светлый ксихориевый самоцвет",
   "item.xycraft_world.xychorium_gem_red": "Красный ксихориевый самоцвет",
-  "itemGroup.xycraft_world_tab": "Мир XyCraft"
+  "itemGroup.xycraft_world_tab": "Мир XyCraft",
+  "block.xycraft_world.xychorium_ore_deepslate_red": "Красная ксихориевая руда глубинного сланца",
+  "block.xycraft_world.xychorium_ore_stone_blue": "Синяя ксихориевая руда",
+  "block.xycraft_world.xychorium_ore_stone_dark": "Тёмная ксихориевая руда",
+  "block.xycraft_world.xychorium_ore_stone_green": "Зелёная ксихориевая руда",
+  "block.xycraft_world.xychorium_ore_stone_red": "Красная ксихориевая руда"
 }

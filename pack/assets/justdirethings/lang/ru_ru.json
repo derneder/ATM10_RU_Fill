@@ -9,5 +9,7 @@
   "entity.justdirethings.portal_entity": "Портал Dire",
   "entity.justdirethings.portal_projectile": "Снаряд портала",
   "justdirethings.flight.detailtext": "Полёт как в творческом режиме",
-  "justdirethings.screen.fepertick": "FE/т: %s"
+  "justdirethings.screen.fepertick": "FE/т: %s",
+  "justdirethings.potionarrow.flavortext": "Как в ванильной игре, но без проблем с инвентарём...",
+  "justdirethings.smoker.detailtext": "Автоплавка дропа мобов"
 }

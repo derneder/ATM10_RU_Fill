@@ -25,5 +25,9 @@
   "recipe.xycraft.refinery.steel": "Очистка стали",
   "sound.xycraft_machines.subtitle.soaryn_box_deposit": "Вуп!",
   "xycraft_machines.fluid.cryo_coolant": "Криогенный хладагент",
-  "xycraft_machines.fluid.heavy_oil_residue": "Тяжёлые нефтяные остатки"
+  "xycraft_machines.fluid.heavy_oil_residue": "Тяжёлые нефтяные остатки",
+  "block.xycraft_machines.collector.tooltip": "Собирает предметы ещё до того, как они появятся в мире. Поддерживает фильтры.",
+  "item.xycraft_machines.module_efficiency": "Модуль энергоэффективности",
+  "item.xycraft_machines.module_mining_mk1": "Модуль добычи",
+  "itemGroup.xycraft_machines_fluids": "Фольга XyCraft"
 }

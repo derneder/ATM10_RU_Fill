@@ -3,5 +3,10 @@
   "zerocore:debugTool.block.tooltip1": "ПКМ по блоку, чтобы показать отладочную информацию",
   "zerocore:debugTool.block.tooltip2": "По умолчанию запросы выполняются на стороне сервера",
   "zerocore:debugTool.block.tooltip3a": "Приседание: ",
-  "zerocore:debugTool.block.tooltip3b": "запрос на стороне клиента"
+  "zerocore:debugTool.block.tooltip3b": "запрос на стороне клиента",
+  "gui.zerocore.base.control.energybar.line3b": "% заполнения",
+  "gui.zerocore.base.control.fluidbar.line4b": "% заполнения",
+  "gui.zerocore.base.redstone.sensorbehavior.performonpulse.text": "Выполнение действия при импульсе",
+  "zerocore:api.multiblock.validation.machine_too_large": "Машина слишком велика. Допустимо не более %1$d блоков по оси %2$s.",
+  "zerocore:api.multiblock.validation.machine_too_small": "Машина слишком мала. Требуется не менее %1$d блоков по оси %2$s."
 }
