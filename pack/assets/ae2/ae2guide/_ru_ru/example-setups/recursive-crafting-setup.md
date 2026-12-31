@@ -49,7 +49,7 @@ navigation:
   <BoxAnnotation color="#dddddd" min="3 0 1" max="4 1 2">
         (5) Молекулярный сборщик: в нём лежит шаблон для дублирования кузнечного шаблона.
 
-        ![Pattern](../assets/diagrams/smithing_template_pattern_small.png)
+        ![Рецепт дублирования кузнечного шаблона улучшения незерита](../assets/diagrams/smithing_template_pattern_small.png)
 
         Кроме того, при постройке схемы в него нужно сразу вручную вставить один кузнечный шаблон.
   </BoxAnnotation>
@@ -78,7 +78,7 @@ navigation:
 * У первой шины хранения «<ItemLink id="storage_bus" />» (4) *более высокий* [приоритет](../ae2-mechanics/import-export-storage.md#storage-priority), чем у второй шины хранения.
 * В «<ItemLink id="molecular_assembler" />» (5) лежит шаблон для дублирования кузнечного шаблона, и в него уже вручную вставлен один кузнечный шаблон.
 
-  ![Pattern](../assets/diagrams/smithing_template_pattern.png)
+  ![Рецепт дублирования кузнечного шаблона улучшения незерита](../assets/diagrams/smithing_template_pattern.png)
 
 * Вторая шина импорта «<ItemLink id="import_bus" />» (6) находится в конфигурации по умолчанию.
 * Вторая шина хранения «<ItemLink id="storage_bus" />» (7) настроена на «кузнечный шаблон улучшения незерита». Её [приоритет](../ae2-mechanics/import-export-storage.md#storage-priority) *ниже*, чем у первой шины хранения.

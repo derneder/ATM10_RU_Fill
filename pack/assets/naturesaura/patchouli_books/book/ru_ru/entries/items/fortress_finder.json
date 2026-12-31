@@ -1,0 +1,17 @@
+{
+    "name": "Око всполоха",
+    "icon": "naturesaura:fortress_finder",
+    "category": "naturesaura:items",
+    "advancement": "naturesaura:aura_bottle_nether",
+    "pages": [
+        {
+            "type": "text",
+            "text": "Чтобы найти $(thing)крепость$(), бросьте $(item)око Эндера$(). Оно медленно полетит к ближайшей крепости и укажет дорогу. Так же работает $(item)око всполоха$(), но оно указывает путь к ближайшей $(thing)крепости Нижнего мира$()."
+        },
+        {
+            "type": "crafting",
+            "text": "Создание $(item)Ока всполоха$()",
+            "recipe": "naturesaura:fortress_finder"
+        }
+    ]
+}

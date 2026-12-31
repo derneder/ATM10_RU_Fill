@@ -17,7 +17,7 @@
       "type": "text",
       "title": "Другие моды",
       "flag": "|mod:theoneprobe,mod:hwyla",
-      "text": "С установленными модами вроде $(thing)The One Probe/$ или $(thing)WAILA/HWYLA/$ $(item)манометр/$ может оказаться мало полезен."
+      "text": "С установленными модами вроде $(thing)The One Probe/$ или $(thing)WAILA/HWYLA/$ $(item)манометр/$ может оказаться не так полезен."
     }
   ]
 }

@@ -1,0 +1,39 @@
+{
+  "name": "Разливочная машина",
+  "icon": "productivebees:bottler",
+  "category": "productivebees:blocks",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivebees:bottler",
+      "text": "Разливает мёд и другие жидкости. Мёд можно подавать сбоку. Если поставить разливочную машину рядом с центрифугой, она будет наполняться автоматически.$(br2)С помощью разливочной машины и поршня можно также помещать пчёл в бутылочки. Подробности на $(l:genetics/transferring)странице о генетике$(/l)."
+    },
+    {
+      "type": "multiblock",
+      "name": "Разливочная машина с «Центрифугой».",
+      "multiblock": {
+        "mapping": {
+          "H": "productivebees:centrifuge",
+          "E": "productivebees:bottler"
+        },
+        "pattern": [
+          [
+            "H",
+            "E"
+          ],
+          [
+            "0",
+            " "
+          ]
+        ],
+        "symmetrical": true,
+        "offset": [
+          0,
+          1,
+          0
+        ]
+      },
+      "enable_visualize": false
+    }
+  ]
+}

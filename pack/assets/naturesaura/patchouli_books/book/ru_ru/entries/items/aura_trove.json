@@ -1,0 +1,17 @@
+{
+    "name": "Сокровищница ауры",
+    "icon": "naturesaura:aura_trove",
+    "category": "naturesaura:items",
+    "advancement": "naturesaura:sky_ingot",
+    "pages": [
+        {
+            "type": "text",
+            "text": "Если приходится слишком часто пополнять запас $(#419600)ауры$() в $(l:items/aura_cache)тайнике ауры$(), воспользуйтесь $(item)сокровищницей ауры$(). Это улучшенная версия $(item)тайника ауры$(), которая вмещает втрое больше ауры."
+        },
+        {
+            "type": "crafting",
+            "text": "Создание $(item)сокровищницы ауры$()",
+            "recipe": "naturesaura:aura_trove"
+        }
+    ]
+}

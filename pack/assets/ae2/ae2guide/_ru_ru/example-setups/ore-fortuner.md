@@ -1,11 +1,11 @@
 ---
 navigation:
   parent: example-setups/example-setups-index.md
-  title: "Автоматический фортунатор руды"
+  title: "Автоматическая обработка руды с «Удачей»"
   icon: minecraft:raw_iron
 ---
 
-# Автоматизация фортунирования руды
+# Автоматическая обработка руды с «Удачей»
 
 <ItemLink id="annihilation_plane" /> можно зачаровать любым зачарованием для кирки, включая Удачу, поэтому очевидный способ применения —
 наложить Удачу на несколько таких плоскостей, а затем с помощью плоскостей «<ItemLink id="formation_plane" />» и «<ItemLink id="annihilation_plane" />» быстро
@@ -61,4 +61,4 @@ navigation:
 1.  <ItemLink id="import_bus" /> в зелёной подсети импортирует блоки из первой бочки в [сетевое хранилище](../ae2-mechanics/import-export-storage.md)
 2.  Единственное хранилище в зелёной подсети — <ItemLink id="formation_plane" />, которая ставит блоки.
 3.  <ItemLink id="annihilation_plane" /> в оранжевой подсети ломает блоки, применяя к ним Удачу.
-4.  <ItemLink id="storage_bus" /> в оранжевой подсети складывает результаты ломания во вторую бочку.
+4.  <ItemLink id="storage_bus" /> в оранжевой подсети складывает предметы, выпавшие из руды, во вторую бочку.

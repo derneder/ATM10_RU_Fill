@@ -1,0 +1,18 @@
+{
+  "name": "Разделочная доска",
+  "icon": "sushigocrafting:cutting_board",
+  "category": "sushigocrafting:using_tools",
+  "sortnum": 3,
+  "read_by_default": false,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Чтобы положить ингредиенты на разделочную доску, возьмите их в руку и нажмите ПКМ по доске. Для нарезки возьмите $(6)тесак$() и снова нажмите ПКМ по доске. $(br)Чтобы забрать ингредиенты, присядьте и нажмите ПКМ по доске. $(br2)При нарезке пригодится эффект $(l:getting_started/effects)«Твёрдая рука»$()."
+    },
+    {
+      "type": "crafting",
+      "recipe": "sushigocrafting:cutting_board",
+      "recipe2": "sushigocrafting:cleaver_knife"
+    }
+  ]
+}

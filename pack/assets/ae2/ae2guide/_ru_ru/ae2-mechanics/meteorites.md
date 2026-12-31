@@ -21,4 +21,4 @@ navigation:
 Метеориты встречаются довольно часто и оставляют в земле огромные воронки, так что вы могли уже наткнуться на несколько. Если нет, то
 <ItemLink id="meteorite_compass" /> укажет на ближайший таинственный куб.
 
-![Meteorite Crater](../assets/assemblies/meteorite-crater.png)
+![Метеоритный кратер](../assets/assemblies/meteorite-crater.png)

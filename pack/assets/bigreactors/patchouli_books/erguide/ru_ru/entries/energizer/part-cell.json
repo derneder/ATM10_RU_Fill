@@ -1,5 +1,5 @@
 {
-  "name": "Energy Cell",
+  "name": "Энергоячейка",
   "icon": "bigreactors:energizercell",
   "category": "bigreactors:energizer-parts",
   "read_by_default": true,
@@ -9,8 +9,8 @@
       "type": "spotlight",
       "item": "bigreactors:energizercell",
       "link_recipe": true,
-      "title" : "Energy Cell",
-      "text": "Energy Cell — накопительные компоненты Energizer; ими должен быть полностью заполнен внутренний объём машины."
+      "title" : "Энергоячейка",
+      "text": "Энергоячейки служат для хранения энергии в энерджайзере. Ими нужно заполнить весь внутренний объём установки."
     },
     {
       "type": "crafting-part_usage",

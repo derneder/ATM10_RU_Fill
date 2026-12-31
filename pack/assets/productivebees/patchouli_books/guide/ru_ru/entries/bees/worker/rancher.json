@@ -1,0 +1,18 @@
+{
+  "name": "Пчела-скотоводка",
+  "icon": "minecraft:milk_bucket",
+  "read_by_default": true,
+  "sortnum": 2,
+  "category": "productivebees:bees_worker",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Пчела-скотоводка",
+      "text": "Доит ближайших коров, овец или лам, чтобы производить «Молочные медовые соты» в своём улье. Также стрижёт овец.$(br2)Много коров пострадало при создании этой пчелы."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "productivebees:rancher_bee"
+    }
+  ]
+}

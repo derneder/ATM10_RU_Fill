@@ -26,7 +26,7 @@ navigation:
 <BoxAnnotation color="#dddddd" min="1 0 0" max="2 1 1">
         (1) Поставщик шаблонов: направленный вариант (получается при использовании гаечного ключа из истинного кварца), с соответствующими шаблонами обработки.
 
-        ![Iron Pattern](../assets/diagrams/furnace_pattern_small.png)
+        ![Шаблон выплавки железа](../assets/diagrams/furnace_pattern_small.png)
   </BoxAnnotation>
 
 <BoxAnnotation color="#dddddd" min="1 1 0" max="2 1.3 1">
@@ -55,7 +55,7 @@ navigation:
 * <ItemLink id="pattern_provider" /> (1) находится в конфигурации по умолчанию, с соответствующими шаблонами «<ItemLink id="processing_pattern" />».
     Чтобы сделать его направленным, используйте на нём <ItemLink id="certus_quartz_wrench" />.
 
-  ![Iron Pattern](../assets/diagrams/furnace_pattern.png)
+  ![Шаблон выплавки железа](../assets/diagrams/furnace_pattern.png)
 
 * <ItemLink id="interface" /> (2) находится в конфигурации по умолчанию.
 * Первая <ItemLink id="storage_bus" /> (3) настроена на фильтрацию по углю или по любому другому топливу, которое вы хотите использовать.

@@ -23,7 +23,7 @@ navigation:
 <BoxAnnotation color="#dddddd" min="2 0 1" max="3 1 2">
         (1) Поставщик шаблонов: в конфигурации по умолчанию, с нужными обрабатывающими шаблонами.
 
-        ![Fluix Pattern](../assets/diagrams/fluix_pattern_small.png) ![Flawed Budding Pattern](../assets/diagrams/flawed_budding_pattern_small.png)
+        ![Шаблон флюисового кристалла](../assets/diagrams/fluix_pattern_small.png) ![Шаблон несовершенного цветущего блока истинного кварца](../assets/diagrams/flawed_budding_pattern_small.png)
   </BoxAnnotation>
 
 <BoxAnnotation color="#dddddd" min="1.7 0 1" max="2 1 2">
@@ -31,7 +31,7 @@ navigation:
   </BoxAnnotation>
 
 <BoxAnnotation color="#dddddd" min="1 .7 1" max="2 1 2">
-        (3) Плоскость формирования: настроена выбрасывать входные предметы как предметы.
+        (3) Плоскость формирования: настроена выбрасывать ингредиенты в виде предметов.
   </BoxAnnotation>
 
 <BoxAnnotation color="#dddddd" min="1 2 1" max="2 2.3 2">
@@ -59,17 +59,17 @@ navigation:
 * «<ItemLink id="pattern_provider" />» (1) находится в конфигурации по умолчанию, с нужными «<ItemLink id="processing_pattern" />»
   * Для «<ItemLink id="fluix_crystal" />» отлично подходит стандартный рецепт из JEI/REI:
 
-    ![Fluix Pattern](../assets/diagrams/fluix_pattern.png)
+    ![Шаблон флюисового кристалла](../assets/diagrams/fluix_pattern.png)
 
-  * Для «<ItemLink id="flawed_budding_quartz" />», вероятно, лучше делать его сразу из «<ItemLink id="quartz_block" />»,
-    чтобы избежать проблемы, когда вход одного рецепта является выходом другого, из-за чего шине хранения не удаётся задать разметку:
+  * «<ItemLink id="flawed_budding_quartz" />» вероятно, лучше получать сразу из «<ItemLink id="quartz_block" />».
+    Тогда результат одного рецепта не будет ингредиентом другого и фильтр шины хранения сможет отличить готовые предметы от ингредиентов:
 
-    ![Flawed Budding Pattern](../assets/diagrams/flawed_budding_pattern.png)
+    ![Шаблон несовершенного цветущего блока истинного кварца](../assets/diagrams/flawed_budding_pattern.png)
 
 * «<ItemLink id="interface" />» (2) находится в конфигурации по умолчанию.
-* «<ItemLink id="formation_plane" />» (3) настроена выбрасывать входные предметы как предметы.
+* «<ItemLink id="formation_plane" />» (3) настроена выбрасывать ингредиенты в виде предметов.
 * «<ItemLink id="annihilation_plane" />» (4) не имеет окна настройки и не может быть настроена.
-* «<ItemLink id="storage_bus" />» (5) размечена на выходы шаблонов.
+* «<ItemLink id="storage_bus" />» (5) настроена принимать только результаты рецептов.
 
 ## Как это работает
 
@@ -77,7 +77,7 @@ navigation:
 2.  Интерфейс (поскольку по умолчанию не хранит ничего) пытается вытолкнуть своё содержимое в [сетевое хранилище](../ae2-mechanics/import-export-storage.md)
 3.  Единственное хранилище в зелёной подсети — «<ItemLink id="formation_plane" />», которая выбрасывает получаемые предметы в воду
 4.  «<ItemLink id="annihilation_plane" />» в оранжевой подсети пытается подобрать только что выброшенные предметы, но не может, потому что
-    «<ItemLink id="storage_bus" />» сверху поставщика шаблонов (единственное хранилище в оранжевой подсети) размечена только на результаты возможных крафтов
-5.  Предметы выполняют своё превращение в мире.
+    «<ItemLink id="storage_bus" />» сверху поставщика шаблонов (единственное хранилище в оранжевой подсети) настроена принимать только результаты рецептов
+5.  В воде из ингредиентов получается результат рецепта.
 6.  Теперь плоскость уничтожения может подобрать предметы перед собой, так как шине хранения разрешено их хранить.
 7.  Шина хранения помещает полученные предметы в поставщик шаблонов, возвращая их в сеть.

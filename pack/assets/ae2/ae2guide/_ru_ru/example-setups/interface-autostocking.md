@@ -43,6 +43,6 @@ navigation:
 
 ## Как это работает
 
-1. Если <ItemLink id="interface" /> не может получить из [сетевого хранилища](../ae2-mechanics/import-export-storage.md) достаточно настроенного предмета
-   (и в нём стоит карта «<ItemLink id="crafting_card" />»), он запросит у [автокрафта](../ae2-mechanics/autocrafting.md) сети изготовление ещё этого предмета.
+1. Если <ItemLink id="interface" /> не может получить из [сетевого хранилища](../ae2-mechanics/import-export-storage.md) нужное количество заданного предмета
+   (и в нём стоит карта «<ItemLink id="crafting_card" />»), он запросит через [автокрафт](../ae2-mechanics/autocrafting.md) изготовление недостающих предметов.
 2. Шины «<ItemLink id="storage_bus" />» позволяют сети получать доступ к содержимому интерфейсов.

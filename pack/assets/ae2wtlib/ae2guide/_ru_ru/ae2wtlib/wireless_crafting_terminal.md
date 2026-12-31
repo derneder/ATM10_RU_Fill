@@ -15,12 +15,12 @@ item_ids:
 <ItemImage id="ae2:wireless_crafting_terminal" scale="3" />
 
 <ItemLink id="ae2:wireless_crafting_terminal" /> — [беспроводная](wireless_terminals.md) версия терминала <ItemLink id="ae2:crafting_terminal" />.
-AE2WTLib добавляет [автопополнение](restock.md) предметов из МЭ-сети и позволяет брать из неё предметы командой «Выбор блока».
+AE2WTLib добавляет [автопополнение](restock.md) предметов из МЭ-сети и позволяет брать из неё предметы действием «Выбор блока».
 С картой <ItemLink id="ae2wtlib:magnet_card" /> терминал также работает как магнит.
 
 Этот терминал можно объединить с другими [беспроводными терминалами](wireless_terminals.md) в один <ItemLink id="ae2wtlib:wireless_universal_terminal" />.
 
-AE2WTLib расширяет возможности команды «Выбор блока» (`Pick Block`) в Minecraft.
+AE2WTLib расширяет возможности действия «Выбор блока» (`Pick Block`) в Minecraft.
 Если нужного предмета нет в инвентаре, терминал возьмёт его из сети.
 Если выбранная ячейка занята, терминал также попытается убрать находящиеся в ней предметы в сеть.
 

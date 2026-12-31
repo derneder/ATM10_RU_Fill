@@ -73,6 +73,6 @@ navigation:
 | <ItemLink id="item_storage_cell_64k" /> | 520 192 | 266 240 |
 | <ItemLink id="item_storage_cell_256k" /> | 2 080 768 | 1 064 960 |
 
-![A Cell With 1 Type](../assets/diagrams/1_type_cell.png)
+![Ячейка с одним занятым типом](../assets/diagrams/1_type_cell.png)
 
-![A Cell With 63 Types](../assets/diagrams/63_type_cell.png)
+![Ячейка с 63 занятыми типами](../assets/diagrams/63_type_cell.png)

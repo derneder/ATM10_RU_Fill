@@ -1,0 +1,42 @@
+{
+  "name": "Сбор генов",
+  "icon": "productivebees:gene",
+  "category": "productivebees:genetics",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Чтобы поместить пчелу в бутылочку, используй разливочную машину вместе с поршнем. Помести пчелу между ними и дёрни рычаг. Убедись, что в машине есть пустые бутылочки. Положи бутылочку с пчелой в центрифугу, чтобы отделить полезный материал от отходов."
+    },
+    {
+      "type": "multiblock",
+      "name": "Пчелиная разливочная машина",
+      "multiblock": {
+        "mapping": {
+          "P": "minecraft:piston[facing=down]",
+          "B": "productivebees:bottler[has_bottle=true]"
+        },
+        "pattern": [
+          [
+            "P"
+          ],
+          [
+            " "
+          ],
+          [
+            "B"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "symmetrical": true,
+        "offset": [
+          0,
+          1,
+          0
+        ]
+      },
+      "enable_visualize": false
+    }
+  ]
+}

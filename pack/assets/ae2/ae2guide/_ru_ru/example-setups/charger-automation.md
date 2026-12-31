@@ -19,7 +19,7 @@ navigation:
 <BoxAnnotation color="#dddddd" min="1 0 0" max="2 1 1">
         (1) Поставщик шаблонов: в конфигурации по умолчанию, с соответствующими шаблонами обработки. Также снабжает зарядник энергией.
 
-        ![Charger Pattern](../assets/diagrams/charger_pattern_small.png)
+        ![Шаблон зарядки](../assets/diagrams/charger_pattern_small.png)
   </BoxAnnotation>
 
 <BoxAnnotation color="#dddddd" min="0 1 0" max="1 1.3 1">
@@ -42,7 +42,7 @@ navigation:
 * <ItemLink id="pattern_provider" /> (1) находится в конфигурации по умолчанию, с соответствующими шаблонами «<ItemLink id="processing_pattern" />».
   Он же снабжает <ItemLink id="charger" /> [энергией](../ae2-mechanics/energy.md), потому что ведёт себя как [кабель](../items-blocks-machines/cables.md).
   
-    ![Charger Pattern](../assets/diagrams/charger_pattern.png)
+    ![Шаблон зарядки](../assets/diagrams/charger_pattern.png)
 
 * <ItemLink id="import_bus" /> (2) находится в конфигурации по умолчанию.
 * <ItemLink id="storage_bus" /> (3) находится в конфигурации по умолчанию.

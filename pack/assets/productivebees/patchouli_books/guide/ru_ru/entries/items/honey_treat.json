@@ -1,0 +1,12 @@
+{
+  "name": "Медовое угощение",
+  "icon": "productivebees:honey_treat",
+  "category": "productivebees:items",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivebees:honey_treat",
+      "text": "Медовые угощения успокаивают рассерженных пчёл и ускоряют рост маленьких пчёл.$(br2)Если соединить медовое угощение с геном, можно передать признак от одной пчелы другой. Подробнее на странице $(l:genetics/transferring)«Генетика»$(/l)."
+    }
+  ]
+}

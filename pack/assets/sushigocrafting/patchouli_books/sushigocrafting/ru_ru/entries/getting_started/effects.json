@@ -1,0 +1,31 @@
+{
+  "name": "Эффекты Еды",
+  "icon": "sushigocrafting:avocado_slices",
+  "category": "sushigocrafting:getting_started",
+  "sortnum": 0,
+  "read_by_default": false,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Использование разных типов ингредиентов для приготовления суши даст вам разные эффекты и сделает вашу еду лучше."
+    },
+    {
+      "type": "spotlight",
+      "item": "sushigocrafting:salmon_fillet",
+      "title": "Маленькие кусочки",
+      "text": "Если вы съедите что-нибудь под действием этого эффекта, есть небольшой шанс, что еда не потратится."
+    },
+    {
+      "type": "spotlight",
+      "item": "sushigocrafting:tuna_fillet",
+      "title": "Приобретённый вкус",
+      "text": "Под действием этого эффекта еда восстанавливает больше сытости и насыщения."
+    },
+    {
+      "type": "spotlight",
+      "item": "sushigocrafting:shrimp",
+      "title": "Твёрдая рука",
+      "text": "Под действием этого эффекта при нарезке на разделочной доске увеличивается вес получаемых ингредиентов."
+    }
+  ]
+}

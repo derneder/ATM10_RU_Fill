@@ -1,0 +1,16 @@
+{
+  "name": "Локатор гнезда",
+  "icon": "productivebees:nest_locator",
+  "category": "productivebees:items",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivebees:nest_locator",
+      "text": "Локатор гнезда улавливает слабое жужжание ближайших гнёзд. Чтобы настроить его, возьми локатор в руку, зажми Shift и нажми ПКМ по гнезду или блоку соответствующего типа. Например, для поиска песочных гнёзд подойдёт песочное гнездо или блок песка. После настройки нажми ПКМ, чтобы найти ближайшие гнёзда этого типа."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "productivebees:nest_locator"
+    }
+  ]
+}

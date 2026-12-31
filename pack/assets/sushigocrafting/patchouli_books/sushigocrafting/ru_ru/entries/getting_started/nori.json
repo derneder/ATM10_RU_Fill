@@ -1,0 +1,21 @@
+{
+  "name": "Нори",
+  "icon": "sushigocrafting:nori_sheets",
+  "category": "sushigocrafting:getting_started",
+  "sortnum": 2,
+  "read_by_default": false,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Для листов нори соберите в океане ламинарию, высушите её и сделайте блок сушёной ламинарии. $(br2)Выбросьте этот блок из инвентаря как предмет и прижмите его поршнем к железному блоку. Так вы получите несколько листов нори."
+    },
+    {
+      "type": "image",
+      "images": [
+        "sushigocrafting:textures/gui/book/nori.png"
+      ],
+      "title": "Изготовление нори поршнем",
+      "text": ""
+    }
+  ]
+}

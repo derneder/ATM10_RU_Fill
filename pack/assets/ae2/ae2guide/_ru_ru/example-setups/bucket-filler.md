@@ -27,8 +27,8 @@ navigation:
         (1) Поставщик шаблонов: настроен на блокировку создания «С сигналом редстоуна», с соответствующими шаблонами обработки.
 
         <Row>
-        ![Fill Pattern](../assets/diagrams/water_fill_pattern_small.png)
-        ![Fill Pattern](../assets/diagrams/lava_fill_pattern_small.png)
+        ![Шаблон наполнения](../assets/diagrams/water_fill_pattern_small.png)
+        ![Шаблон наполнения](../assets/diagrams/lava_fill_pattern_small.png)
         </Row>
   </BoxAnnotation>
 
@@ -65,8 +65,8 @@ navigation:
 
 * <ItemLink id="pattern_provider" /> (1) настроен на блокировку создания «С сигналом редстоуна», с соответствующими шаблонами «<ItemLink id="processing_pattern" />».
   
-    ![Charger Pattern](../assets/diagrams/water_fill_pattern.png)
-    ![Charger Pattern](../assets/diagrams/lava_fill_pattern.png)
+    ![Шаблон наполнения](../assets/diagrams/water_fill_pattern.png)
+    ![Шаблон наполнения](../assets/diagrams/lava_fill_pattern.png)
 
 * <ItemLink id="interface" /> (2) находится в конфигурации по умолчанию.
 * Первая <ItemLink id="storage_bus" /> (3) находится в конфигурации по умолчанию.

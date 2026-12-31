@@ -1,0 +1,18 @@
+{
+  "name": "Драконовая пчела",
+  "icon": "productivebees:draconic_chunk",
+  "read_by_default": true,
+  "category": "productivebees:bees_wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Драконовая пчела",
+      "text": "Изредка встречается в обсидиановых столбах на главном острове Энда. Драконовые пчёлы летают по Энду и собирают нектар прямо из воздуха. При случае они также грызут яйца дракона.",
+      "anchor": "draconic"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "productivebees:configurable_bee{type:'productivebees:draconic'}"
+    }
+  ]
+}

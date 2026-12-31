@@ -1,0 +1,17 @@
+{
+  "name": "Рисоварка",
+  "icon": "sushigocrafting:rice_cooker",
+  "category": "sushigocrafting:using_tools",
+  "sortnum": 2,
+  "read_by_default": false,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Рисоварка готовит рис по стандартам $(6)дяди Роджера$(). Для приготовления нужны рис, вода и немного топлива. $(br2)Порции варёного риса в выходном слоте объединяются автоматически, поэтому подгонять их вес не нужно."
+    },
+    {
+      "type": "crafting",
+      "recipe": "sushigocrafting:rice_cooker"
+    }
+  ]
+}

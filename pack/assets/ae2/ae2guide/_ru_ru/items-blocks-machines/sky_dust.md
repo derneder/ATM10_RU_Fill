@@ -17,7 +17,7 @@ item_ids:
 Блок <ItemLink id="sky_stone_block" />, растолчённый во <ItemLink id="inscriber" />. Используется
 при производстве <ItemLink id="cell_component_256k" /> и <ItemLink id="sky_stone_block" />.
 
-Также может быть получена, направив <ItemLink id="annihilation_plane" /> вверх на предельной
+Также её можно получить, направив <ItemLink id="annihilation_plane" /> вверх на предельной
 высоте мира.
 
 ## Рецепт

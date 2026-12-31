@@ -1,0 +1,13 @@
+{
+  "name": "Посевы",
+  "icon": "sushigocrafting:wasabi_root",
+  "category": "sushigocrafting:world",
+  "sortnum": 3,
+  "read_by_default": false,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Семена можно получить, ломая траву. $(br2)Большинство культур выращивают обычным способом, за исключением риса, который нужно выращивать на блоке земли под водой."
+    }
+  ]
+}

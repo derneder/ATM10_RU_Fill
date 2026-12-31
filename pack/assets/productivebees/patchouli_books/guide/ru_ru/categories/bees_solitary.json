@@ -1,0 +1,6 @@
+{
+  "name": "Пчёлы-отшельницы",
+  "description": "Пчёлы-отшельницы появляются в одиночных гнёздах обычного мира.$(br2)$(l:hives/nests)О гнёздах можно прочитать здесь$(/l).",
+  "icon": "productivebees:oak_wood_nest",
+  "parent": "productivebees:bees"
+}

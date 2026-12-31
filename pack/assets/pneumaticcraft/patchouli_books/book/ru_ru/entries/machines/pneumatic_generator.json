@@ -1,5 +1,5 @@
 {
-  "name": "Пнемвогенератор",
+  "name": "Пневмогенератор",
   "icon": "pneumaticcraft:pneumatic_generator",
   "category": "pneumaticcraft:machines",
   "flag": "pneumaticcraft:pneumaticGeneratorEnabled",
@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "text",
-      "text": "Пнемвогенератор может производить $(thing)EU IndustrialCraft 2/$ из $(l:base_concepts/pressure)сжатого воздуха/$. Это машина второго уровня, о чём свидетельствует её минимальное рабочее давление 15 бар. По умолчанию её КПД составляет 40%, но это можно $(ttcolor)$(t:См. 'I:pneumaticGeneratorEfficiency')изменить в конфиге/$.$(p)Без $(l:base_concepts/upgrades#speed)улучшений скорости/$ она выдаёт 32 EU/тик; с одним улучшением: 128 EU/тик, с двумя: 512 EU/тик."
+      "text": "Пневмогенератор может производить $(thing)EU IndustrialCraft 2/$ из $(l:base_concepts/pressure)сжатого воздуха/$. Это машина второго уровня, о чём свидетельствует её минимальное рабочее давление 15 бар. По умолчанию её КПД составляет 40%, но это можно $(ttcolor)$(t:См. 'I:pneumaticGeneratorEfficiency')изменить в конфиге/$.$(p)Без $(l:base_concepts/upgrades#speed)улучшений скорости/$ она выдаёт 32 EU/тик; с одним улучшением: 128 EU/тик, с двумя: 512 EU/тик."
     },
     {
       "type": "spotlight",

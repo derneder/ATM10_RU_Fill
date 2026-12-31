@@ -15,7 +15,7 @@ item_ids:
 <BlockImage id="controller" p:state="online" scale="8" />
 
 Контроллер — коммутационный узел [МЭ-сети](../ae2-mechanics/me-network-connections.md).
-Без него сеть считается «ad-hoc» и может поддерживать всего максимум 8 использующих каналы
+Без него сеть считается «ad-hoc» и может поддерживать не более 8 использующих каналы
 [устройств](../ae2-mechanics/devices.md).
 
 Невозможно иметь 2 контроллера в одной [МЭ-сети](../ae2-mechanics/me-network-connections.md).

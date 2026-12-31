@@ -12,16 +12,16 @@ navigation:
 Такую общую схему можно собрать с любыми трубами, кондуитами, каналами или как там их называет мод для логистики предметов, лишь бы
 их можно было фильтровать.
 
-![The Process FLow Diagram](../assets/diagrams/processor_flow_diagram.png)
+![Схема изготовления процессоров](../assets/diagrams/processor_flow_diagram.png)
 
 Ниже подробно описано, как сделать это только средствами AE2 с помощью [подсетей-«труб»](pipe-subnet.md).
 
 Учтите: раз здесь используется «<ItemLink id="pattern_provider" />», схема рассчитана на встраивание в вашу систему [автокрафта](../ae2-mechanics/autocrafting.md).
-Если вы просто хотите автоматизировать процессоры отдельно, замените поставщик шаблонов ещё одной бочкой и кладите ингредиенты прямо в верхнюю бочку.
+Если вы просто хотите автоматизировать изготовление процессоров без подключения к системе автокрафта, замените поставщик шаблонов ещё одной бочкой и кладите ингредиенты прямо в верхнюю бочку.
 
 Заодно схема обратно совместима
-с прежними версиями AE2: даже если высекатели «<ItemLink id="inscriber" />» работают только с определённых сторон, подсети-трубы всё равно вставляют предметы в нужные грани и
-извлекают их из нужных.
+с прежними версиями AE2: даже если высекатели «<ItemLink id="inscriber" />» работают только с определённых сторон, подсети-трубы всё равно подают и извлекают предметы
+через нужные грани.
 
 ## Урок по кодированию шаблонов
 
@@ -39,9 +39,9 @@ navigation:
         (1) Поставщик шаблонов: в конфигурации по умолчанию, с нужными шаблонами обработки.
 
         <Row>
-            ![Logic Pattern](../assets/diagrams/logic_pattern_small.png)
-            ![Calculation Pattern](../assets/diagrams/calculation_pattern_small.png)
-            ![Engineering Pattern](../assets/diagrams/engineering_pattern_small.png)
+            ![Шаблон логического процессора](../assets/diagrams/logic_pattern_small.png)
+            ![Шаблон вычислительного процессора](../assets/diagrams/calculation_pattern_small.png)
+            ![Шаблон инженерного процессора](../assets/diagrams/engineering_pattern_small.png)
         </Row>
   </BoxAnnotation>
 
@@ -152,9 +152,9 @@ navigation:
 * <ItemLink id="pattern_provider" /> (1) находится в конфигурации по умолчанию, с нужными шаблонами «<ItemLink id="processing_pattern" />».
   Обратите внимание: шаблоны ведут напрямую от сырых ресурсов к готовому процессору и **НЕ** включают [пресс](../items-blocks-machines/presses.md).
 
-  ![Logic Pattern](../assets/diagrams/logic_pattern.png)
-  ![Calculation Pattern](../assets/diagrams/calculation_pattern.png)
-  ![Engineering Pattern](../assets/diagrams/engineering_pattern.png)
+  ![Шаблон логического процессора](../assets/diagrams/logic_pattern.png)
+  ![Шаблон вычислительного процессора](../assets/diagrams/calculation_pattern.png)
+  ![Шаблон инженерного процессора](../assets/diagrams/engineering_pattern.png)
 
 * Шины хранения «<ItemLink id="storage_bus" />» (2, 17, 18, 20) находятся в конфигурации по умолчанию.
 * Шины экспорта «<ItemLink id="export_bus" />» (3-7) настроены на нужный ингредиент. В них стоят 2 карты «<ItemLink id="speed_card" />».

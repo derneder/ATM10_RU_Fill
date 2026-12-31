@@ -31,10 +31,10 @@ item_ids:
 
 ## Фильтрация
 
-Плоскость уничтожения разрушает блок или подбирает предмет, только если может хранить полученные дропы/предметы
+Плоскость уничтожения разрушает блок или подбирает предмет, только если может хранить этот предмет или всё, что выпадет из блока
 в своей сети. Это значит, что для фильтрации *нужно ограничить, что может храниться в её сети*, проще всего
-поместив её в [подсеть](../ae2-mechanics/subnetworks.md). Для этого можно <ItemLink id="storage_bus" /> или
-[ячейку](../items-blocks-machines/storage_cells.md) [разметить](cell_workbench.md).
+поместив её в [подсеть](../ae2-mechanics/subnetworks.md). Для этого подойдёт <ItemLink id="storage_bus" /> с настроенным фильтром или
+[ячейка](../items-blocks-machines/storage_cells.md) с заданной [разметкой](cell_workbench.md).
 
 <GameScene zoom="6" interactive={true}>
   <ImportStructure src="../assets/assemblies/annihilation_filtering.snbt" />
