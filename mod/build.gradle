@@ -1,0 +1,68 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.152'
+}
+
+version = '1.0.0'
+group = 'ru.derneder.bukvar'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge.version = '21.1.268'
+
+repositories { mavenCentral() }
+
+def releaseVersion = project.version.toString()
+def minecraft = file('../dist/atm10/8.8/minecraft')
+def mods = new File(minecraft, 'mods')
+dependencies {
+    compileOnly files(
+        new File(mods, 'kubejs-neoforge-2101.7.2-build.381.jar'),
+        new File(mods, 'rhino-2101.2.8-build.91.jar'),
+        new File(mods, 'ftb-quests-neoforge-2101.1.42.jar'),
+        new File(mods, 'ftb-library-neoforge-2101.1.41.jar'),
+        new File(mods, 'architectury-13.0.12-neoforge.jar')
+    )
+    testImplementation 'com.google.code.gson:gson:2.10.1'
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+def generated = layout.buildDirectory.dir('generated/bukvar')
+def fixtures = layout.buildDirectory.dir('fixtures')
+def overlays = tasks.register('generateOverlays', Exec) {
+    // The generator validates each source against the pinned ATM10 8.8 reference.
+    outputs.dir(generated)
+    outputs.dir(fixtures)
+    outputs.upToDateWhen { false }
+    commandLine providers.gradleProperty('python').getOrElse('python3'), '-B',
+        '../tools/atm10_mod.py', '--out', generated.get().asFile, '--fixtures', fixtures.get().asFile
+}
+
+processResources {
+    from('../pack') {
+        include 'assets/**', 'pack.mcmeta', 'pack.png'
+        into 'translation'
+    }
+    dependsOn overlays
+    from(generated) { into 'bukvar' }
+    from('../pack/pack.png')
+    inputs.property('version', releaseVersion)
+    filesMatching('META-INF/neoforge.mods.toml') { expand(version: releaseVersion) }
+}
+
+jar {
+    archiveFileName = "Bukvar-v${releaseVersion}.jar"
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+test {
+    dependsOn jar
+    inputs.file(jar.archiveFile)
+    inputs.dir(fixtures)
+    useJUnitPlatform()
+    systemProperty 'bukvar.jar', jar.archiveFile.get().asFile.absolutePath
+    systemProperty 'bukvar.version', releaseVersion
+    systemProperty 'atm10.reference', minecraft.absolutePath
+    systemProperty 'atm10.fixtures', fixtures.get().asFile.absolutePath
+}

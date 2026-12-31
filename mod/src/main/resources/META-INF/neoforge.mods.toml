@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/derneder/ATM10_RU_Fill/issues"
+
+[[mods]]
+modId="bukvar"
+version="${version}"
+displayName="Букварь"
+authors="derneder"
+logoFile="pack.png"
+displayURL="https://github.com/derneder/ATM10_RU_Fill"
+description="Русский перевод All the Mods 10 версии 8.8. Переводит интерфейс, книги, задания и подсказки. Включается автоматически при выборе русского языка."
+
+[[mixins]]
+config="bukvar.mixins.json"
+
+[[dependencies.bukvar]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,21.2)"
+
+[[dependencies.bukvar]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+
+[[dependencies.bukvar]]
+modId="kubejs"
+type="required"
+versionRange="[2101.7.2-build.381]"
+
+[[dependencies.bukvar]]
+modId="ftbquests"
+type="required"
+versionRange="[2101.1.42]"

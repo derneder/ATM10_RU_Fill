@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "ru.derneder.bukvar.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["ScriptManagerMixin", "ServerScriptManagerMixin"],
+  "client": ["ClientAssetPacksMixin", "TranslationManagerMixin"],
+  "injectors": {"defaultRequire": 1}
+}

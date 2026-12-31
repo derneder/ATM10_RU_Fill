@@ -60,7 +60,7 @@ def text_changes(before, after, path=()):
     raise ValueError(f"Unexpected non-text change at {path}")
 
 
-def build(mc, output):
+def build(mc, output, fixtures=None):
     def write_json(name, data):
         (output / name).write_text(json.dumps(data, ensure_ascii=False, sort_keys=True,
                                               separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
@@ -89,6 +89,10 @@ def build(mc, output):
                     if not name.startswith("kubejs/"):
                         continue
                     localized = z.read(name)
+                    if fixtures is not None:
+                        target = fixtures / name
+                        target.parent.mkdir(parents=True, exist_ok=True)
+                        target.write_bytes(localized)
                     relative = name.removeprefix("kubejs/")
                     if name in (content.TOOLTIPS, "kubejs/client_scripts/bukvar_quest_tooltips.js"):
                         (output / Path(name).name).write_bytes(localized)
@@ -116,5 +120,6 @@ def build(mc, output):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--fixtures", type=Path, help="Test-only output for comparison with the ZIP build")
     args = parser.parse_args()
-    build(kube.REFERENCE, args.out)
+    build(kube.REFERENCE, args.out, args.fixtures)
